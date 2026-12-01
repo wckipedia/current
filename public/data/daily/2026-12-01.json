@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T09:56:10.795Z",
+  "generatedAt": "2026-12-01T10:58:04.765Z",
   "sourceHealth": {
     "healthy": 8,
     "attempted": 8
@@ -41,7 +41,13 @@
           ],
           "category": "AI",
           "scanMinutes": 1,
-          "details": []
+          "details": [
+            "Final URL: https://openai.com/business/customer-stories/netomi-2026/ For global enterprises, serving millions of customers has required a division of labor.",
+            "Marketing, commerce, and service each own part of the relationship and measure success against their goals.",
+            "When enterprises first used AI to interact with customers, they gave it a familiar role in that structure: the chatbot became a support agent.",
+            "An enterprise can convene specialists across the business to recognize when pursuing one team’s goals for a customer could harm the broader relationship.",
+            "However, exercising that collective judgment for millions of customers exceeds the capacity of human teams."
+          ]
         },
         {
           "id": "ed36a6f663ddfbb0",
@@ -55,7 +61,13 @@
           ],
           "category": "AI",
           "scanMinutes": 1,
-          "details": []
+          "details": [
+            "Final URL: https://openai.com/index/people-must-remain-in-control-of-the-future/ Our core belief is that AI should maximize human empowerment and ensure that people remain in control of the future.",
+            "This is both the reason to keep building AI and the reason to place limits on how capable superintelligence becomes relative to people.",
+            "AI is already accelerating scientific discovery, enabling new businesses, helping us find treatments for diseases, and strengthening our national security-including our ability to defend against cyber threats.",
+            "We believe it is imperative to continue building smarter AI.",
+            "But as we look ahead to superintelligence, we must make deliberate choices about the kind of world we want to build."
+          ]
         },
         {
           "id": "a435f3dde9cf1dba",
@@ -69,7 +81,13 @@
           ],
           "category": "AI",
           "scanMinutes": 1,
-          "details": []
+          "details": [
+            "Final URL: https://openai.com/business/customer-stories/smart-biz-it-dots/ Shawn Thornton is building a cybersecurity product while running the services business behind it.",
+            "At Detroit-basedSmart Biz iT, his team helps startups and small businesses protect their data and prepare for security reviews.",
+            "Now they’re turning that expertise into SecuriNav, their cyber coach that gives business owners a prioritized security plan.",
+            "Shawn uses his dot, which he named Alfred, as a chief of staff to help manage client work and SecuriNav development. > “My dot filters out the noise and brings me the things that actually need my attention.",
+            "I still make the calls, but I get to spend more of my time with clients and on the product decisions that need me.” -Shawn Thornton, founder and CEO, Smart Biz iT Using dots for client work and product development Shawn says the team uses ChatGPT for client work, including security architecture, reviewing security controls and evidence, troubleshooting, and planning fixes."
+          ]
         }
       ]
     },
