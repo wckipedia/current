@@ -1,70 +1,57 @@
 {
   "week": "2026-W49",
-  "generatedAt": "2026-11-30T03:29:40.027Z",
+  "generatedAt": "2026-12-01T09:56:10.795Z",
   "sections": [
     {
       "name": "AI",
       "articles": [
         {
-          "id": "0ef8b273cccd0c03",
-          "title": "Art of play in the age of AI",
-          "excerpt": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
+          "id": "38e7f0747aa5534c",
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "excerpt": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
           "source": "GitHub Blog",
-          "url": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
-          "publishedAt": "2026-11-25T16:00:00.000Z",
+          "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+          "publishedAt": "2026-11-30T17:30:00.000Z",
           "technologies": [
             "GitHub"
           ],
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "As kids, we spent hours tinkering and building and just messing with things. As an adult, I could watch my own young kiddos figure out how certain shapes and movement work all day. Through that play, we improved our problem-solving and language skills, and it's probably not a stretch to say it was good for our early engineering skills.",
-            "In this era of development now, we're starting to get a taste of that again. We're experimenting more, and taking in more changes, because it's all new!",
-            "For the last four years at GitHub Universe, we've had hackable conference badges. What started as a simple e-ink display for your name and job title morphed into a labor of love for Martin Woodward , VP of Developer Relations. This year, the badge evolved into a device with a color screen, rechargeable battery, accelerometer sensors, and touch-sensitive gaming controls.",
-            "The tinkering we've seen with the badges has been amazing.",
-            "Hacking the GitHub Universe Badge with these 3 apps that I made!! #GitHubUniverse https://t.co/Qy5wYPqXf5"
+            "Agents are writing more of our code every day, and every pull request still needs a review before it merges. Human reviewers can't read every line of that growing volume, so teams are using AI to help.",
+            "An AI reviewer has to clear a hard bar, though. If it misses real bugs, nobody trusts its silence. If it buries those bugs in false alarms, nobody reads its comments.",
+            "Getting both right means finding actionable bugs, keeping false positives low, and holding latency and cost in check.",
+            "At a fixed price, we've found that several smaller, independent reviewers using complementary models often outperform a single reviewer powered by a stronger model.",
+            "We used that idea to rebuild Copilot code review's Lite and Balanced tiers and to launch a new Max tier for your highest-stakes pull requests."
           ]
         },
         {
-          "id": "7d5c43e3274406d0",
-          "title": "How to choose the next safe step in application modernization",
-          "excerpt": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog .",
-          "source": "GitHub Blog",
-          "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-          "publishedAt": "2026-11-25T15:00:00.000Z",
+          "id": "c342853d324ffd16",
+          "title": "Netomi unlocks the agentic web for the enterprise",
+          "excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/netomi-2026",
+          "publishedAt": "2026-11-30T08:00:00.000Z",
           "technologies": [
-            "Next.js",
-            "GitHub"
+            "OpenAI"
           ],
           "category": "AI",
           "scanMinutes": 1,
-          "details": [
-            "A request to modernize an application often starts with a technology question: Which framework should replace the old one? Before you choose, find out what still works. Then collect evidence that can act as a regression net for that behavior and show where modernization is necessary.",
-            "I used an evidence-first method on four public applications, from a small Node.js game to a large Java enterprise resource planning (ERP) application. Each needed a different treatment, but the way I collected evidence, chose the next experiment, and decided on possible proof points was repeatable.",
-            "This post walks through that process so you can apply it to one application of your own. It also shows how to encode the procedure in a GitHub Copilot agent skill while keeping architectural judgment with the people responsible for the system.",
-            "The label on an application rarely tells you enough. \"Java microservices\" doesn't tell you which Java Development Kit (JDK) runs in production, where that version is pinned, whether the tests execute, or which interfaces other systems depend on. \"Legacy monolith\" doesn't tell you whether the business core is broken or whether one retired platform dependency prevents the application from starting.",
-            "Before you recommend a change, build a small evidence inventory:"
-          ]
+          "details": []
         },
         {
-          "id": "a9bc069d7df21121",
-          "title": "Introducing Search for Agents",
-          "excerpt": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support.",
-          "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/search-for-agents/",
-          "publishedAt": "2026-11-25T14:00:00.000Z",
+          "id": "ed36a6f663ddfbb0",
+          "title": "People must remain in control of the future",
+          "excerpt": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "publishedAt": "2026-11-30T00:00:00.000Z",
           "technologies": [
-            "Software Engineering"
+            "OpenAI"
           ],
           "category": "AI",
           "scanMinutes": 1,
-          "details": [
-            "AI Search , our service that indexes your content and lets you add search to any application or agent without having to build an entire retrieval infrastructure, has supported adding your website as a data source for a while now, automatically crawling, converting and indexing its pages.",
-            "Still, setting up an AI Search instance for your website requires manually creating and configuring it initially, and then doing all the integration work to get the search endpoints available from your domain and to make sure that agents know where to find the index and know how to use it.",
-            "The idea follows naturally from Markdown for Agents , where Cloudflare's network converts any HTML page to Markdown in real time for enabled zones using content negotiation headers.",
-            "Similarly, Search for Agents leverages the power of AI Search by automatically creating an index for your zone and exposing APIs that any AI agent can discover and use to search your website, under your domain, all done at the network level.",
-            "You can enable Search for Agents using the API, or by going to the dashboard in your zone page, under Quick Actions :"
-          ]
+          "details": []
         }
       ]
     },
@@ -72,24 +59,23 @@
       "name": "Backend",
       "articles": [
         {
-          "id": "b0689cf87ab570a4",
-          "title": "OpenAI and Cisco introduce Shirudo",
-          "excerpt": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/introducing-shirudo",
-          "publishedAt": "2026-11-23T21:20:00.000Z",
+          "id": "2095bf3e0f1c4325",
+          "title": "Post-quantum cryptography is still safe",
+          "excerpt": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+          "publishedAt": "2026-12-01T01:04:14.000Z",
           "technologies": [
-            "Linux",
-            "OpenAI"
+            "Software Engineering"
           ],
           "category": "Backend",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/index/introducing-shirudo/ OpenAI and Cisco are launching Shirudo, an open-source runtime that helps teams protect Linux systems while they roll out patches.",
-            "In a controlled test, a Codex-generated shield blocked a Java4Shell exploit attempt against a running Elasticsearch service without requiring a restart.",
-            "We’re inviting developers, security researchers, and infrastructure operators across the industry to help develop the project further.",
-            "The project brings together OpenAI’s frontier AI, security and infrastructure research and Cisco’s infrastructure and security expertise to help protect the systems people rely on every day.",
-            "Testing and deploying a patch can still take days or weeks."
+            "On November 30, Anthropic published four math papers about lattice-based cryptography , along with their Lean formalization.",
+            "The main paper uncovers new strategies that may help tackle the lattice-based math problems that underpin widely used post-quantum cryptography algorithms, ML-DSA and ML-KEM.",
+            "This research is purely theoretical, and does not impact the security of deployed cryptosystems.",
+            "Your encrypted data and Internet connections are still safe, and so is your infrastructure protected by Cloudflare.",
+            "We remain committed to swiftly upgrading the Internet to post-quantum cryptography: we began our migration in 2019, enabled post-quantum encryption for all websites and APIs in 2022, and as of the date of this post, 73% of human traffic to Cloudflare is post-quantum encrypted."
           ]
         }
       ]
@@ -160,33 +146,28 @@
       ]
     },
     {
-      "name": "DevOps",
-      "articles": [
-        {
-          "id": "2e31644f6487f318",
-          "title": "Kubernetes v1.38 Sneak Peek",
-          "excerpt": "As we get closer to the release date for Kubernetes v1.38, the project develops and matures, features may be deprecated, removed, or replaced with better ones for the project's overall health. This blog post outlines some of the planned changes for the Kubernetes v1.38 release that the release team feels you…",
-          "source": "Kubernetes Blog",
-          "url": "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/",
-          "publishedAt": "2026-11-23T16:00:00.000Z",
-          "technologies": [
-            "Kubernetes"
-          ],
-          "category": "DevOps",
-          "scanMinutes": 1,
-          "details": [
-            "This blog post outlines some of the planned changes for the Kubernetes v1.38 release that the release team feels you should be aware of for the continued maintenance of your Kubernetes environment and keeping up to date with the latest changes.",
-            "The information listed below is based on the current status of the v1.38 release and may change before the actual release date.",
-            "kubectl has used WebSockets instead of SPDY by default for kubectl exec , attach and cp since v1.30, and for kubectl port-forward since v1.31.",
-            "The KUBECTL_REMOTE_COMMAND_WEBSOCKETS and KUBECTL_PORT_FORWARD_WEBSOCKETS environment variables let you turn that behavior off.",
-            "These variables are going to be removed in v1.38. kubectl will then always try WebSockets first and fall back to SPDY when it needs to (the same as the current default behavior)."
-          ]
-        }
-      ]
-    },
-    {
       "name": "Security",
       "articles": [
+        {
+          "id": "dd4f35e3c7e9d2fd",
+          "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+          "excerpt": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub…",
+          "source": "GitHub Blog",
+          "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+          "publishedAt": "2026-11-30T16:00:00.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "This year, security researchers submitted over 85,000 private vulnerability reports on GitHub, more than eight times the total for all of 2025. Maintainers completed more triage decisions than in any previous full year, but report volume grew even faster, increasing the number and share of reports waiting for triage.",
+            "Private vulnerability reporting (PVR) supports this coordination, giving security researchers and maintainers a private place to disclose, discuss, and fix vulnerabilities in public repositories. GitHub introduced the feature in public beta in 2022 and made it generally available in 2023 .",
+            "Since then, PVR adoption has accelerated. More repositories have opened private reporting channels; more researchers are using them; and maintainers are accepting, closing, and remediating more reports.",
+            "This growth is good for open source security. It also presents an operational challenge: helping maintainers evaluate a rapidly growing volume of reports without allowing important vulnerabilities to go unnoticed.",
+            "This post examines aggregate PVR trends from the feature's launch through August 2026, including adoption, report volume, triage, response times, remediation activity, credits, and advisory metadata. It does not analyze private report text or identify individual reporters."
+          ]
+        },
         {
           "id": "c851a250df92def9",
           "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
@@ -300,26 +281,6 @@
             "At GitHub Universe this year we brought our brand new GitHub x Omnitype Bauer Lite Keyboard Kit to the Makerspace for our attendees to build.",
             "If you like building keyboards, you'll want the details.",
             "Each GitHub-exclusive Bauer Lite kit arrives in a randomly selected color combination and includes a hot-swap PCB with RGB underglow, Omnitype Hawk linear switches, dye-sublimated PBT keycaps, and the essential hardware and tools for a hands-on custom build."
-          ]
-        },
-        {
-          "id": "7c512829bf524dd8",
-          "title": "GitHub availability report: October 2026",
-          "excerpt": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: October 2026 appeared first on The GitHub Blog .",
-          "source": "GitHub Blog",
-          "url": "https://github.blog/news-insights/company-news/github-availability-report-october-2026/",
-          "publishedAt": "2026-11-13T00:20:16.000Z",
-          "technologies": [
-            "GitHub"
-          ],
-          "category": "Developer Tools",
-          "scanMinutes": 1,
-          "details": [
-            "We continue to share monthly updates on the work behind GitHub's availability and reliability.",
-            "The short version of October: we added substantial independently scalable Azure capacity and removed several ways that failures could escalate. However, write outages, monitoring gaps during data migrations, and a regional network disruption reinforced the need for capacity growth to be paired with safer operations, stronger isolation, and validated regional recovery.",
-            "As of November 9, 140 of 151 production services and 32 of 50 MySQL primaries were running in Azure Central US. Azure served 63% of migrated-service reads, 66% of monolith reads, and 52% of Git reads. We also completed a compute expansion across all nine Central US Kubernetes clusters, more than doubling capacity.",
-            "That capacity is already carrying real growth. Migrated-service traffic has increased 82% since March, with Central US absorbing the growth beyond the highest weekly-average load previously served from our existing datacenter. This gives GitHub more room to grow without pushing the original environment beyond its prior operating range.",
-            "We also made several targeted reliability improvements."
           ]
         }
       ]
