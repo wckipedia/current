@@ -1,16 +1,37 @@
 {
   "week": "2026-W49",
-  "generatedAt": "2026-12-01T10:58:04.765Z",
+  "generatedAt": "2026-12-02T16:49:20.362Z",
   "sections": [
     {
       "name": "AI",
       "articles": [
         {
-          "id": "38e7f0747aa5534c",
+          "id": "0401b870b873a31e",
+          "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+          "excerpt": "I work on latency-sensitive AI inference services, where understanding why requests slow down matters. CPU utilization is one of the first things I check when investigating performance issues. But it doesn't tell me whether workloads are waiting for CPU time. That distinction made me interested in Linux…",
+          "source": "Kubernetes Blog",
+          "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+          "publishedAt": "2026-12-01T18:00:00.000Z",
+          "technologies": [
+            "Kubernetes",
+            "Linux"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "That distinction made me interested in Linux Pressure Stall Information (PSI). A node can be fully utilized with two tasks running on two CPUs, or with six tasks competing for those same CPUs. CPU utilization looks similar in both cases, but the amount of waiting can be very different.",
+            "PSI measures that waiting. Kubernetes exposes PSI through the kubelet, and the metrics are stable from Kubernetes v1.36 .",
+            "I wanted to see the difference for myself, so I ran the same workload in two configurations on a Kubernetes node restricted to two CPUs. In both runs, kubectl top showed the node using 2001m of CPU, meaning both CPUs were fully busy. But CPU pressure was 0.33% in the first run and 99.63% in the second.",
+            "CPU PSI measures how much of the time at least one task was ready to run but waiting for CPU. This is reported as some . An avg10 of 25% means that, over roughly the last 10 seconds, at least one task was waiting about a quarter of the time.",
+            "The kernel reports some as averages over the last 10, 60, and 300 seconds ( avg10 , avg60 , avg300 ). I use avg10 , because it reacts quickly when the workload changes. PSI also reports full , the share of time when all tasks were waiting at once; I don't use it here."
+          ]
+        },
+        {
+          "id": "b972b6e5c46914ab",
           "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
           "excerpt": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
           "source": "GitHub Blog",
-          "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
           "publishedAt": "2026-11-30T17:30:00.000Z",
           "technologies": [
             "GitHub"
@@ -18,51 +39,27 @@
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Agents are writing more of our code every day, and every pull request still needs a review before it merges. Human reviewers can't read every line of that growing volume, so teams are using AI to help.",
+            "Agents are writing more of our code every day, and every pull request still needs a review before it merges. Human reviewers can’t read every line of that growing volume, so teams are using AI to help.",
             "An AI reviewer has to clear a hard bar, though. If it misses real bugs, nobody trusts its silence. If it buries those bugs in false alarms, nobody reads its comments.",
             "Getting both right means finding actionable bugs, keeping false positives low, and holding latency and cost in check.",
-            "At a fixed price, we've found that several smaller, independent reviewers using complementary models often outperform a single reviewer powered by a stronger model.",
-            "We used that idea to rebuild Copilot code review's Lite and Balanced tiers and to launch a new Max tier for your highest-stakes pull requests."
+            "At a fixed price, we’ve found that several smaller, independent reviewers using complementary models often outperform a single reviewer powered by a stronger model.",
+            "We used that idea to rebuild Copilot code review’s Lite and Balanced tiers and to launch a new Max tier for your highest-stakes pull requests."
           ]
         },
         {
-          "id": "c342853d324ffd16",
-          "title": "Netomi unlocks the agentic web for the enterprise",
-          "excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+          "id": "0578a492dd719d53",
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "excerpt": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
           "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/netomi-2026",
-          "publishedAt": "2026-11-30T08:00:00.000Z",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "publishedAt": "2026-12-01T16:30:00.000Z",
           "technologies": [
             "OpenAI"
           ],
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/business/customer-stories/netomi-2026/ For global enterprises, serving millions of customers has required a division of labor.",
-            "Marketing, commerce, and service each own part of the relationship and measure success against their goals.",
-            "When enterprises first used AI to interact with customers, they gave it a familiar role in that structure: the chatbot became a support agent.",
-            "An enterprise can convene specialists across the business to recognize when pursuing one team’s goals for a customer could harm the broader relationship.",
-            "However, exercising that collective judgment for millions of customers exceeds the capacity of human teams."
-          ]
-        },
-        {
-          "id": "ed36a6f663ddfbb0",
-          "title": "People must remain in control of the future",
-          "excerpt": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-          "publishedAt": "2026-11-30T00:00:00.000Z",
-          "technologies": [
-            "OpenAI"
-          ],
-          "category": "AI",
-          "scanMinutes": 1,
-          "details": [
-            "Final URL: https://openai.com/index/people-must-remain-in-control-of-the-future/ Our core belief is that AI should maximize human empowerment and ensure that people remain in control of the future.",
-            "This is both the reason to keep building AI and the reason to place limits on how capable superintelligence becomes relative to people.",
-            "AI is already accelerating scientific discovery, enabling new businesses, helping us find treatments for diseases, and strengthening our national security-including our ability to defend against cyber threats.",
-            "We believe it is imperative to continue building smarter AI.",
-            "But as we look ahead to superintelligence, we must make deliberate choices about the kind of world we want to build."
+            "Final URL: https://openai.com/index/openai-aws-reinvent-2026 Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout."
           ]
         }
       ]
@@ -158,14 +155,60 @@
       ]
     },
     {
+      "name": "DevOps",
+      "articles": [
+        {
+          "id": "9cd49359b6a91db4",
+          "title": "Announcing Docker VMM GA",
+          "excerpt": "Docker VMM is now generally available in Docker Desktop 4.101 for macOS, Windows (x86), and Linux, with faster file access and memory returned after jobs.",
+          "source": "Docker Blog",
+          "url": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
+          "publishedAt": "2026-12-01T14:07:23.000Z",
+          "technologies": [
+            "Docker",
+            "Linux"
+          ],
+          "category": "DevOps",
+          "scanMinutes": 1,
+          "details": [
+            "Today we are announcing general availability (GA) of Docker VMM: our new virtualization layer under Docker Desktop, optimized for container workloads. Common real-world tasks are about twice as fast, and memory is automatically reclaimed when your containers finish. Available on macOS, Windows (x86), and Linux with Docker Desktop v4.101.",
+            "Docker VMM has been in beta for several months while we hardened it and iterated on performance. We will gradually transition to it as the default for new installs. If you already use Docker Desktop, nothing changes: you stay on your current backend, but you can switch if you want. The other backend solutions are still supported, so new installs can select the option that is best for you.",
+            "Docker Desktop makes it easy to run Linux containers on Mac and Windows. To support this, it creates and manages a Linux VM for you and handles the complex integration of host networking and file sharing, so containers run fast and stay isolated from your machine. The virtual machine monitor (VMM) creates that VM using the native host OS virtualization tools.",
+            "Docker Desktop has previously relied on third-party VMM technologies. Now it runs on Docker VMM, built by us from the ground up. That means we own the full stack, can tune every part of the engine for container workloads, and keep improving it on our own schedule. That gives you:",
+            "Performance. The VMM is built for running containers, so we can optimize the paths you feel: file sharing, disk, and memory."
+          ]
+        }
+      ]
+    },
+    {
       "name": "Security",
       "articles": [
         {
-          "id": "dd4f35e3c7e9d2fd",
+          "id": "3b737076aa85219a",
+          "title": "Varlock is joining Cloudflare",
+          "excerpt": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+          "publishedAt": "2026-12-02T14:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "Can you keep a secret? Varlock , the open-source toolkit for managing environment variables and secrets, is joining Cloudflare. But don’t worry, Varlock will remain actively developed, open source (MIT), and vendor-neutral for everyone.",
+            "Secrets management underpins almost every application, yet most projects lack a single source of truth and rely on bespoke logic to load and validate configuration.",
+            "Coding agents turned this fragile chore into an immediate security risk.",
+            "Together, we are investing in an open standard for environment configuration and bringing Varlock’s first-principles approach to Cloudflare Secrets Store and the rest of Cloudflare's Developer Platform.",
+            "To figure out which environment variables an application needs, you usually piece together clues from a stale .env.example file, a README, custom validation code, and comments scattered across the repository. Sensitive API keys sit in plaintext .env files on developer laptops, move over chat messages, and end up copied into multiple dashboards. Rotating a key becomes a chore teams put off until something leaks."
+          ]
+        },
+        {
+          "id": "bf01440d21fc771b",
           "title": "Private vulnerability reporting is reshaping open source security on GitHub",
           "excerpt": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub…",
           "source": "GitHub Blog",
-          "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+          "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
           "publishedAt": "2026-11-30T16:00:00.000Z",
           "technologies": [
             "GitHub"
@@ -177,7 +220,7 @@
             "Private vulnerability reporting (PVR) supports this coordination, giving security researchers and maintainers a private place to disclose, discuss, and fix vulnerabilities in public repositories. GitHub introduced the feature in public beta in 2022 and made it generally available in 2023 .",
             "Since then, PVR adoption has accelerated. More repositories have opened private reporting channels; more researchers are using them; and maintainers are accepting, closing, and remediating more reports.",
             "This growth is good for open source security. It also presents an operational challenge: helping maintainers evaluate a rapidly growing volume of reports without allowing important vulnerabilities to go unnoticed.",
-            "This post examines aggregate PVR trends from the feature's launch through August 2026, including adoption, report volume, triage, response times, remediation activity, credits, and advisory metadata. It does not analyze private report text or identify individual reporters."
+            "This post examines aggregate PVR trends from the feature’s launch through August 2026, including adoption, report volume, triage, response times, remediation activity, credits, and advisory metadata. It does not analyze private report text or identify individual reporters."
           ]
         },
         {
@@ -198,26 +241,6 @@
             "Cloudflare WAF blocks ruby2shell for all customers, including those on the Free plan. We have added two rules to both the Cloudflare Free Managed Ruleset and the Cloudflare Managed Ruleset, with Block as the default action: one for ruby2shell and one for GHSA-87fm-7w84-j2px, a related integer overflow in Ruby string case conversion fixed in the same releases.",
             "The WAF is a compensating control, not a replacement for patching. Exploits can reach the bug through paths a WAF does not see, and the only complete fix is to upgrade Ruby. Our team continues to monitor attack traffic and will update the rules as new techniques appear. You can track rule changes in the WAF changelog and get the latest on the vulnerability in the Cloudflare Zero Wire briefing .",
             "Cloudflare has patched its own systems that use Ruby, and we have found no indication of compromise."
-          ]
-        },
-        {
-          "id": "17fab3637860c9a7",
-          "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
-          "excerpt": "Five memory corruption bugs in nginx, called nginx2root, can let an unauthenticated attacker run code on a server. Here’s how they work, and why origins behind Cloudflare's proxy are shielded from the most serious of these bugs.",
-          "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/nginx2root/",
-          "publishedAt": "2026-11-20T01:58:29.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "Security",
-          "scanMinutes": 1,
-          "details": [
-            "On November 18, 2026, F5 and nginx.org disclosed ten vulnerabilities in nginx.",
-            "Five of them, detailed by the Xint research team and published under the name nginx2root , are memory corruption flaws that an unauthenticated attacker can use to crash an nginx worker or, per Xint's research, run commands on the server.",
-            "Xint also found a Linux kernel bug that turns that foothold into root on the host, including from inside a Docker container.",
-            "Other teams found the two HTTP/2 bugs independently: F5 also credits Rapid7, Wiz Research and Ikotas Labs for CVE-2026-123007, and Metnir, Wiz Research, and Palo Alto Networks Unit 42 for CVE-2026-123633.",
-            "nginx is an HTTP web server that also serves as reverse proxy, content cache, load balancer, TCP/UDP proxy server, and mail proxy server. nginx runs a large share of the world's web servers, so this is a patch-now event."
           ]
         }
       ]
@@ -251,11 +274,11 @@
       "name": "Open Source",
       "articles": [
         {
-          "id": "5f364a8612fd0351",
+          "id": "bb116fd88398543a",
           "title": "The best things in open source are built together",
           "excerpt": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion. The post The best things in open source are built together appeared first on The GitHub Blog .",
           "source": "GitHub Blog",
-          "url": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+          "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
           "publishedAt": "2026-11-19T16:00:00.000Z",
           "technologies": [
             "GitHub"
@@ -263,10 +286,10 @@
           "category": "Open Source",
           "scanMinutes": 1,
           "details": [
-            "In 2026, public contributions on GitHub soared to 2.5 billion , more than double last year's total of 1.12 billion. It goes to show how open source remains a powerful mechanism for developers to build, share, and grow communities.",
-            "Open source is how I began my GitHub journey. I contributed to Processing Foundation by adding alt-text to images on the p5.js website. This was the first time I felt included in a software development space as someone with a background in traditional fine arts and design. It was the first time I made a fork, opened a pull request, and merged code on a repo that wasn't mine.",
+            "In 2026, public contributions on GitHub soared to 2.5 billion , more than double last year’s total of 1.12 billion. It goes to show how open source remains a powerful mechanism for developers to build, share, and grow communities.",
+            "Open source is how I began my GitHub journey. I contributed to Processing Foundation by adding alt-text to images on the p5.js website. This was the first time I felt included in a software development space as someone with a background in traditional fine arts and design. It was the first time I made a fork, opened a pull request, and merged code on a repo that wasn’t mine.",
             "Working at GitHub, you hear stories like mine everywhere. Open source is foundational to us not only as a business but also for who we are as the people who build it! We recently launched two new open source projects to share with the community: Replica , an open-source design harness, and the Open Source Accessibility Framework .",
-            "I attended John Maeda's session with Qianqian Ye, Director of Creative Technology at Processing Foundation, at GitHub Universe titled, \"Sketching with code in the age of AI.\" This session talked about the power of the open source community and reminded me how important it is to our developer ecosystem.",
+            "I attended John Maeda’s session with Qianqian Ye, Director of Creative Technology at Processing Foundation, at GitHub Universe titled, “Sketching with code in the age of AI.” This session talked about the power of the open source community and reminded me how important it is to our developer ecosystem.",
             "It is the reason AI tooling understands different coding languages so well, how developers hacked agent harnesses to be more efficient, and why new AI companies have formed."
           ]
         }
@@ -276,11 +299,27 @@
       "name": "Developer Tools",
       "articles": [
         {
-          "id": "215487d78b45f131",
+          "id": "02aec8b53abe4b23",
+          "title": "Bringing dots to more people in ChatGPT",
+          "excerpt": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+          ]
+        },
+        {
+          "id": "40ac33f40767aef9",
           "title": "These are the gifts developers will actually want",
-          "excerpt": "The developer you're shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog .",
+          "excerpt": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog .",
           "source": "GitHub Blog",
-          "url": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+          "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
           "publishedAt": "2026-11-24T16:00:00.000Z",
           "technologies": [
             "GitHub"
@@ -288,10 +327,10 @@
           "category": "Developer Tools",
           "scanMinutes": 1,
           "details": [
-            "Some people tell you exactly what they want for the holidays, but some people just don't. The gifts, the decor, the food, for all of it, you have to guess at what they might like. You trawl thousands of gift guide lists titled \"the definitive gift guide for 2026,\" but none of the guides are quite right for that special person. That is, until this one came along.",
-            "We won't say it's the definitive guide for the developer in your life (or for yourself, we won't judge), but we have brought together a few of our favorite pieces from the GitHub Shop for you to pick from.",
+            "Some people tell you exactly what they want for the holidays, but some people just don’t. The gifts, the decor, the food, for all of it, you have to guess at what they might like. You trawl thousands of gift guide lists titled “the definitive gift guide for 2026,” but none of the guides are quite right for that special person. That is, until this one came along.",
+            "We won’t say it’s the definitive guide for the developer in your life (or for yourself, we won’t judge), but we have brought together a few of our favorite pieces from the GitHub Shop for you to pick from.",
             "At GitHub Universe this year we brought our brand new GitHub x Omnitype Bauer Lite Keyboard Kit to the Makerspace for our attendees to build.",
-            "If you like building keyboards, you'll want the details.",
+            "If you like building keyboards, you’ll want the details.",
             "Each GitHub-exclusive Bauer Lite kit arrives in a randomly selected color combination and includes a hot-swap PCB with RGB underglow, Omnitype Hawk linear switches, dye-sublimated PBT keycaps, and the essential hardware and tools for a hands-on custom build."
           ]
         }
