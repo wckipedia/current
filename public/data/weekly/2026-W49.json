@@ -1,6 +1,6 @@
 {
   "week": "2026-W49",
-  "generatedAt": "2026-12-02T16:49:20.362Z",
+  "generatedAt": "2026-12-02T17:29:49.311Z",
   "sections": [
     {
       "name": "AI",
@@ -59,7 +59,11 @@
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/index/openai-aws-reinvent-2026 Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout."
+            "Final URL: https://openai.com/index/openai-aws-reinvent-2026/ Today, we’re expanding our work with AWS to help enterprises strengthen their cyber defenses and put AI into production with Cyber models on Amazon Bedrock, credits for eligible customers, and joint engineering support.",
+            "In less than 6 months running on Bedrock, OpenAI models have grown faster than any other provider.",
+            "Last month, we made it easier for companies to buy ChatGPT Enterprise through AWS Marketplace.",
+            "This is part of our broader partnership with AWS: helping customers put OpenAI to work in the environments they already trust.",
+            "Developers can build with Astra and our other frontier models, and use Codex on Amazon Bedrock."
           ]
         }
       ]
