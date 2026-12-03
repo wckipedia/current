@@ -1,69 +1,64 @@
 {
   "week": "2026-W49",
-  "generatedAt": "2026-12-02T17:29:49.311Z",
+  "generatedAt": "2026-12-03T21:01:01.122Z",
   "sections": [
     {
       "name": "AI",
       "articles": [
         {
-          "id": "0401b870b873a31e",
-          "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
-          "excerpt": "I work on latency-sensitive AI inference services, where understanding why requests slow down matters. CPU utilization is one of the first things I check when investigating performance issues. But it doesn't tell me whether workloads are waiting for CPU time. That distinction made me interested in Linux…",
-          "source": "Kubernetes Blog",
-          "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
-          "publishedAt": "2026-12-01T18:00:00.000Z",
+          "id": "ec7310aae10d9a16",
+          "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+          "excerpt": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/",
+          "publishedAt": "2026-12-03T12:13:29.000Z",
           "technologies": [
-            "Kubernetes",
-            "Linux"
+            "Software Engineering"
           ],
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "That distinction made me interested in Linux Pressure Stall Information (PSI). A node can be fully utilized with two tasks running on two CPUs, or with six tasks competing for those same CPUs. CPU utilization looks similar in both cases, but the amount of waiting can be very different.",
-            "PSI measures that waiting. Kubernetes exposes PSI through the kubelet, and the metrics are stable from Kubernetes v1.36 .",
-            "I wanted to see the difference for myself, so I ran the same workload in two configurations on a Kubernetes node restricted to two CPUs. In both runs, kubectl top showed the node using 2001m of CPU, meaning both CPUs were fully busy. But CPU pressure was 0.33% in the first run and 99.63% in the second.",
-            "CPU PSI measures how much of the time at least one task was ready to run but waiting for CPU. This is reported as some . An avg10 of 25% means that, over roughly the last 10 seconds, at least one task was waiting about a quarter of the time.",
-            "The kernel reports some as averages over the last 10, 60, and 300 seconds ( avg10 , avg60 , avg300 ). I use avg10 , because it reacts quickly when the workload changes. PSI also reports full , the share of time when all tasks were waiting at once; I don't use it here."
+            "Ten years ago, and just two years after having dramatically improved security on the Internet by rolling out Universal SSL , Cloudflare decided that the future was post-quantum and that, given our scale, we had a responsibility to be part of leading the process of helping build a post-quantum Internet.",
+            "Our first blog post on post-quantum encryption, announcing open-source post-quantum code , dates to 2017.",
+            "Seven years ago we wrote about our experiments with Google on post-quantum TLS .",
+            "Four years ago, we allowed our customers to enable post-quantum encrypted TLS on their domains and upgraded Cloudflare Tunnel to support post-quantum encryption .",
+            "Three years ago we made post-quantum encryption available to all customers , for free."
           ]
         },
         {
-          "id": "b972b6e5c46914ab",
-          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-          "excerpt": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
-          "source": "GitHub Blog",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-          "publishedAt": "2026-11-30T17:30:00.000Z",
-          "technologies": [
-            "GitHub"
-          ],
-          "category": "AI",
-          "scanMinutes": 1,
-          "details": [
-            "Agents are writing more of our code every day, and every pull request still needs a review before it merges. Human reviewers can’t read every line of that growing volume, so teams are using AI to help.",
-            "An AI reviewer has to clear a hard bar, though. If it misses real bugs, nobody trusts its silence. If it buries those bugs in false alarms, nobody reads its comments.",
-            "Getting both right means finding actionable bugs, keeping false positives low, and holding latency and cost in check.",
-            "At a fixed price, we’ve found that several smaller, independent reviewers using complementary models often outperform a single reviewer powered by a stronger model.",
-            "We used that idea to rebuild Copilot code review’s Lite and Balanced tiers and to launch a new Max tier for your highest-stakes pull requests."
-          ]
-        },
-        {
-          "id": "0578a492dd719d53",
-          "title": "OpenAI and AWS expand partnership at re:Invent",
-          "excerpt": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+          "id": "3e66faa090f5761e",
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "excerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
           "source": "OpenAI News",
-          "url": "https://openai.com/index/openai-aws-reinvent-2026",
-          "publishedAt": "2026-12-01T16:30:00.000Z",
+          "url": "https://openai.com/business/customer-stories/pillsbury",
+          "publishedAt": "2026-12-03T08:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/business/customer-stories/pillsbury/ How did Pillsbury word a particular provision in comparable M&A deals over the past five years?",
+            "For Chief AI Officer Oz Benamram, that question illustrates the potential of AI to make the firm’s accumulated knowledge easier for lawyers to use.",
+            "Pillsbury Winthrop Shaw Pittman LLP advises clients on business and regulatory matters across industries including energy, financial services, real estate, and technology.",
+            "Benamram’s ambition is to help its lawyers bring relevant prior work into the decisions they make for clients.",
+            "Oz Benamram at the Legal Summit > “What are the processes?"
+          ]
+        },
+        {
+          "id": "b29cd02dde08de01",
+          "title": "The demand for frontier intelligence",
+          "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "publishedAt": "2026-12-02T20:00:00.000Z",
           "technologies": [
             "OpenAI"
           ],
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/index/openai-aws-reinvent-2026/ Today, we’re expanding our work with AWS to help enterprises strengthen their cyber defenses and put AI into production with Cyber models on Amazon Bedrock, credits for eligible customers, and joint engineering support.",
-            "In less than 6 months running on Bedrock, OpenAI models have grown faster than any other provider.",
-            "Last month, we made it easier for companies to buy ChatGPT Enterprise through AWS Marketplace.",
-            "This is part of our broader partnership with AWS: helping customers put OpenAI to work in the environments they already trust.",
-            "Developers can build with Astra and our other frontier models, and use Codex on Amazon Bedrock."
+            "Final URL: https://openai.com/index/the-demand-for-frontier-intelligence Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page."
           ]
         }
       ]
@@ -84,11 +79,11 @@
           "category": "Backend",
           "scanMinutes": 1,
           "details": [
+            "Dec. 3, 2026: Based on our own risk analysis and the NSA’s joint statement, we have accelerated our timeline to be fully post-quantum from 2029 to 2027. The results we discuss below are still accurate.",
             "On November 30, Anthropic published four math papers about lattice-based cryptography , along with their Lean formalization.",
             "The main paper uncovers new strategies that may help tackle the lattice-based math problems that underpin widely used post-quantum cryptography algorithms, ML-DSA and ML-KEM.",
             "This research is purely theoretical, and does not impact the security of deployed cryptosystems.",
-            "Your encrypted data and Internet connections are still safe, and so is your infrastructure protected by Cloudflare.",
-            "We remain committed to swiftly upgrading the Internet to post-quantum cryptography: we began our migration in 2019, enabled post-quantum encryption for all websites and APIs in 2022, and as of the date of this post, 73% of human traffic to Cloudflare is post-quantum encrypted."
+            "Your encrypted data and Internet connections are still safe, and so is your infrastructure protected by Cloudflare."
           ]
         }
       ]
@@ -96,6 +91,20 @@
     {
       "name": "Cloud",
       "articles": [
+        {
+          "id": "5bd1befd09e03063",
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "publishedAt": "2026-12-02T08:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": []
+        },
         {
           "id": "6c9e35ea9179d576",
           "title": "Probing DNS at Cloudflare",
@@ -115,52 +124,28 @@
             "For us, the answer was to extend Flamingo, the end-to-end testing framework we were already using to run hundreds of millions of tests a day against Cloudflare's edge. This post covers how Flamingo's modular design lets us add DNS support, how we measure propagation, and how those measurements now decide whether a release goes ahead or gets rolled back.",
             "At Cloudflare we’re obsessed with improving performance and safety for our customers. It’s crucial that our code is tested constantly, both at scale and against the real Cloudflare edge that our users operate in. That’s one reason why we created a tool called Flamingo: to measure the behavior of our production environments and make sure that code in lower-tier environments behaves as expected."
           ]
-        },
-        {
-          "id": "dee94a929dea9fb9",
-          "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
-          "excerpt": "phpAfterShell is a critical flaw in PHP's default session handler that can lead to code execution. Cloudflare WAF blocks it for all customers, including Free plans, and adds new rules for other PHP flaws fixed in the same release.",
-          "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/phpaftershell-waf-protection/",
-          "publishedAt": "2026-11-20T20:00:45.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "Cloud",
-          "scanMinutes": 1,
-          "details": [
-            "On November 19, 2026, the security research company depthfirst disclosed phpAfterShell (CVE-2026-126714) , a vulnerability in PHP's default file-based session handler that can lead to remote code execution.",
-            "Under the Common Vulnerability Scoring System (CVSS) 4.0, it scores 9.2 out of 10 (Critical).",
-            "The PHP project fixed it the same day in versions 8.2.36, 8.3.37, 8.4.28, 8.5.13, and 8.6.0.",
-            "These releases fix 16 other security vulnerabilities, six of them also rated critical.",
-            "Cloudflare’s web application firewall (WAF) blocks known phpAfterShell attack patterns, including for customers on the Free plan."
-          ]
-        },
-        {
-          "id": "32c1e05692d04a88",
-          "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
-          "excerpt": "On November 3, 2026 U.S. voters headed to the polls. Here’s what Cloudflare data across more than 1,400 protected sites tells us about Election Day Internet traffic and cyberattacks.",
-          "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/internet-traffic-2026-us-election/",
-          "publishedAt": "2026-11-19T14:00:00.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "Cloud",
-          "scanMinutes": 1,
-          "details": [
-            "Visitors to government election websites surged 363% on November 3, the date of the 2026 midterm elections in the United States. Across Cloudflare's election protection programs, we also detected a significant shift in the types and timing of cyberattacks throughout 2026.",
-            "Unlike what we saw in other recent elections, attackers focused on gaining access to internal systems and data, rather than knocking websites offline.",
-            "Government election websites faced website vulnerability attempts 180 times more often than denial-of-service (DDoS) attacks, and at roughly ten times the rate of Cloudflare's broader customer base.",
-            "We also found evidence of at least one attempt to exploit a recently disclosed critical PHP vulnerability on a state government voting website in the Western United States.",
-            "These attacks peaked in late October, several weeks before the election."
-          ]
         }
       ]
     },
     {
       "name": "DevOps",
       "articles": [
+        {
+          "id": "945434b71ed25cba",
+          "title": "How we measure alignment",
+          "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "publishedAt": "2026-12-03T12:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "DevOps",
+          "scanMinutes": 1,
+          "details": [
+            "We explain what each approach can reveal and where it falls short."
+          ]
+        },
         {
           "id": "9cd49359b6a91db4",
           "title": "Announcing Docker VMM GA",
@@ -188,6 +173,26 @@
       "name": "Security",
       "articles": [
         {
+          "id": "a631707a165c2178",
+          "title": "How do you build securely when AI is writing more of the code?",
+          "excerpt": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+          "publishedAt": "2026-12-02T18:30:34.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "Your agent has finished making a change. The tests pass, and the code looks plausible, but you don't have the time to closely review every line. How do you know what you're shipping is secure?",
+            "AI agents are accelerating software development, but they can also unintentionally introduce vulnerable code, expose secrets, or suggest nonexistent dependencies.",
+            "As AI-generated code scales across repositories and languages, security becomes increasingly critical.",
+            "From January to October 2026, GitHub detected over 200 million vulnerabilities, based on internal data.",
+            "This represents a 100% increase year over year, underscoring the growing need to secure code at scale."
+          ]
+        },
+        {
           "id": "3b737076aa85219a",
           "title": "Varlock is joining Cloudflare",
           "excerpt": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
@@ -208,43 +213,23 @@
           ]
         },
         {
-          "id": "bf01440d21fc771b",
-          "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-          "excerpt": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub…",
-          "source": "GitHub Blog",
-          "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-          "publishedAt": "2026-11-30T16:00:00.000Z",
+          "id": "29451cfad35c65c6",
+          "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+          "excerpt": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/godaddy",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
           "technologies": [
-            "GitHub"
+            "OpenAI"
           ],
           "category": "Security",
           "scanMinutes": 1,
           "details": [
-            "This year, security researchers submitted over 85,000 private vulnerability reports on GitHub, more than eight times the total for all of 2025. Maintainers completed more triage decisions than in any previous full year, but report volume grew even faster, increasing the number and share of reports waiting for triage.",
-            "Private vulnerability reporting (PVR) supports this coordination, giving security researchers and maintainers a private place to disclose, discuss, and fix vulnerabilities in public repositories. GitHub introduced the feature in public beta in 2022 and made it generally available in 2023 .",
-            "Since then, PVR adoption has accelerated. More repositories have opened private reporting channels; more researchers are using them; and maintainers are accepting, closing, and remediating more reports.",
-            "This growth is good for open source security. It also presents an operational challenge: helping maintainers evaluate a rapidly growing volume of reports without allowing important vulnerabilities to go unnoticed.",
-            "This post examines aggregate PVR trends from the feature’s launch through August 2026, including adoption, report volume, triage, response times, remediation activity, credits, and advisory metadata. It does not analyze private report text or identify individual reporters."
-          ]
-        },
-        {
-          "id": "c851a250df92def9",
-          "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
-          "excerpt": "ruby2shell lets attackers corrupt memory in default Rails and Sinatra apps without logging in. Cloudflare WAF blocks it for every customer, including Free plans. Upgrade Ruby now, and use the WAF to cover the gap.",
-          "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
-          "publishedAt": "2026-11-20T20:24:38.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "Security",
-          "scanMinutes": 1,
-          "details": [
-            "On November 19, 2026, the Ruby team disclosed ruby2shell ( CVE-2026-132825 ), a heap buffer overflow in the way Ruby changes the case of strings. Ruby rates the flaw Critical and says it is aware of proofs of concept that achieve remote code execution in some scenarios. Fixes shipped in Ruby 3.3.14, 3.4.13, and 4.0.10 .",
-            "The reach is wide. Veria Labs reports that Ruby on Rails and classic-style Sinatra applications reach the bug in their default configuration, before any authentication. Self-hosted products that bundle Ruby, including GitLab, GitHub Enterprise Server, Mastodon, OpenProject, Discourse and Chatwoot, shipped an affected Ruby in their latest release at the time of disclosure.",
-            "Cloudflare WAF blocks ruby2shell for all customers, including those on the Free plan. We have added two rules to both the Cloudflare Free Managed Ruleset and the Cloudflare Managed Ruleset, with Block as the default action: one for ruby2shell and one for GHSA-87fm-7w84-j2px, a related integer overflow in Ruby string case conversion fixed in the same releases.",
-            "The WAF is a compensating control, not a replacement for patching. Exploits can reach the bug through paths a WAF does not see, and the only complete fix is to upgrade Ruby. Our team continues to monitor attack traffic and will update the rules as new techniques appear. You can track rule changes in the WAF changelog and get the latest on the vulnerability in the Cloudflare Zero Wire briefing .",
-            "Cloudflare has patched its own systems that use Ruby, and we have found no indication of compromise."
+            "Final URL: https://openai.com/business/customer-stories/godaddy/ GoDaddy helps millions of entrepreneurs build and grow their businesses, from securing a domain and establishing a web presence to accepting payments.",
+            "To protect those businesses, GoDaddy has built an AI-assisted penetration-testing platform powered by OpenAI Daybreak.",
+            "The platform automates security testing for every new product or major enhancement, making testing part of product delivery.",
+            "GoDaddy relies on Daybreak Blue and Red for different parts of its security workflow.",
+            "Daybreak Blue assists developers with code review and vulnerability triage, identifying potential security issues and assessing which need attention."
           ]
         }
       ]
@@ -303,19 +288,40 @@
       "name": "Developer Tools",
       "articles": [
         {
-          "id": "02aec8b53abe4b23",
-          "title": "Bringing dots to more people in ChatGPT",
-          "excerpt": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+          "id": "4cb875fa8c036c79",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "excerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
           "source": "OpenAI News",
-          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "publishedAt": "2026-12-03T14:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/business/customer-stories/intuit/ As AI accelerates code production, it can become harder to stay on top of vulnerabilities across systems and workflows.",
+            "Intuit and OpenAI collaborated to tackle a challenge many companies share: finding security flaws in complex business workflows that span services and repositories.",
+            "Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue.",
+            "It reviews how business rules and permissions hold up across services and repositories, connecting potential vulnerabilities to the workflows they affect so engineers can validate and fix them.",
+            "The result is a review that connects issues across services to their business impact, giving engineers the context, evidence, and reproduction steps they need to understand the problem and work on a fix."
+          ]
+        },
+        {
+          "id": "cb268dfcb2ffdabc",
+          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "excerpt": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/leave-a-nest",
+          "publishedAt": "2026-12-02T20:00:00.000Z",
           "technologies": [
             "Software Engineering"
           ],
           "category": "Developer Tools",
           "scanMinutes": 1,
           "details": [
-            "Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+            "The day before a seminar, George Yoshida’s dot spotted an outdated slide.",
+            "The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
           ]
         },
         {
