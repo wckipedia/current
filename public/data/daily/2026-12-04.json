@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-03T21:35:25.078Z",
+  "generatedAt": "2026-12-04T10:41:04.522Z",
   "sourceHealth": {
     "healthy": 8,
     "attempted": 8
@@ -42,11 +42,7 @@
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/business/customer-stories/pillsbury/ How did Pillsbury word a particular provision in comparable M&A deals over the past five years?",
-            "For Chief AI Officer Oz Benamram, that question illustrates the potential of AI to make the firm’s accumulated knowledge easier for lawyers to use.",
-            "Pillsbury Winthrop Shaw Pittman LLP advises clients on business and regulatory matters across industries including energy, financial services, real estate, and technology.",
-            "Benamram’s ambition is to help its lawyers bring relevant prior work into the decisions they make for clients.",
-            "Oz Benamram at the Legal Summit > “What are the processes?"
+            "Final URL: https://openai.com/business/customer-stories/pillsbury Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page."
           ]
         },
         {
@@ -81,13 +77,7 @@
           ],
           "category": "AI",
           "scanMinutes": 1,
-          "details": [
-            "Final URL: https://openai.com/index/expanding-our-salesforce-partnership/ We’re expanding our partnership with Salesforce to bring new sales, marketing and revenue operations workflows into ChatGPT and power more Salesforce products with OpenAI models.",
-            "Additionally, Salesforce will make ChatGPT Enterprise and Codex available to all of its developers and knowledge workers.",
-            "With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI’s proactive agents.",
-            "The enhanced Salesforce plugin adds workflows from Marketing Cloud and Revenue Cloud alongside new Sales Cloud skills.",
-            "Teams that already use Salesforce can spend less time pulling together customer information and more time responding to customer needs, improving campaigns and moving deals forward, without having to move their data or replace the processes they already use."
-          ]
+          "details": []
         }
       ]
     },
@@ -287,31 +277,6 @@
       ]
     },
     {
-      "name": "Languages",
-      "articles": [
-        {
-          "id": "dd7571e60edbe9c2",
-          "title": "Announcing Rust 1.100.1",
-          "excerpt": "The Rust team has published a new point release of Rust, 1.100.1. Rust is a programming language that is empowering everyone to build reliable and efficient software. If you have a previous version of Rust installed via rustup, getting Rust 1.100.1 is as easy as: $ rustup update stable If you don't have it…",
-          "source": "Rust Blog",
-          "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
-          "publishedAt": "2026-11-27T00:00:00.000Z",
-          "technologies": [
-            "Rust"
-          ],
-          "category": "Languages",
-          "scanMinutes": 1,
-          "details": [
-            "If you have a previous version of Rust installed via rustup, getting Rust 1.100.1 is as easy as:",
-            "If you don't have it already, you can get rustup from the appropriate page on our website.",
-            "If you'd like to help us out by testing future releases, you might consider updating locally to use the beta channel ( rustup default beta ) or the nightly channel ( rustup default nightly ). Please report any bugs you might come across!",
-            "Rust 1.100.1 fixes a regression where some types were not inferred as having Iterator impls .",
-            "We reverted a change to the unstable const version of Iterator in Rust 1.100.0, which cannot actually be used by stable code, but accidentally prevented some types with valid Iterator impls from being seen as actually implementing Iterator ."
-          ]
-        }
-      ]
-    },
-    {
       "name": "Open Source",
       "articles": [
         {
@@ -372,8 +337,11 @@
           "category": "Developer Tools",
           "scanMinutes": 1,
           "details": [
-            "The day before a seminar, George Yoshida’s dot spotted an outdated slide.",
-            "The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
+            "Final URL: https://openai.com/business/customer-stories/leave-a-nest/ The day before George Yoshida was due to lead a workshop at Salesforce World Tour Tokyo in November 2026, he got a note about slide 37.",
+            "An explanation in his Google Slides deck was out of date.",
+            "His dot, an AI agent from OpenAI, had spotted the problem.",
+            "Yoshida, CIO of Leave a Nest, had confirmed that the Slack mobile app could open HTML files smaller than 1 MB.",
+            "He’d discussed it with colleagues in Slack, but the slide still said the file had to be at least 1 MB."
           ]
         },
         {
