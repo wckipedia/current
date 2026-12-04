@@ -1,6 +1,6 @@
 {
   "week": "2026-W49",
-  "generatedAt": "2026-12-04T10:41:04.522Z",
+  "generatedAt": "2026-12-04T11:05:17.116Z",
   "sections": [
     {
       "name": "AI",
@@ -38,7 +38,11 @@
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/business/customer-stories/pillsbury Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page."
+            "Final URL: https://openai.com/business/customer-stories/pillsbury/ How did Pillsbury word a particular provision in comparable M&A deals over the past five years?",
+            "For Chief AI Officer Oz Benamram, that question illustrates the potential of AI to make the firm’s accumulated knowledge easier for lawyers to use.",
+            "Pillsbury Winthrop Shaw Pittman LLP advises clients on business and regulatory matters across industries including energy, financial services, real estate, and technology.",
+            "Benamram’s ambition is to help its lawyers bring relevant prior work into the decisions they make for clients.",
+            "Oz Benamram at the Legal Summit > “What are the processes?"
           ]
         },
         {

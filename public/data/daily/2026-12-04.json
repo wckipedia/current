@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T10:41:04.522Z",
+  "generatedAt": "2026-12-04T11:05:17.116Z",
   "sourceHealth": {
     "healthy": 8,
     "attempted": 8
@@ -42,7 +42,11 @@
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/business/customer-stories/pillsbury Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page."
+            "Final URL: https://openai.com/business/customer-stories/pillsbury/ How did Pillsbury word a particular provision in comparable M&A deals over the past five years?",
+            "For Chief AI Officer Oz Benamram, that question illustrates the potential of AI to make the firm’s accumulated knowledge easier for lawyers to use.",
+            "Pillsbury Winthrop Shaw Pittman LLP advises clients on business and regulatory matters across industries including energy, financial services, real estate, and technology.",
+            "Benamram’s ambition is to help its lawyers bring relevant prior work into the decisions they make for clients.",
+            "Oz Benamram at the Legal Summit > “What are the processes?"
           ]
         },
         {
@@ -77,7 +81,13 @@
           ],
           "category": "AI",
           "scanMinutes": 1,
-          "details": []
+          "details": [
+            "Final URL: https://openai.com/index/expanding-our-salesforce-partnership/ We’re expanding our partnership with Salesforce to bring new sales, marketing and revenue operations workflows into ChatGPT and power more Salesforce products with OpenAI models.",
+            "Additionally, Salesforce will make ChatGPT Enterprise and Codex available to all of its developers and knowledge workers.",
+            "With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI’s proactive agents.",
+            "The enhanced Salesforce plugin adds workflows from Marketing Cloud and Revenue Cloud alongside new Sales Cloud skills.",
+            "Teams that already use Salesforce can spend less time pulling together customer information and more time responding to customer needs, improving campaigns and moving deals forward, without having to move their data or replace the processes they already use."
+          ]
         }
       ]
     },
