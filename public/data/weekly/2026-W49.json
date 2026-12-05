@@ -1,10 +1,30 @@
 {
   "week": "2026-W49",
-  "generatedAt": "2026-12-04T11:05:17.116Z",
+  "generatedAt": "2026-12-05T02:55:37.121Z",
   "sections": [
     {
       "name": "AI",
       "articles": [
+        {
+          "id": "7dd96501f27b5a89",
+          "title": "Expanding AI access for California’s public servants",
+          "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "publishedAt": "2026-12-04T16:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/index/expanding-ai-access-california-government/ Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools available to California’s state and local government workforce.",
+            "This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering improved services to the nearly 40 million people who call California home.",
+            "California is where OpenAI was founded and where we’re headquartered today.",
+            "We’re proud to support the public servants who serve our neighbors in city halls, county offices, and state agencies across California.",
+            "For Californians, this could mean faster processing of government applications, easier access to information about public programs, and more responsive government services."
+          ]
+        },
         {
           "id": "ec7310aae10d9a16",
           "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
@@ -26,43 +46,23 @@
           ]
         },
         {
-          "id": "3e66faa090f5761e",
-          "title": "Pillsbury is rethinking access to its collective legal knowledge",
-          "excerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+          "id": "d5586bff1aad9fb6",
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
+          "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
           "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/pillsbury",
-          "publishedAt": "2026-12-03T08:00:00.000Z",
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "publishedAt": "2026-12-04T00:00:00.000Z",
           "technologies": [
             "Software Engineering"
           ],
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/business/customer-stories/pillsbury/ How did Pillsbury word a particular provision in comparable M&A deals over the past five years?",
-            "For Chief AI Officer Oz Benamram, that question illustrates the potential of AI to make the firm’s accumulated knowledge easier for lawyers to use.",
-            "Pillsbury Winthrop Shaw Pittman LLP advises clients on business and regulatory matters across industries including energy, financial services, real estate, and technology.",
-            "Benamram’s ambition is to help its lawyers bring relevant prior work into the decisions they make for clients.",
-            "Oz Benamram at the Legal Summit > “What are the processes?"
-          ]
-        },
-        {
-          "id": "b29cd02dde08de01",
-          "title": "The demand for frontier intelligence",
-          "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-          "publishedAt": "2026-12-02T20:00:00.000Z",
-          "technologies": [
-            "OpenAI"
-          ],
-          "category": "AI",
-          "scanMinutes": 1,
-          "details": [
-            "Final URL: https://openai.com/index/the-demand-for-frontier-intelligence/ Reasoning models, which are typically used to work on harder problems over longer time horizons, have been at the core of AI capability improvements for the last two years.",
-            "A central question in the economics of model training is how people and organizations choose to use more capable models for their work.",
-            "In a new report from OpenAI Economic Research, we analyze how businesses use OpenAI’s frontier reasoning models.1 By studying how people and organizations use frontier models, we can see both where demand for more capable AI is emerging and how that demand may change as capabilities improve.",
-            "In our study, we looked at changes in business user2 behavior around the release of three new AI model families this year: GPT‑5.5 in April, GPT‑5.6 in July, and GPT‑6 in early September.",
-            "Business users are making more requests to frontier models."
+            "Final URL: https://openai.com/business/customer-stories/sierra-internal-ai-codex/ Sierra builds AI agents that help companies like DIRECTV and Rocket Mortgage deliver better customer experiences and grow their businesses.",
+            "To put the same technology to work internally, Sierra built an AI platform called Pinecone to help transform employees’ everyday work.",
+            "Allen Chen, an engineer on Sierra’s AI Acceleration team, and his colleagues used Codex⁠ both to build Pinecone and to handle employees’ tasks within it.",
+            "Allen says building an agent harness can take entire teams months.",
+            "His team wanted to move faster by using an existing harness, freeing up engineering capacity for Sierra-specific features."
           ]
         }
       ]
@@ -96,20 +96,6 @@
       "name": "Cloud",
       "articles": [
         {
-          "id": "5bd1befd09e03063",
-          "title": "Joint statement on transition to post-quantum cryptography",
-          "excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-          "publishedAt": "2026-12-02T08:00:00.000Z",
-          "technologies": [
-            "OpenAI"
-          ],
-          "category": "Cloud",
-          "scanMinutes": 1,
-          "details": []
-        },
-        {
           "id": "6c9e35ea9179d576",
           "title": "Probing DNS at Cloudflare",
           "excerpt": "At Cloudflare we’ve built tools to enable teams to extend our internal testing framework and build test tooling for networking protocols. This is the story of how this was used for DNS.",
@@ -134,6 +120,26 @@
     {
       "name": "DevOps",
       "articles": [
+        {
+          "id": "2f8160698b78175b",
+          "title": "Docker and the move to post-quantum cryptography",
+          "excerpt": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We agree with the direction, and we are speeding up our own work.",
+          "source": "Docker Blog",
+          "url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
+          "publishedAt": "2026-12-04T18:07:50.000Z",
+          "technologies": [
+            "Docker"
+          ],
+          "category": "DevOps",
+          "scanMinutes": 1,
+          "details": [
+            "Yes. There is no need to stop using Docker or change how you use Docker today. If that changes, we will notify customers directly.",
+            "Many connections to Docker already use hybrid post-quantum encryption when your client supports it, and so do Docker Hardened Images built on current base images.",
+            "We are extending hybrid key exchange to the remaining endpoints, starting with Docker Hub image pulls, and aim to cover all Docker endpoints as early in 2027 as possible.",
+            "We are also planning the move of our signing keys to stronger algorithms, and we will give advance notice before any key you verify against changes.",
+            "Keep Docker Desktop, the Docker CLI and Engine, and Docker Sandboxes up to date."
+          ]
+        },
         {
           "id": "945434b71ed25cba",
           "title": "How we measure alignment",
@@ -221,23 +227,23 @@
           ]
         },
         {
-          "id": "29451cfad35c65c6",
-          "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-          "excerpt": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/godaddy",
-          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "id": "bf01440d21fc771b",
+          "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+          "excerpt": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub…",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+          "publishedAt": "2026-11-30T16:00:00.000Z",
           "technologies": [
-            "OpenAI"
+            "GitHub"
           ],
           "category": "Security",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/business/customer-stories/godaddy/ GoDaddy helps millions of entrepreneurs build and grow their businesses, from securing a domain and establishing a web presence to accepting payments.",
-            "To protect those businesses, GoDaddy has built an AI-assisted penetration-testing platform powered by OpenAI Daybreak.",
-            "The platform automates security testing for every new product or major enhancement, making testing part of product delivery.",
-            "GoDaddy relies on Daybreak Blue and Red for different parts of its security workflow.",
-            "Daybreak Blue assists developers with code review and vulnerability triage, identifying potential security issues and assessing which need attention."
+            "This year, security researchers submitted over 85,000 private vulnerability reports on GitHub, more than eight times the total for all of 2025. Maintainers completed more triage decisions than in any previous full year, but report volume grew even faster, increasing the number and share of reports waiting for triage.",
+            "Private vulnerability reporting (PVR) supports this coordination, giving security researchers and maintainers a private place to disclose, discuss, and fix vulnerabilities in public repositories. GitHub introduced the feature in public beta in 2022 and made it generally available in 2023 .",
+            "Since then, PVR adoption has accelerated. More repositories have opened private reporting channels; more researchers are using them; and maintainers are accepting, closing, and remediating more reports.",
+            "This growth is good for open source security. It also presents an operational challenge: helping maintainers evaluate a rapidly growing volume of reports without allowing important vulnerabilities to go unnoticed.",
+            "This post examines aggregate PVR trends from the feature’s launch through August 2026, including adoption, report volume, triage, response times, remediation activity, credits, and advisory metadata. It does not analyze private report text or identify individual reporters."
           ]
         }
       ]
