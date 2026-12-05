@@ -1,6 +1,6 @@
 {
   "week": "2026-W49",
-  "generatedAt": "2026-12-05T02:55:37.121Z",
+  "generatedAt": "2026-12-05T03:41:31.959Z",
   "sections": [
     {
       "name": "AI",
@@ -58,11 +58,7 @@
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/business/customer-stories/sierra-internal-ai-codex/ Sierra builds AI agents that help companies like DIRECTV and Rocket Mortgage deliver better customer experiences and grow their businesses.",
-            "To put the same technology to work internally, Sierra built an AI platform called Pinecone to help transform employees’ everyday work.",
-            "Allen Chen, an engineer on Sierra’s AI Acceleration team, and his colleagues used Codex⁠ both to build Pinecone and to handle employees’ tasks within it.",
-            "Allen says building an agent harness can take entire teams months.",
-            "His team wanted to move faster by using an existing harness, freeing up engineering capacity for Sierra-specific features."
+            "Final URL: https://openai.com/business/customer-stories/sierra-internal-ai-codex Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page."
           ]
         }
       ]
