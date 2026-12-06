@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T02:21:27.688Z",
+  "generatedAt": "2026-12-06T03:17:48.069Z",
   "sourceHealth": {
     "healthy": 8,
     "attempted": 8
@@ -22,7 +22,11 @@
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/index/joint-statement-recent-advances-cryptography Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout."
+            "Final URL: https://openai.com/index/joint-statement-recent-advances-cryptography/ In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet.",
+            "The weaknesses are in the underlying mathematics and have always existed.",
+            "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
+            "We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly.",
+            "The government referred to these discoveries in its December 2 announcement."
           ]
         },
         {
@@ -78,11 +82,7 @@
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/business/customer-stories/sierra-internal-ai-codex/ Sierra builds AI agents that help companies like DIRECTV and Rocket Mortgage deliver better customer experiences and grow their businesses.",
-            "To put the same technology to work internally, Sierra built an AI platform called Pinecone to help transform employees’ everyday work.",
-            "Allen Chen, an engineer on Sierra’s AI Acceleration team, and his colleagues used Codex⁠ both to build Pinecone and to handle employees’ tasks within it.",
-            "Allen says building an agent harness can take entire teams months.",
-            "His team wanted to move faster by using an existing harness, freeing up engineering capacity for Sierra-specific features."
+            "Final URL: https://openai.com/business/customer-stories/sierra-internal-ai-codex Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page."
           ]
         }
       ]
