@@ -1,10 +1,26 @@
 {
   "week": "2026-W49",
-  "generatedAt": "2026-12-05T03:41:31.959Z",
+  "generatedAt": "2026-12-06T02:21:27.688Z",
   "sections": [
     {
       "name": "AI",
       "articles": [
+        {
+          "id": "4f74d0be62886077",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "excerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "publishedAt": "2026-12-05T09:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/index/joint-statement-recent-advances-cryptography Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout."
+          ]
+        },
         {
           "id": "7dd96501f27b5a89",
           "title": "Expanding AI access for California’s public servants",
@@ -43,22 +59,6 @@
             "Seven years ago we wrote about our experiments with Google on post-quantum TLS .",
             "Four years ago, we allowed our customers to enable post-quantum encrypted TLS on their domains and upgraded Cloudflare Tunnel to support post-quantum encryption .",
             "Three years ago we made post-quantum encryption available to all customers , for free."
-          ]
-        },
-        {
-          "id": "d5586bff1aad9fb6",
-          "title": "Sierra completes 3 months of work in 2 days with Codex",
-          "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-          "publishedAt": "2026-12-04T00:00:00.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "AI",
-          "scanMinutes": 1,
-          "details": [
-            "Final URL: https://openai.com/business/customer-stories/sierra-internal-ai-codex Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page."
           ]
         }
       ]
