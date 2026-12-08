@@ -1,10 +1,50 @@
 {
   "week": "2026-W50",
-  "generatedAt": "2026-12-07T03:33:44.642Z",
+  "generatedAt": "2026-12-08T07:07:57.751Z",
   "sections": [
     {
       "name": "AI",
       "articles": [
+        {
+          "id": "a0bc238f53fc8d13",
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "excerpt": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "publishedAt": "2026-12-07T16:54:29.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "An hour-long coding task can take hundreds of model calls. Most of them are routine: read a file, run a test, fix an import. A few decide whether the task succeeds. Send every call to the most capable model and you overpay for the routine ones. Send every call to an efficient model and the hard ones may fail. The engineering problem is telling them apart, turn by turn, without the decision costing more than it saves.",
+            "That's the problem GitHub Copilot Fusion is built to solve.",
+            "On the independent Artificial Analysis Coding Agent Index, Copilot Fusion Max ranks first, at about a third of the cost per task of Claude Code with Claude Opus 5.5 (max).",
+            "On Terminal-Bench 4.1, Copilot Fusion Max achieved a 71.2% resolution rate, 5.4 percentage points ahead of leading frontier models Opus 5.5 and Fable 5.2, while costing 88% less than Fable 5.2 and 57% less than Opus 5.5.",
+            "Copilot Fusion grew out of Project HydraFusion , our research preview, and is now generally available on all Copilot plans. You pick an effort level (Standard, High, or Max). For every turn, Copilot Fusion decides which models to use, how they work together, and how hard each one should think."
+          ]
+        },
+        {
+          "id": "ab2e8b3bc979f0be",
+          "title": "How to use Docker Sandboxes with Zed and Claude Code",
+          "excerpt": "Run Claude Code in Zed inside Docker Sandboxes. Connect the sandbox over ACP so the agent builds and runs containers in a microVM, away from your host Docker.",
+          "source": "Docker Blog",
+          "url": "https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/",
+          "publishedAt": "2026-12-07T17:09:52.000Z",
+          "technologies": [
+            "Docker"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Zed is great. I use it every day to write and review code, and its Agent panel lets me hand tasks to Claude Code without leaving the editor.",
+            "But I want an element of isolation for those agent sessions. I let agents run Docker commands all the time, and I don’t like them doing it against my host Docker, right next to my files and credentials.",
+            "Doing that manually is challenging. Running the agent in a plain container means mounting the Docker socket, which hands it my host Docker anyway. Setting up a separate VM for every project is slow and easy to get wrong.",
+            "Now, with Docker Sandboxes , that changes. Docker Sandboxes gives each agent session, no matter which agent, a microVM with its own Docker daemon. The agent can build and run applications, but only inside the sandbox, with only the folder I mount and only the network hosts I allow.",
+            "And I don’t have to learn anything new, because it integrates easily with Zed."
+          ]
+        },
         {
           "id": "4f74d0be62886077",
           "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -23,46 +63,6 @@
             "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
             "We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly.",
             "The government referred to these discoveries in its December 2 announcement."
-          ]
-        },
-        {
-          "id": "7dd96501f27b5a89",
-          "title": "Expanding AI access for California’s public servants",
-          "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/expanding-ai-access-california-government",
-          "publishedAt": "2026-12-04T16:00:00.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "AI",
-          "scanMinutes": 1,
-          "details": [
-            "Final URL: https://openai.com/index/expanding-ai-access-california-government/ Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools available to California’s state and local government workforce.",
-            "This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering improved services to the nearly 40 million people who call California home.",
-            "California is where OpenAI was founded and where we’re headquartered today.",
-            "We’re proud to support the public servants who serve our neighbors in city halls, county offices, and state agencies across California.",
-            "For Californians, this could mean faster processing of government applications, easier access to information about public programs, and more responsive government services."
-          ]
-        },
-        {
-          "id": "ec7310aae10d9a16",
-          "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-          "excerpt": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
-          "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/project-quantum-leap/",
-          "publishedAt": "2026-12-03T12:13:29.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "AI",
-          "scanMinutes": 1,
-          "details": [
-            "Ten years ago, and just two years after having dramatically improved security on the Internet by rolling out Universal SSL , Cloudflare decided that the future was post-quantum and that, given our scale, we had a responsibility to be part of leading the process of helping build a post-quantum Internet.",
-            "Our first blog post on post-quantum encryption, announcing open-source post-quantum code , dates to 2017.",
-            "Seven years ago we wrote about our experiments with Google on post-quantum TLS .",
-            "Four years ago, we allowed our customers to enable post-quantum encrypted TLS on their domains and upgraded Cloudflare Tunnel to support post-quantum encryption .",
-            "Three years ago we made post-quantum encryption available to all customers , for free."
           ]
         }
       ]
@@ -158,27 +158,6 @@
             "It is not possible to test this exhaustively-to put the model in every possible environment-so we rely on proxies: evaluations and observations in more constrained settings.",
             "A central research question is how well these measurements generalize to unfamiliar situations.",
             "This post outlines three approaches to alignment measurement we currently invest in at OpenAI: measuring known risks through static evals, understanding behavior in production environments, and using AI agents to adversarially elicit misalignment."
-          ]
-        },
-        {
-          "id": "9cd49359b6a91db4",
-          "title": "Announcing Docker VMM GA",
-          "excerpt": "Docker VMM is now generally available in Docker Desktop 4.101 for macOS, Windows (x86), and Linux, with faster file access and memory returned after jobs.",
-          "source": "Docker Blog",
-          "url": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
-          "publishedAt": "2026-12-01T14:07:23.000Z",
-          "technologies": [
-            "Docker",
-            "Linux"
-          ],
-          "category": "DevOps",
-          "scanMinutes": 1,
-          "details": [
-            "Today we are announcing general availability (GA) of Docker VMM: our new virtualization layer under Docker Desktop, optimized for container workloads. Common real-world tasks are about twice as fast, and memory is automatically reclaimed when your containers finish. Available on macOS, Windows (x86), and Linux with Docker Desktop v4.101.",
-            "Docker VMM has been in beta for several months while we hardened it and iterated on performance. We will gradually transition to it as the default for new installs. If you already use Docker Desktop, nothing changes: you stay on your current backend, but you can switch if you want. The other backend solutions are still supported, so new installs can select the option that is best for you.",
-            "Docker Desktop makes it easy to run Linux containers on Mac and Windows. To support this, it creates and manages a Linux VM for you and handles the complex integration of host networking and file sharing, so containers run fast and stay isolated from your machine. The virtual machine monitor (VMM) creates that VM using the native host OS virtualization tools.",
-            "Docker Desktop has previously relied on third-party VMM technologies. Now it runs on Docker VMM, built by us from the ground up. That means we own the full stack, can tune every part of the engine for container workloads, and keep improving it on our own schedule. That gives you:",
-            "Performance. The VMM is built for running containers, so we can optimize the paths you feel: file sharing, disk, and memory."
           ]
         }
       ]
