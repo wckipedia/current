@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T05:44:50.330Z",
+  "sourceHealth": {
+    "healthy": 8,
+    "attempted": 8
+  },
+  "sections": [
+    {
+      "name": "AI",
+      "articles": [
+        {
+          "id": "0b39f61a8fbb2848",
+          "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+          "excerpt": "Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand. Kueue decides when those workloads can start, and an autoscaler such as Karpenter adds the nodes they need. Until now, Kueue could admit a job before Karpenter had the nodes for it, because Kueue had no way to ask…",
+          "source": "Kubernetes Blog",
+          "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+          "publishedAt": "2026-12-08T18:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Kueue v0.21 adds a CapacityBuffer admission check , an alpha feature that closes this gap. Kueue now asks the autoscaler for capacity through the CapacityBuffer API, which Karpenter supports, and admits a workload only after Karpenter reports that it has room for it.",
+            "Kueue admits a workload when its ClusterQueue has enough quota for it. Quota is a budget: it says how much CPU, GPUs, or other resources a team may use, not how many nodes exist right now. On a cluster that scales with demand, the nodes for that quota may not exist yet. For example, a team can have quota for 16 GPUs while the cluster has no GPU nodes at all, because they are only added when needed.",
+            "When Kueue admits such a workload, the job starts and creates its Pods, but there is nowhere to run them yet.",
+            "The Pods stay Pending until the new nodes are ready, and while they wait, the workload holds quota that other workloads in the queue could have used.",
+            "For a distributed training job, whose workers only make progress together, it is worse: the workers that start first sit idle on expensive accelerators until the nodes for the other workers are ready."
+          ]
+        },
+        {
+          "id": "a0bc238f53fc8d13",
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "excerpt": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "publishedAt": "2026-12-07T16:54:29.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "An hour-long coding task can take hundreds of model calls. Most of them are routine: read a file, run a test, fix an import. A few decide whether the task succeeds. Send every call to the most capable model and you overpay for the routine ones. Send every call to an efficient model and the hard ones may fail. The engineering problem is telling them apart, turn by turn, without the decision costing more than it saves.",
+            "That's the problem GitHub Copilot Fusion is built to solve.",
+            "On the independent Artificial Analysis Coding Agent Index, Copilot Fusion Max ranks first, at about a third of the cost per task of Claude Code with Claude Opus 5.5 (max).",
+            "On Terminal-Bench 4.1, Copilot Fusion Max achieved a 71.2% resolution rate, 5.4 percentage points ahead of leading frontier models Opus 5.5 and Fable 5.2, while costing 88% less than Fable 5.2 and 57% less than Opus 5.5.",
+            "Copilot Fusion grew out of Project HydraFusion , our research preview, and is now generally available on all Copilot plans. You pick an effort level (Standard, High, or Max). For every turn, Copilot Fusion decides which models to use, how they work together, and how hard each one should think."
+          ]
+        },
+        {
+          "id": "6e720a665ec56d08",
+          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "excerpt": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "publishedAt": "2026-12-08T08:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": []
+        },
+        {
+          "id": "9d9823e93f22dcd6",
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "excerpt": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "publishedAt": "2026-12-08T05:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "OpenAI engineers will continue working with the investment firm’s teams."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Backend",
+      "articles": [
+        {
+          "id": "2095bf3e0f1c4325",
+          "title": "Post-quantum cryptography is still safe",
+          "excerpt": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+          "publishedAt": "2026-12-01T01:04:14.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Backend",
+          "scanMinutes": 1,
+          "details": [
+            "Dec. 3, 2026: Based on our own risk analysis and the NSA’s joint statement, we have accelerated our timeline to be fully post-quantum from 2029 to 2027. The results we discuss below are still accurate.",
+            "On November 30, Anthropic published four math papers about lattice-based cryptography , along with their Lean formalization.",
+            "The main paper uncovers new strategies that may help tackle the lattice-based math problems that underpin widely used post-quantum cryptography algorithms, ML-DSA and ML-KEM.",
+            "This research is purely theoretical, and does not impact the security of deployed cryptosystems.",
+            "Your encrypted data and Internet connections are still safe, and so is your infrastructure protected by Cloudflare."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cloud",
+      "articles": [
+        {
+          "id": "70b5f85577803d02",
+          "title": "Making sites using Cloudflare easier to find",
+          "excerpt": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/ai-discovery/",
+          "publishedAt": "2026-12-08T19:06:08.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": [
+            "In October, we shared early results from our research pilot. Using insights from sites that made up only about 1% of Cloudflare's network, OpenAI discovered and indexed hundreds of millions of web pages it hadn't seen before. Those pages were public - they were just hard to find.",
+            "Starting January 15, 2027, we're extending this to every site on Cloudflare, on every plan.",
+            "A new setting, Share site and page insights , helps your site get discovered, and helps search and AI services keep up as it changes.",
+            "The goal is for more of your pages to be found, with fewer wasted requests to your site.",
+            "We're enabling it for everyone, but you remain in control."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "articles": [
+        {
+          "id": "2f8160698b78175b",
+          "title": "Docker and the move to post-quantum cryptography",
+          "excerpt": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We agree with the direction, and we are speeding up our own work.",
+          "source": "Docker Blog",
+          "url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
+          "publishedAt": "2026-12-04T18:07:50.000Z",
+          "technologies": [
+            "Docker"
+          ],
+          "category": "DevOps",
+          "scanMinutes": 1,
+          "details": [
+            "Yes. There is no need to stop using Docker or change how you use Docker today. If that changes, we will notify customers directly.",
+            "Many connections to Docker already use hybrid post-quantum encryption when your client supports it, and so do Docker Hardened Images built on current base images.",
+            "We are extending hybrid key exchange to the remaining endpoints, starting with Docker Hub image pulls, and aim to cover all Docker endpoints as early in 2027 as possible.",
+            "We are also planning the move of our signing keys to stronger algorithms, and we will give advance notice before any key you verify against changes.",
+            "Keep Docker Desktop, the Docker CLI and Engine, and Docker Sandboxes up to date."
+          ]
+        },
+        {
+          "id": "945434b71ed25cba",
+          "title": "How we measure alignment",
+          "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "publishedAt": "2026-12-03T12:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "DevOps",
+          "scanMinutes": 1,
+          "details": [
+            "We explain what each approach can reveal and where it falls short."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Security",
+      "articles": [
+        {
+          "id": "03c2db5bfcdf675f",
+          "title": "Secure your repository in two minutes with gh secure",
+          "excerpt": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+          "publishedAt": "2026-12-08T20:06:26.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "Maintainers care about security, but we hear again and again they often aren’t sure where to get started. You shouldn’t need a tour of repository settings to turn on basic security protections. gh secure , a free GitHub CLI extension from the GitHub Security Lab, checks what’s enabled and helps you configure what’s missing.",
+            "With administrator access to a public repository, you can use gh secure to configure these five security features: branch protection, private vulnerability reporting, secret scanning with push protection, Dependabot alerts and security updates, and code scanning with CodeQL.",
+            "To get started, install with gh extension install GitHubSecurityLab/gh-secure and run gh secure --yes",
+            "gh secure does not change your source code, only the repository settings. Enabling Dependabot, secret scanning, and code scanning will notify you when there are security issues in your codebase that need attention, but will not change your code without your approval.",
+            "You can preview every change without applying any by running with the --dry-run option."
+          ]
+        },
+        {
+          "id": "ed1489c8631c87b3",
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "publishedAt": "2026-12-08T18:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": []
+        },
+        {
+          "id": "a631707a165c2178",
+          "title": "How do you build securely when AI is writing more of the code?",
+          "excerpt": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+          "publishedAt": "2026-12-02T18:30:34.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "Your agent has finished making a change. The tests pass, and the code looks plausible, but you don't have the time to closely review every line. How do you know what you're shipping is secure?",
+            "AI agents are accelerating software development, but they can also unintentionally introduce vulnerable code, expose secrets, or suggest nonexistent dependencies.",
+            "As AI-generated code scales across repositories and languages, security becomes increasingly critical.",
+            "From January to October 2026, GitHub detected over 200 million vulnerabilities, based on internal data.",
+            "This represents a 100% increase year over year, underscoring the growing need to secure code at scale."
+          ]
+        },
+        {
+          "id": "3b737076aa85219a",
+          "title": "Varlock is joining Cloudflare",
+          "excerpt": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+          "publishedAt": "2026-12-02T14:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "Can you keep a secret? Varlock , the open-source toolkit for managing environment variables and secrets, is joining Cloudflare. But don’t worry, Varlock will remain actively developed, open source (MIT), and vendor-neutral for everyone.",
+            "Secrets management underpins almost every application, yet most projects lack a single source of truth and rely on bespoke logic to load and validate configuration.",
+            "Coding agents turned this fragile chore into an immediate security risk.",
+            "Together, we are investing in an open standard for environment configuration and bringing Varlock’s first-principles approach to Cloudflare Secrets Store and the rest of Cloudflare's Developer Platform.",
+            "To figure out which environment variables an application needs, you usually piece together clues from a stale .env.example file, a README, custom validation code, and comments scattered across the repository. Sensitive API keys sit in plaintext .env files on developer laptops, move over chat messages, and end up copied into multiple dashboards. Rotating a key becomes a chore teams put off until something leaks."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Developer Tools",
+      "articles": [
+        {
+          "id": "4cb875fa8c036c79",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "excerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "publishedAt": "2026-12-03T14:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": []
+        },
+        {
+          "id": "40ac33f40767aef9",
+          "title": "These are the gifts developers will actually want",
+          "excerpt": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+          "publishedAt": "2026-11-24T16:00:00.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "Some people tell you exactly what they want for the holidays, but some people just don’t. The gifts, the decor, the food, for all of it, you have to guess at what they might like. You trawl thousands of gift guide lists titled “the definitive gift guide for 2026,” but none of the guides are quite right for that special person. That is, until this one came along.",
+            "We won’t say it’s the definitive guide for the developer in your life (or for yourself, we won’t judge), but we have brought together a few of our favorite pieces from the GitHub Shop for you to pick from.",
+            "At GitHub Universe this year we brought our brand new GitHub x Omnitype Bauer Lite Keyboard Kit to the Makerspace for our attendees to build.",
+            "If you like building keyboards, you’ll want the details.",
+            "Each GitHub-exclusive Bauer Lite kit arrives in a randomly selected color combination and includes a hot-swap PCB with RGB underglow, Omnitype Hawk linear switches, dye-sublimated PBT keycaps, and the essential hardware and tools for a hands-on custom build."
+          ]
+        }
+      ]
+    }
+  ]
+}
