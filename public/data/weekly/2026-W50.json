@@ -1,6 +1,6 @@
 {
   "week": "2026-W50",
-  "generatedAt": "2026-12-09T05:44:50.330Z",
+  "generatedAt": "2026-12-09T06:48:46.901Z",
   "sections": [
     {
       "name": "AI",
@@ -57,7 +57,13 @@
           ],
           "category": "AI",
           "scanMinutes": 1,
-          "details": []
+          "details": [
+            "Final URL: https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/ Perplexity is a work agent that aims to help users “get to done,” says Nate Kupp, Perplexity’s VP of Engineering for Enterprise and Infrastructure.",
+            "To support that mission, he’s helping build Perplexity’s agentic platform for knowledge work: Computer.",
+            "Computer coordinates models, including GPT‑6 Astra⁠ and GPT‑6 Sol⁠, to help users complete tasks from writing software to creating documents.",
+            "To do that work, Computer gives users a choice of models, including GPT‑6 Astra and GPT‑6 Sol.",
+            "Users can also have Computer select models for them, matching the level of intelligence to the demands of the task."
+          ]
         }
       ]
     },
@@ -147,7 +153,11 @@
           "category": "DevOps",
           "scanMinutes": 1,
           "details": [
-            "We explain what each approach can reveal and where it falls short."
+            "Final URL: https://openai.com/index/how-we-measure-alignment/ We cannot claim progress in alignment without being able to measure it.",
+            "This means understanding how much we can trust a model to behave as intended across every situation it might encounter.",
+            "It is not possible to test this exhaustively-to put the model in every possible environment-so we rely on proxies: evaluations and observations in more constrained settings.",
+            "A central research question is how well these measurements generalize to unfamiliar situations.",
+            "This post outlines three approaches to alignment measurement we currently invest in at OpenAI: measuring known risks through static evals, understanding behavior in production environments, and using AI agents to adversarially elicit misalignment."
           ]
         }
       ]
@@ -187,7 +197,13 @@
           ],
           "category": "Security",
           "scanMinutes": 1,
-          "details": []
+          "details": [
+            "Final URL: https://openai.com/index/vulnerability-response-with-ai/ AI is helping security researchers uncover vulnerabilities in software that has been in use for decades.",
+            "As the pace of discovery accelerates, so does the pressure on the people responsible for protecting customers.",
+            "We want Codex to be as useful to the engineer receiving a vulnerability report as it is to the researcher who filed it.",
+            "Some of the most time-consuming work in cybersecurity begins when that report arrives.",
+            "A single flaw in widely used software can affect many different products, and even small differences in how those products are built or configured can change who’s at risk and what it takes to protect them."
+          ]
         },
         {
           "id": "a631707a165c2178",
@@ -226,7 +242,13 @@
           ],
           "category": "Developer Tools",
           "scanMinutes": 1,
-          "details": []
+          "details": [
+            "Final URL: https://openai.com/business/customer-stories/intuit/ As AI accelerates code production, it can become harder to stay on top of vulnerabilities across systems and workflows.",
+            "Intuit and OpenAI collaborated to tackle a challenge many companies share: finding security flaws in complex business workflows that span services and repositories.",
+            "Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue.",
+            "It reviews how business rules and permissions hold up across services and repositories, connecting potential vulnerabilities to the workflows they affect so engineers can validate and fix them.",
+            "The result is a review that connects issues across services to their business impact, giving engineers the context, evidence, and reproduction steps they need to understand the problem and work on a fix."
+          ]
         },
         {
           "id": "40ac33f40767aef9",
