@@ -1,6 +1,6 @@
 {
   "week": "2026-W50",
-  "generatedAt": "2026-12-10T09:37:21.075Z",
+  "generatedAt": "2026-12-10T10:27:18.758Z",
   "sections": [
     {
       "name": "AI",
@@ -71,6 +71,26 @@
       "name": "Cloud",
       "articles": [
         {
+          "id": "372ed3155ea723c8",
+          "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+          "excerpt": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet. We are making this…",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+          "publishedAt": "2026-12-10T10:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": [
+            "On January 2, 2027, Cloudflare will stop offering its public DNS resolver 1.1.1.1 in Belgium, as a result of a recent court order directed at online infringement.",
+            "On that date, 1.1.1.1 will stop answering requests from clients with IP addresses geolocated to Belgium.",
+            "That means that those organizations or individuals still relying on 1.1.1.1 in Belgium will find themselves unable to access websites or applications, without explanation.",
+            "Because we know the importance of a functioning Internet, we are alerting the public now so that affected users can change their DNS resolvers and avoid interruption.",
+            "We do not take this step lightly, and we are genuinely sad for what it means for the Internet in Belgium and more broadly. In the long term, driving reliable, secure, and privacy-protecting DNS resolvers out of the market harms Internet users while doing nothing to meaningfully prevent online piracy. In the short term, shutting down a public DNS resolver in a country creates a real risk of significant disruptions."
+          ]
+        },
+        {
           "id": "fa7e40b3a32c5d9a",
           "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
           "excerpt": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
@@ -108,51 +128,6 @@
             "The partnership is a first for both organizations. Since launching in 2009, Freedom on the Net has never had a lead sponsor from the private sector. For Cloudflare, while we have long provided free cybersecurity services to journalists and human rights defenders , and to protect democratic elections , we have never made this kind of commitment to a nonprofit organization.",
             "Because of the reach of Cloudflare's global network, we see much of what is happening technically on the Internet, including shutdowns, anomalies, and cyberattacks, information that is publicly available through Cloudflare Radar .",
             "Freedom House provides essential context behind that data, offering deep legal, policy, and human rights expertise that explains not just what is happening, but why."
-          ]
-        },
-        {
-          "id": "70b5f85577803d02",
-          "title": "Making sites using Cloudflare easier to find",
-          "excerpt": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
-          "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/ai-discovery/",
-          "publishedAt": "2026-12-08T19:06:08.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "Cloud",
-          "scanMinutes": 1,
-          "details": [
-            "In October, we shared early results from our research pilot. Using insights from sites that made up only about 1% of Cloudflare's network, OpenAI discovered and indexed hundreds of millions of web pages it hadn't seen before. Those pages were public - they were just hard to find.",
-            "Starting January 15, 2027, we're extending this to every site on Cloudflare, on every plan.",
-            "A new setting, Share site and page insights , helps your site get discovered, and helps search and AI services keep up as it changes.",
-            "The goal is for more of your pages to be found, with fewer wasted requests to your site.",
-            "We're enabling it for everyone, but you remain in control."
-          ]
-        }
-      ]
-    },
-    {
-      "name": "DevOps",
-      "articles": [
-        {
-          "id": "2f8160698b78175b",
-          "title": "Docker and the move to post-quantum cryptography",
-          "excerpt": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We agree with the direction, and we are speeding up our own work.",
-          "source": "Docker Blog",
-          "url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
-          "publishedAt": "2026-12-04T18:07:50.000Z",
-          "technologies": [
-            "Docker"
-          ],
-          "category": "DevOps",
-          "scanMinutes": 1,
-          "details": [
-            "Yes. There is no need to stop using Docker or change how you use Docker today. If that changes, we will notify customers directly.",
-            "Many connections to Docker already use hybrid post-quantum encryption when your client supports it, and so do Docker Hardened Images built on current base images.",
-            "We are extending hybrid key exchange to the remaining endpoints, starting with Docker Hub image pulls, and aim to cover all Docker endpoints as early in 2027 as possible.",
-            "We are also planning the move of our signing keys to stronger algorithms, and we will give advance notice before any key you verify against changes.",
-            "Keep Docker Desktop, the Docker CLI and Engine, and Docker Sandboxes up to date."
           ]
         }
       ]
