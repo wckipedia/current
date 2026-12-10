@@ -1,0 +1,315 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T09:37:21.075Z",
+  "sourceHealth": {
+    "healthy": 8,
+    "attempted": 8
+  },
+  "sections": [
+    {
+      "name": "AI",
+      "articles": [
+        {
+          "id": "9aaa3714ce73d712",
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "excerpt": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "publishedAt": "2026-12-09T18:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/index/violence-interventions-in-chatgpt/ People use ChatGPT to find information, think through problems, and get things done.",
+            "We’re continuing to build safeguards that better account for the context of these wide-ranging conversations and help us respond more effectively when they raise concerns about harm.",
+            "Today, we’re sharing details about new interventions in ChatGPT that help interrupt potentially harmful interactions earlier, including in-chat warnings, ending concerning conversations and, in some cases, temporarily pausing account access.",
+            "Our recent update on community safety outlined improvements that help ChatGPT respond more carefully to signs of possible violence.",
+            "We also previewed plans for these interventions, which are designed to interrupt concerning behavioral patterns earlier, reinforce safety boundaries, and encourage safer next steps."
+          ]
+        },
+        {
+          "id": "8e6b1c07d0ac437b",
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "publishedAt": "2026-12-09T16:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/index/mazda-openai-automotive-design-astra/ Werecently shared advances in model capabilities that are accelerating the use of AI in physical engineering.",
+            "We’re now working with partners to apply these capabilities to real-world problems.",
+            "Today, we’re sharing what we’ve learned from our collaboration with Mazda.",
+            "Inside Mazda’s design process Our Forward Deployed Engineers worked alongside Mazda’s aerodynamics and crash safety teams to understand their engineering challenges and explore how AI could work within their existing tools, workflows, and design constraints.",
+            "With Mazda’s crash safety team, we set out to design a crash can, a component that sits behind the bumper and crumples to absorb energy during a collision."
+          ]
+        },
+        {
+          "id": "d07834eb3d561c92",
+          "title": "How much water and electricity does AI use?",
+          "excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "publishedAt": "2026-12-09T09:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use/ Since we launched ChatGPT four years ago, people have wondered how much water and power it takes for AI to answer a question.",
+            "Early on, some estimates suggested that generating a single 100-word email used the equivalent of a bottle of water, or that creating a five-second AI video used as much electricity as running a microwave for more than an hour.",
+            "More recently, AI companies have published much smaller numbers, like five drops of water for a typical prompt.",
+            "The short answer is that different studies measure different things.",
+            "Some only look at direct use-the water and electricity it takes to run and cool a data center-while others also include indirect use-like the water power plants consume to generate the electricity."
+          ]
+        },
+        {
+          "id": "0b39f61a8fbb2848",
+          "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+          "excerpt": "Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand. Kueue decides when those workloads can start, and an autoscaler such as Karpenter adds the nodes they need. Until now, Kueue could admit a job before Karpenter had the nodes for it, because Kueue had no way to ask…",
+          "source": "Kubernetes Blog",
+          "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+          "publishedAt": "2026-12-08T18:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Kueue v0.21 adds a CapacityBuffer admission check , an alpha feature that closes this gap. Kueue now asks the autoscaler for capacity through the CapacityBuffer API, which Karpenter supports, and admits a workload only after Karpenter reports that it has room for it.",
+            "Kueue admits a workload when its ClusterQueue has enough quota for it. Quota is a budget: it says how much CPU, GPUs, or other resources a team may use, not how many nodes exist right now. On a cluster that scales with demand, the nodes for that quota may not exist yet. For example, a team can have quota for 16 GPUs while the cluster has no GPU nodes at all, because they are only added when needed.",
+            "When Kueue admits such a workload, the job starts and creates its Pods, but there is nowhere to run them yet.",
+            "The Pods stay Pending until the new nodes are ready, and while they wait, the workload holds quota that other workloads in the queue could have used.",
+            "For a distributed training job, whose workers only make progress together, it is worse: the workers that start first sit idle on expensive accelerators until the nodes for the other workers are ready."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cloud",
+      "articles": [
+        {
+          "id": "fa7e40b3a32c5d9a",
+          "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+          "excerpt": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+          "publishedAt": "2026-12-09T14:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": [
+            "Your website may load quickly on your laptop, but what do your visitors experience? A different device or browser, a slower connection, or a visitor on another continent can produce a very different result. Real User Monitoring (RUM) tools such as Cloudflare RUM answer that question with performance measurements taken from real visits.",
+            "For that reason, the default setup on the Free plan excludes visitors in the European Economic Area (EEA), the United Kingdom, and Switzerland .",
+            "That leaves out regions accounting for more than one in five HTTP requests observed by Cloudflare Radar , including every visitor who would have agreed to be measured.",
+            "If your site is slow in Frankfurt or Manchester, you can’t see it, and you can’t confirm that a fix worked.",
+            "To make it easier to measure performance in these regions, while leaving the choice with each visitor, we are bringing Cloudflare RUM to Zaraz, our tag manager with a built-in consent management platform (CMP)."
+          ]
+        },
+        {
+          "id": "a17d48707c4f266d",
+          "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+          "excerpt": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/freedom-on-the-net/",
+          "publishedAt": "2026-12-09T14:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": [
+            "Today, Cloudflare is announcing a new strategic partnership with Freedom House , the oldest American organization devoted to supporting and defending democracy around the world.",
+            "Beginning in 2027, as part of a multi-year agreement, Cloudflare will serve as lead sponsor of Freedom House's Freedom on the Net , an annual assessment of human rights online, backed by a global network of researchers, legal experts, and advocates that together serve as a cornerstone of Internet freedom.",
+            "The partnership is a first for both organizations. Since launching in 2009, Freedom on the Net has never had a lead sponsor from the private sector. For Cloudflare, while we have long provided free cybersecurity services to journalists and human rights defenders , and to protect democratic elections , we have never made this kind of commitment to a nonprofit organization.",
+            "Because of the reach of Cloudflare's global network, we see much of what is happening technically on the Internet, including shutdowns, anomalies, and cyberattacks, information that is publicly available through Cloudflare Radar .",
+            "Freedom House provides essential context behind that data, offering deep legal, policy, and human rights expertise that explains not just what is happening, but why."
+          ]
+        },
+        {
+          "id": "70b5f85577803d02",
+          "title": "Making sites using Cloudflare easier to find",
+          "excerpt": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/ai-discovery/",
+          "publishedAt": "2026-12-08T19:06:08.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": [
+            "In October, we shared early results from our research pilot. Using insights from sites that made up only about 1% of Cloudflare's network, OpenAI discovered and indexed hundreds of millions of web pages it hadn't seen before. Those pages were public - they were just hard to find.",
+            "Starting January 15, 2027, we're extending this to every site on Cloudflare, on every plan.",
+            "A new setting, Share site and page insights , helps your site get discovered, and helps search and AI services keep up as it changes.",
+            "The goal is for more of your pages to be found, with fewer wasted requests to your site.",
+            "We're enabling it for everyone, but you remain in control."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "articles": [
+        {
+          "id": "2f8160698b78175b",
+          "title": "Docker and the move to post-quantum cryptography",
+          "excerpt": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We agree with the direction, and we are speeding up our own work.",
+          "source": "Docker Blog",
+          "url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
+          "publishedAt": "2026-12-04T18:07:50.000Z",
+          "technologies": [
+            "Docker"
+          ],
+          "category": "DevOps",
+          "scanMinutes": 1,
+          "details": [
+            "Yes. There is no need to stop using Docker or change how you use Docker today. If that changes, we will notify customers directly.",
+            "Many connections to Docker already use hybrid post-quantum encryption when your client supports it, and so do Docker Hardened Images built on current base images.",
+            "We are extending hybrid key exchange to the remaining endpoints, starting with Docker Hub image pulls, and aim to cover all Docker endpoints as early in 2027 as possible.",
+            "We are also planning the move of our signing keys to stronger algorithms, and we will give advance notice before any key you verify against changes.",
+            "Keep Docker Desktop, the Docker CLI and Engine, and Docker Sandboxes up to date."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Security",
+      "articles": [
+        {
+          "id": "a09bb12f9ff0c34f",
+          "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+          "excerpt": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+          "publishedAt": "2026-12-09T20:27:24.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "Every security team is racing to find and fix vulnerabilities before AI-assisted attackers do. In June, before most teams had a playbook for this, we open-sourced security-audit-skill alongside our post on building a vulnerability research harness . It has since become the most-starred security skill on GitHub, with over 80,000 stars, so we thought it was time to repay the love and share a new and improved version.",
+            "Today we’re releasing that new version open source, built from everything we’ve learned about finding bugs in source code.",
+            "It doesn’t need access to a special cyber model: we built it to run on whatever modern frontier model you already use.",
+            "It finds bugs that other open source tools miss, and tries to really come to grips with your codebase.",
+            "A full audit of a typical service costs about $15 to $100 in model spend, so it’s feasible to do it even on large codebases."
+          ]
+        },
+        {
+          "id": "8c408ba7c6bff167",
+          "title": "12 years of the GitHub Security Bug Bounty program",
+          "excerpt": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+          "publishedAt": "2026-12-09T17:01:50.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "The idea behind the program hasn't changed since we launched it in 2014 : security researchers find and report vulnerabilities through our coordinated disclosure process, and we reward them for the significant effort that goes into uncovering those bugs.",
+            "More researchers than ever are hunting on GitHub, AI is reshaping how research gets done, and submission volume continues to climb.",
+            "In 2026, we made some big decisions to ensure our program remains worth researchers' time, and we're excited to share how it all played out.",
+            "Here are some highlights from 2026 (January 1 - November 30):",
+            "Awarded $967,280 in bounties, already surpassing our 2025 total of $756,278."
+          ]
+        },
+        {
+          "id": "03c2db5bfcdf675f",
+          "title": "Secure your repository in two minutes with gh secure",
+          "excerpt": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+          "publishedAt": "2026-12-08T20:06:26.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "Maintainers care about security, but we hear again and again they often aren’t sure where to get started. You shouldn’t need a tour of repository settings to turn on basic security protections. gh secure , a free GitHub CLI extension from the GitHub Security Lab, checks what’s enabled and helps you configure what’s missing.",
+            "With administrator access to a public repository, you can use gh secure to configure these five security features: branch protection, private vulnerability reporting, secret scanning with push protection, Dependabot alerts and security updates, and code scanning with CodeQL.",
+            "To get started, install with gh extension install GitHubSecurityLab/gh-secure and run gh secure --yes",
+            "gh secure does not change your source code, only the repository settings. Enabling Dependabot, secret scanning, and code scanning will notify you when there are security issues in your codebase that need attention, but will not change your code without your approval.",
+            "You can preview every change without applying any by running with the --dry-run option."
+          ]
+        },
+        {
+          "id": "ed1489c8631c87b3",
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "publishedAt": "2026-12-08T18:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/index/vulnerability-response-with-ai/ AI is helping security researchers uncover vulnerabilities in software that has been in use for decades.",
+            "As the pace of discovery accelerates, so does the pressure on the people responsible for protecting customers.",
+            "We want Codex to be as useful to the engineer receiving a vulnerability report as it is to the researcher who filed it.",
+            "Some of the most time-consuming work in cybersecurity begins when that report arrives.",
+            "A single flaw in widely used software can affect many different products, and even small differences in how those products are built or configured can change who’s at risk and what it takes to protect them."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Developer Tools",
+      "articles": [
+        {
+          "id": "7508621543cf5c8e",
+          "title": "GitHub availability report: November 2026",
+          "excerpt": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+          "publishedAt": "2026-12-10T01:36:41.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "We continue to share monthly updates on the work behind GitHub's availability and reliability.",
+            "The short version of November : Now, github.com runs mostly on independently scalable Azure capacity and has started serving traffic from a second Azure region. Incidents in mid-November and early December showed that we still have to find and remove the new limits that come with new infrastructure.",
+            "We moved six tightly coupled core databases to Azure Central US together, including the ones behind repositories, issues, pull requests, and sign-in.",
+            "We chose a low-traffic weekend window and moved the related background work at the same time.",
+            "With that move, 46 of 51 production MySQL primaries now run in Azure, up from 32 at the start of November."
+          ]
+        },
+        {
+          "id": "ecd6b38b3c564e5b",
+          "title": "Creative coding from algoraves to quantum computing",
+          "excerpt": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+          "publishedAt": "2026-12-09T18:29:37.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "In this era of AI, people are creating more than ever, which is awesome. The catch is that so much of it starts to feel the same, with the same patterns and \"AI tells\" we can all spot from a mile away. That is why I felt refreshed when I recently entered a space that oozed authentic creativity: an algorave.",
+            "It was one of the most inspiring live events I've ever been to. At an algorave, artists write code live to make music and visuals, projecting their screens so you can watch every change happen in real time. Most of the time, we think of code as a way to ship a product or build an app. Watching it turn a room into a dance floor reminded me just how much breadth and depth there is to what you can actually do with code.",
+            "One of the performers that night was Char Stiles, a computational artist, software developer, and educator.",
+            "Cassidy Williams and I sat down with Char on the GitHub Podcast . We talked about creative coding, how she uses AI, and what it means to keep learning without limiting yourself to one thing.",
+            "Here are a few things from our conversation that stuck with me."
+          ]
+        }
+      ]
+    }
+  ]
+}
