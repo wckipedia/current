@@ -1,68 +1,65 @@
 {
   "week": "2026-W50",
-  "generatedAt": "2026-12-10T10:27:18.758Z",
+  "generatedAt": "2026-12-11T10:55:17.906Z",
   "sections": [
     {
       "name": "AI",
       "articles": [
         {
-          "id": "9aaa3714ce73d712",
-          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "excerpt": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+          "id": "41662e5aecd5b067",
+          "title": "Investing in San Francisco",
+          "excerpt": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
           "source": "OpenAI News",
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-          "publishedAt": "2026-12-09T18:00:00.000Z",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing",
+          "publishedAt": "2026-12-10T15:00:00.000Z",
           "technologies": [
             "OpenAI"
           ],
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/index/violence-interventions-in-chatgpt/ People use ChatGPT to find information, think through problems, and get things done.",
-            "We’re continuing to build safeguards that better account for the context of these wide-ranging conversations and help us respond more effectively when they raise concerns about harm.",
-            "Today, we’re sharing details about new interventions in ChatGPT that help interrupt potentially harmful interactions earlier, including in-chat warnings, ending concerning conversations and, in some cases, temporarily pausing account access.",
-            "Our recent update on community safety outlined improvements that help ChatGPT respond more carefully to signs of possible violence.",
-            "We also previewed plans for these interventions, which are designed to interrupt concerning behavioral patterns earlier, reinforce safety boundaries, and encourage safer next steps."
+            "Final URL: https://openai.com/index/investing-in-san-francisco-housing/ San Francisco is OpenAI’s home, and we’ve long worked with local organizations to support the city’s population, strengthen small businesses and help more people benefit from AI.",
+            "Today, we’re building on those efforts with a commitment of up to $100 million in loans to help get more homes built in San Francisco.",
+            "Our commitment supports the SF Housing Catalyst Fund initiative, led by the Housing Accelerator Fund (HAF) with the City’s support.",
+            "This funding is aimed at getting more housing projects to break ground.",
+            "Housing projects across San Francisco have approvals but, in some cases, have stalled because of high construction and financing costs."
           ]
         },
         {
-          "id": "8e6b1c07d0ac437b",
-          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-          "excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+          "id": "cf030aa2cfc26279",
+          "title": "Honoring human rights defenders",
+          "excerpt": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
           "source": "OpenAI News",
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-          "publishedAt": "2026-12-09T16:00:00.000Z",
+          "url": "https://openai.com/index/honoring-human-rights-defenders",
+          "publishedAt": "2026-12-10T14:00:00.000Z",
           "technologies": [
             "OpenAI"
           ],
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/index/mazda-openai-automotive-design-astra/ Werecently shared advances in model capabilities that are accelerating the use of AI in physical engineering.",
-            "We’re now working with partners to apply these capabilities to real-world problems.",
-            "Today, we’re sharing what we’ve learned from our collaboration with Mazda.",
-            "Inside Mazda’s design process Our Forward Deployed Engineers worked alongside Mazda’s aerodynamics and crash safety teams to understand their engineering challenges and explore how AI could work within their existing tools, workflows, and design constraints.",
-            "With Mazda’s crash safety team, we set out to design a crash can, a component that sits behind the bumper and crumples to absorb energy during a collision."
+            "Final URL: https://openai.com/index/honoring-human-rights-defenders/ OpenAI’s mission is to ensure that artificial general intelligence (AGI) benefits all of humanity.",
+            "We believe AI should expand what people can do while keeping them in control of the future it helps shape⁠.",
+            "Human rights are foundational to this mission, and this Human Rights Day, we’re recognizing the work of human rights defenders.",
+            "Human rights defenders are people who work peacefully, alone or with others, to protect and advance human rights.",
+            "They include community organizers, lawyers, journalists, researchers, and others whose work helps people exercise their rights and hold power to account."
           ]
         },
         {
-          "id": "d07834eb3d561c92",
-          "title": "How much water and electricity does AI use?",
-          "excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+          "id": "262bf506e3e1dae9",
+          "title": "Additional privacy information for Australian users",
+          "excerpt": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
           "source": "OpenAI News",
-          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-          "publishedAt": "2026-12-09T09:00:00.000Z",
+          "url": "https://openai.com/policies/au-privacy-information",
+          "publishedAt": "2026-12-10T12:00:00.000Z",
           "technologies": [
-            "Software Engineering"
+            "OpenAI"
           ],
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use/ Since we launched ChatGPT four years ago, people have wondered how much water and power it takes for AI to answer a question.",
-            "Early on, some estimates suggested that generating a single 100-word email used the equivalent of a bottle of water, or that creating a five-second AI video used as much electricity as running a microwave for more than an hour.",
-            "More recently, AI companies have published much smaller numbers, like five drops of water for a typical prompt.",
-            "The short answer is that different studies measure different things.",
-            "Some only look at direct use-the water and electricity it takes to run and cool a data center-while others also include indirect use-like the water power plants consume to generate the electricity."
+            "Final URL: https://openai.com/policies/au-privacy-information/ We have provided the following information to give our Australian users transparency about our management of their personal information in accordance with Australian privacy law.",
+            "Your personal information may also be used by our computer programs to personalise our services for you, including providing tailored responses and advertising."
           ]
         }
       ]
@@ -70,6 +67,26 @@
     {
       "name": "Cloud",
       "articles": [
+        {
+          "id": "09251f44e10f051b",
+          "title": "What we learned from scaling Git to 40 million repos in 3 months",
+          "excerpt": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+          "publishedAt": "2026-12-10T14:02:57.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": [
+            "Across the industry, every major provider is taking the same approach to rearchitecting Git for agentic development: taking one massive monorepo and scaling it so thousands of agents, developers, and CI runners can push and pull from it at the same time.",
+            "At Cloudflare, we have seen our customers take a different approach to scaling, using Artifacts. Instead of everyone working inside one giant codebase, platforms and agents are spinning up repositories on demand: a new repo for every project, every agent session, and every task.",
+            "When you have tens of millions of repositories instead of one big one, you optimize for a completely different set of things: near-instant repo creation, strict isolation between every repo, zero overhead when a repo is idle, and fast programmatic access without spinning up a sandbox.",
+            "Over the last 90 days, Cloudflare Artifacts has grown roughly 5x in the last 90 days to more than 40 million repositories, with over 500,000 repositories created a day, serving about 1.5 billion operations per month.",
+            "Artifacts is now Generally Available (GA) to all Cloudflare customers, including those on the free tier. Today we’ll share how we got to our current scale, what we learned along the way, and how we rearchitected our infrastructure for the next wave of growth."
+          ]
+        },
         {
           "id": "372ed3155ea723c8",
           "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
@@ -109,32 +126,52 @@
             "If your site is slow in Frankfurt or Manchester, you can’t see it, and you can’t confirm that a fix worked.",
             "To make it easier to measure performance in these regions, while leaving the choice with each visitor, we are bringing Cloudflare RUM to Zaraz, our tag manager with a built-in consent management platform (CMP)."
           ]
-        },
-        {
-          "id": "a17d48707c4f266d",
-          "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
-          "excerpt": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
-          "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/freedom-on-the-net/",
-          "publishedAt": "2026-12-09T14:00:00.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "Cloud",
-          "scanMinutes": 1,
-          "details": [
-            "Today, Cloudflare is announcing a new strategic partnership with Freedom House , the oldest American organization devoted to supporting and defending democracy around the world.",
-            "Beginning in 2027, as part of a multi-year agreement, Cloudflare will serve as lead sponsor of Freedom House's Freedom on the Net , an annual assessment of human rights online, backed by a global network of researchers, legal experts, and advocates that together serve as a cornerstone of Internet freedom.",
-            "The partnership is a first for both organizations. Since launching in 2009, Freedom on the Net has never had a lead sponsor from the private sector. For Cloudflare, while we have long provided free cybersecurity services to journalists and human rights defenders , and to protect democratic elections , we have never made this kind of commitment to a nonprofit organization.",
-            "Because of the reach of Cloudflare's global network, we see much of what is happening technically on the Internet, including shutdowns, anomalies, and cyberattacks, information that is publicly available through Cloudflare Radar .",
-            "Freedom House provides essential context behind that data, offering deep legal, policy, and human rights expertise that explains not just what is happening, but why."
-          ]
         }
       ]
     },
     {
       "name": "Security",
       "articles": [
+        {
+          "id": "21e50d90d7ee5b05",
+          "title": "Update on the May 2026 GitHub security incident",
+          "excerpt": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+          "publishedAt": "2026-12-10T22:01:44.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "GitHub is publishing this update of a previously reported May 2026 data exfiltration incident to provide customers and the broader community with a clear account of what happened, what we learned, and the actions we have taken to protect our systems from similar threats.",
+            "We are publishing this update now because we have completed the extensive review of the data copied during the incident and notified affected customers. Given the size of the data set, we engaged a third-party firm to review it comprehensively, which took time but was essential to understanding what information was exposed and identifying all affected customers.",
+            "Our goal is to be factual and transparent about the incident while avoiding speculation beyond the evidence available to us. Based on our review, we do not expect to identify additional impact. If that changes, we will notify affected customers directly and update this post. Here’s what we know:",
+            "On May 18, 2026, an attacker stole a GitHub CLI OAuth token from a GitHub employee's laptop through a malicious release of a widely used third-party Visual Studio Code extension, Nx Console (nrwl.angular-console v18.95.0).",
+            "Using that token, and credentials obtained with it, the attacker copied approximately 4,300 GitHub-internal repositories (updated from the approximately 3,800 we reported in May, following further forensic analysis) and ran unauthorized GitHub Actions workflows in 11 internal repositories to extract the secrets available to those workflows."
+          ]
+        },
+        {
+          "id": "299cadbfc45fb80e",
+          "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+          "excerpt": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+          "publishedAt": "2026-12-10T14:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "Most cloud security tools detect misconfigurations after deployment.",
+            "Whether it is a database left public or an overly permissive IAM policy, by the time an alert fires, the risky resource is already live - adding to a backlog of issues for security teams to investigate, and developers to fix retroactively.",
+            "Beyond the operational drag, this reactive approach leaves a window of exposure, and particularly for teams under strict compliance requirements, that window of exposure is simply not acceptable.",
+            "Cloud Workload Security (CWS) takes a different approach by moving the security check directly into the API request path. Today, we are introducing CWS in beta with support for AWS, Google Cloud, and Cloudflare APIs.",
+            "Bringing Kivera’s technology to Cloudflare, CWS operates as a proxy deployed locally within your environment, ensuring you maintain full ownership of your data and logs."
+          ]
+        },
         {
           "id": "a09bb12f9ff0c34f",
           "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
@@ -153,46 +190,6 @@
             "It doesn’t need access to a special cyber model: we built it to run on whatever modern frontier model you already use.",
             "It finds bugs that other open source tools miss, and tries to really come to grips with your codebase.",
             "A full audit of a typical service costs about $15 to $100 in model spend, so it’s feasible to do it even on large codebases."
-          ]
-        },
-        {
-          "id": "8c408ba7c6bff167",
-          "title": "12 years of the GitHub Security Bug Bounty program",
-          "excerpt": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog .",
-          "source": "GitHub Blog",
-          "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-          "publishedAt": "2026-12-09T17:01:50.000Z",
-          "technologies": [
-            "GitHub"
-          ],
-          "category": "Security",
-          "scanMinutes": 1,
-          "details": [
-            "The idea behind the program hasn't changed since we launched it in 2014 : security researchers find and report vulnerabilities through our coordinated disclosure process, and we reward them for the significant effort that goes into uncovering those bugs.",
-            "More researchers than ever are hunting on GitHub, AI is reshaping how research gets done, and submission volume continues to climb.",
-            "In 2026, we made some big decisions to ensure our program remains worth researchers' time, and we're excited to share how it all played out.",
-            "Here are some highlights from 2026 (January 1 - November 30):",
-            "Awarded $967,280 in bounties, already surpassing our 2025 total of $756,278."
-          ]
-        },
-        {
-          "id": "03c2db5bfcdf675f",
-          "title": "Secure your repository in two minutes with gh secure",
-          "excerpt": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
-          "source": "GitHub Blog",
-          "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-          "publishedAt": "2026-12-08T20:06:26.000Z",
-          "technologies": [
-            "GitHub"
-          ],
-          "category": "Security",
-          "scanMinutes": 1,
-          "details": [
-            "Maintainers care about security, but we hear again and again they often aren’t sure where to get started. You shouldn’t need a tour of repository settings to turn on basic security protections. gh secure , a free GitHub CLI extension from the GitHub Security Lab, checks what’s enabled and helps you configure what’s missing.",
-            "With administrator access to a public repository, you can use gh secure to configure these five security features: branch protection, private vulnerability reporting, secret scanning with push protection, Dependabot alerts and security updates, and code scanning with CodeQL.",
-            "To get started, install with gh extension install GitHubSecurityLab/gh-secure and run gh secure --yes",
-            "gh secure does not change your source code, only the repository settings. Enabling Dependabot, secret scanning, and code scanning will notify you when there are security issues in your codebase that need attention, but will not change your code without your approval.",
-            "You can preview every change without applying any by running with the --dry-run option."
           ]
         }
       ]
