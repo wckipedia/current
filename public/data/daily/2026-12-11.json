@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T10:55:17.906Z",
+  "generatedAt": "2026-12-11T11:36:09.629Z",
   "sourceHealth": {
     "healthy": 8,
     "attempted": 8
@@ -79,11 +79,7 @@
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/index/reconstructing-molecular-structures-with-ai/ Accelerating breakthroughs across life sciences will be a defining impact of AGI.",
-            "If developed and deployed effectively, AI has the potential to amplify the work of scientists and help bring new medicines to patients faster.",
-            "Benchmarks are critical to understanding where AI can contribute and where further improvements are needed.",
-            "We are introducing CryoAnalysisBench, focused on understanding how GPT‑6.2 Astra can contribute to the study of molecular structures, work that underpins drug discovery work across the industry.",
-            "The research specifically looks at where AI agents built on these frontier models have practical utility."
+            "GPT-6.2 Astra matched expert results on some simpler molecular structures."
           ]
         }
       ]
