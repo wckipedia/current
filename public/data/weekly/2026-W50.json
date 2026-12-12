@@ -1,6 +1,6 @@
 {
   "week": "2026-W50",
-  "generatedAt": "2026-12-12T11:06:44.633Z",
+  "generatedAt": "2026-12-12T11:53:03.152Z",
   "sections": [
     {
       "name": "AI",
@@ -18,7 +18,11 @@
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/index/introducing-gpt-6-3-astra/ Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout."
+            "GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work.",
+            "Together, these advances unlock the ability to build things end to end that no model could before.",
+            "We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work.",
+            "And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date.",
+            "GPT-6.3 Astra is also a better collaborator-it communicates clearly, uses your context effectively, and better gets what you mean."
           ]
         },
         {
@@ -34,7 +38,11 @@
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "The goal is to help stalled housing projects in San Francisco break ground."
+            "Final URL: https://openai.com/index/investing-in-san-francisco-housing/ San Francisco is OpenAI’s home, and we’ve long worked with local organizations to support the city’s population, strengthen small businesses and help more people benefit from AI.",
+            "Today, we’re building on those efforts with a commitment of up to $100 million in loans to help get more homes built in San Francisco.",
+            "Our commitment supports the SF Housing Catalyst Fund initiative, led by the Housing Accelerator Fund (HAF) with the City’s support.",
+            "This funding is aimed at getting more housing projects to break ground.",
+            "Housing projects across San Francisco have approvals but, in some cases, have stalled because of high construction and financing costs."
           ]
         },
         {
@@ -75,7 +83,11 @@
           "category": "Web",
           "scanMinutes": 1,
           "details": [
-            "Its browser engineers assess the findings and review fixes before they reach users."
+            "Final URL: https://openai.com/business/customer-stories/mozilla-firefox-security/ Mozilla used GPT‑6 Cyber to identify new vulnerabilities in Firefox, a browser it had spent decades hardening.",
+            "In about three weeks of testing on current Firefox code, Mozilla reported finding 146 bugs, 17 of which were high-severity.",
+            "The team built an agentic workflow around GPT‑6 Cyber to inspect Firefox code, test suspected vulnerabilities with Mozilla’s fuzzing tools, and produce reproducible test cases and suggested fixes.",
+            "Verified findings move into Mozilla’s engineering review process, where browser engineers assess the evidence, develop the final patches, and have another engineer review them before they are merged into Firefox’s codebase.",
+            "This process turns validated findings into security improvements that protect Firefox’s millions of users. > “Every vulnerability we fix makes Firefox safer for our users."
           ]
         }
       ]
