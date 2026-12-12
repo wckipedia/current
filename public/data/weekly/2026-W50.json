@@ -1,10 +1,26 @@
 {
   "week": "2026-W50",
-  "generatedAt": "2026-12-11T11:36:09.629Z",
+  "generatedAt": "2026-12-12T11:06:44.633Z",
   "sections": [
     {
       "name": "AI",
       "articles": [
+        {
+          "id": "c530ccf1893932c2",
+          "title": "Introducing GPT‑6.3 Astra",
+          "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "publishedAt": "2026-12-11T19:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/index/introducing-gpt-6-3-astra/ Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout."
+          ]
+        },
         {
           "id": "41662e5aecd5b067",
           "title": "Investing in San Francisco",
@@ -18,11 +34,7 @@
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/index/investing-in-san-francisco-housing/ San Francisco is OpenAI’s home, and we’ve long worked with local organizations to support the city’s population, strengthen small businesses and help more people benefit from AI.",
-            "Today, we’re building on those efforts with a commitment of up to $100 million in loans to help get more homes built in San Francisco.",
-            "Our commitment supports the SF Housing Catalyst Fund initiative, led by the Housing Accelerator Fund (HAF) with the City’s support.",
-            "This funding is aimed at getting more housing projects to break ground.",
-            "Housing projects across San Francisco have approvals but, in some cases, have stalled because of high construction and financing costs."
+            "The goal is to help stalled housing projects in San Francisco break ground."
           ]
         },
         {
@@ -44,22 +56,26 @@
             "Human rights defenders are people who work peacefully, alone or with others, to protect and advance human rights.",
             "They include community organizers, lawyers, journalists, researchers, and others whose work helps people exercise their rights and hold power to account."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "name": "Web",
+      "articles": [
         {
-          "id": "262bf506e3e1dae9",
-          "title": "Additional privacy information for Australian users",
-          "excerpt": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+          "id": "e81222d1930030d5",
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
           "source": "OpenAI News",
-          "url": "https://openai.com/policies/au-privacy-information",
-          "publishedAt": "2026-12-10T12:00:00.000Z",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "publishedAt": "2026-12-11T00:00:00.000Z",
           "technologies": [
-            "OpenAI"
+            "Software Engineering"
           ],
-          "category": "AI",
+          "category": "Web",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/policies/au-privacy-information/ We have provided the following information to give our Australian users transparency about our management of their personal information in accordance with Australian privacy law.",
-            "Your personal information may also be used by our computer programs to personalise our services for you, including providing tailored responses and advertising."
+            "Its browser engineers assess the findings and review fixes before they reach users."
           ]
         }
       ]
@@ -133,6 +149,26 @@
       "name": "Security",
       "articles": [
         {
+          "id": "136ecec649a432d2",
+          "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+          "excerpt": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/pq-your-domain/",
+          "publishedAt": "2026-12-11T15:59:41.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "You’ve probably heard the news about the Internet’s urgent need to migrate to post-quantum (PQ) cryptography. At Cloudflare, we’re working to accelerate the Internet’s PQ migration, so we wanted to share guidance, key actions, and new features we’re adding to protect sites proxied by Cloudflare right now.",
+            "Before we get into it, here’s the most time-sensitive item: we’re reissuing the Cloudflare-managed certificates on the visitor-to-Cloudflare connection by January 15, 2027, well ahead of the browsers and Windows deadline.",
+            "If Cloudflare manages your certificate on this connection, there’s nothing you need to do.",
+            "If you upload your own certificate, you may need to replace it by February 23, 2027; read on for more details.",
+            "Over the last few days, several events have created an urgent need to upgrade the Internet’s cryptography."
+          ]
+        },
+        {
           "id": "21e50d90d7ee5b05",
           "title": "Update on the May 2026 GitHub security incident",
           "excerpt": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
@@ -171,25 +207,30 @@
             "Cloud Workload Security (CWS) takes a different approach by moving the security check directly into the API request path. Today, we are introducing CWS in beta with support for AWS, Google Cloud, and Cloudflare APIs.",
             "Bringing Kivera’s technology to Cloudflare, CWS operates as a proxy deployed locally within your environment, ensuring you maintain full ownership of your data and logs."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "name": "Languages",
+      "articles": [
         {
-          "id": "a09bb12f9ff0c34f",
-          "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-          "excerpt": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
+          "id": "2facd0b0efac0786",
+          "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+          "excerpt": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
           "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/new-security-audit-skill/",
-          "publishedAt": "2026-12-09T20:27:24.000Z",
+          "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+          "publishedAt": "2026-12-11T14:00:00.000Z",
           "technologies": [
-            "Software Engineering"
+            "Rust"
           ],
-          "category": "Security",
+          "category": "Languages",
           "scanMinutes": 1,
           "details": [
-            "Every security team is racing to find and fix vulnerabilities before AI-assisted attackers do. In June, before most teams had a playbook for this, we open-sourced security-audit-skill alongside our post on building a vulnerability research harness . It has since become the most-starred security skill on GitHub, with over 80,000 stars, so we thought it was time to repay the love and share a new and improved version.",
-            "Today we’re releasing that new version open source, built from everything we’ve learned about finding bugs in source code.",
-            "It doesn’t need access to a special cyber model: we built it to run on whatever modern frontier model you already use.",
-            "It finds bugs that other open source tools miss, and tries to really come to grips with your codebase.",
-            "A full audit of a typical service costs about $15 to $100 in model spend, so it’s feasible to do it even on large codebases."
+            "Last year, we introduced Infire , Cloudflare’s high-performance inference engine. Like many ambitious projects at Cloudflare, Infire started with a simple problem: AI demand was growing, and so was our need for GPU capacity. GPUs were expensive then, and they still are.",
+            "Our team was tasked with coming up with ideas to improve efficiency.",
+            "Some projects that we’ve already blogged about came out of this: Omni tackled scheduling and colocating models, Unweight tackled weight memory use, and Infire let us experiment with the engine itself.",
+            "The idea behind Infire was simple: higher throughput per GPU could let us serve the same workload with fewer GPUs without sacrificing latency.",
+            "So we set out on a mission to build the fastest and most efficient inference engine."
           ]
         }
       ]
