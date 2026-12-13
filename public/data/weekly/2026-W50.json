@@ -1,6 +1,6 @@
 {
   "week": "2026-W50",
-  "generatedAt": "2026-12-12T11:53:03.152Z",
+  "generatedAt": "2026-12-13T09:07:20.213Z",
   "sections": [
     {
       "name": "AI",
@@ -83,11 +83,7 @@
           "category": "Web",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/business/customer-stories/mozilla-firefox-security/ Mozilla used GPT‑6 Cyber to identify new vulnerabilities in Firefox, a browser it had spent decades hardening.",
-            "In about three weeks of testing on current Firefox code, Mozilla reported finding 146 bugs, 17 of which were high-severity.",
-            "The team built an agentic workflow around GPT‑6 Cyber to inspect Firefox code, test suspected vulnerabilities with Mozilla’s fuzzing tools, and produce reproducible test cases and suggested fixes.",
-            "Verified findings move into Mozilla’s engineering review process, where browser engineers assess the evidence, develop the final patches, and have another engineer review them before they are merged into Firefox’s codebase.",
-            "This process turns validated findings into security improvements that protect Firefox’s millions of users. > “Every vulnerability we fix makes Firefox safer for our users."
+            "Its browser engineers assess the findings and review fixes before they reach users."
           ]
         }
       ]
