@@ -1,6 +1,6 @@
 {
   "week": "2026-W51",
-  "generatedAt": "2026-12-14T09:31:30.259Z",
+  "generatedAt": "2026-12-14T10:00:51.636Z",
   "sections": [
     {
       "name": "AI",
@@ -18,7 +18,11 @@
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/index/introducing-gpt-6-3-astra/ Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout."
+            "Final URL: https://openai.com/index/introducing-gpt-6-3-astra/ GPT‑6.3 Astra builds a freight tracking website, animates an underwater scene, and turns it into a playable game.",
+            "GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work.",
+            "Together, these advances unlock the ability to build things end to end that no model could before.",
+            "We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work.",
+            "And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date."
           ]
         },
         {
