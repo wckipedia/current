@@ -1,0 +1,401 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T15:25:47.130Z",
+  "sourceHealth": {
+    "healthy": 8,
+    "attempted": 8
+  },
+  "sections": [
+    {
+      "name": "AI",
+      "articles": [
+        {
+          "id": "44f76aa0187c8dc9",
+          "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+          "excerpt": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+          "publishedAt": "2026-12-14T17:16:25.000Z",
+          "technologies": [
+            "Next.js"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Both the Internet and the practice of cybersecurity are undergoing a massive shift.",
+            "AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities.",
+            "The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible.",
+            "Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.",
+            "Our legal terms should reflect this new era and the way our customers increasingly use our services."
+          ]
+        },
+        {
+          "id": "297804c941d40c1c",
+          "title": "AI use is accelerating. So is the gap between companies.",
+          "excerpt": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/enterprise-ai-in-2027",
+          "publishedAt": "2026-12-15T06:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/index/enterprise-ai-in-2027/ AI usage grew rapidly across enterprises in 2026, with typical firms1 (those near the median) more than doubling their usage in the past year.",
+            "Even with this growth, the gap between typical and frontier firms (those in the top 10%) widened from 4.9× in May to 8.1× in November.",
+            "Frontier firms offer a glimpse into how AI is reshaping everyday work.",
+            "For example, regular use of AI agents to navigate websites and operate software was 7x as common at frontier firms as at typical firms.",
+            "At a typical firm, an engineer may ask AI to explain code or suggest a fix."
+          ]
+        },
+        {
+          "id": "974ad9b2839a5e5f",
+          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/norad-tracks-santa-2026",
+          "publishedAt": "2026-12-14T20:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/index/norad-tracks-santa-2026/ Every December, millions of families around the world follow along as the North American Aerospace Defense Command (NORAD) tracks Santa’s journey across the globe.",
+            "It is a tradition that brings generations together, and this year, we are excited to continue our collaboration with NORAD to help families make the season a little more magical.",
+            "Building on last year’s collaboration, OpenAI and NORAD have brought together three holiday activities in a new experience within ChatGPT.",
+            "From designing an elf outfit to imagining a new toy or creating a holiday bedtime story, these activities offer simple and playful ways for parents and families to get creative together.",
+            "The experience is available through the NORAD Holiday Workshop, found amongst holiday activities offered onwww.NORADSanta.org. **🎄****Dress Your Elf**⁠ - Families can design their very own North Pole elf by choosing outfits, hairstyles, festive colors, and accessories."
+          ]
+        },
+        {
+          "id": "07658956d3a44794",
+          "title": "Is insurance the answer?",
+          "excerpt": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/is-insurance-the-answer",
+          "publishedAt": "2026-12-14T18:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/index/is-insurance-the-answer/ Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Web",
+      "articles": [
+        {
+          "id": "196fb2f38745c922",
+          "title": "Direct3D 12 video encoding ships in Chrome on Windows",
+          "excerpt": "Starting in Chrome 158, Chrome on Windows encodes video with Direct3D 12, adding hardware 10-bit, HDR, and 4:4:4 encoding for WebCodecs.",
+          "source": "Chrome for Developers",
+          "url": "https://developer.chrome.com/blog/d3d12-video-encoding?hl=en",
+          "publishedAt": "2026-12-11T08:00:00.000Z",
+          "technologies": [
+            "Chrome"
+          ],
+          "category": "Web",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://developer.chrome.com/blog/d3d12-video-encoding?hl=en !Image 1: Eugene Zemtsov Eugene Zemtsov !Image 2: Jianlin Qiu Published: December 11, 2026 Starting in Chrome 158, Chrome on Windows uses the Direct3D 12 (D3D12) video encoding API for hardware-accelerated video encoding.",
+            "Web apps that encode video with WebCodecs, WebRTC, or MediaRecorder use it automatically on supported GPUs, with no code changes.",
+            "The new encoder brings hardware encoding options that Chrome on Windows didn't have before: 10-bit HEVC and AV1 with high dynamic range (HDR) signaling, and 4:4:4 and 4:2:2 chroma through AV1 High profile and HEVC Range Extensions.",
+            "It also puts Chrome in control of how bitstreams are built, which makes encoding behavior more consistent across GPUs.",
+            "This post covers what changed, what you can do with it, and how to check which encoder your app is using."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cloud",
+      "articles": [
+        {
+          "id": "98404f0d39d690f3",
+          "title": "Programmable Flow Protection is now generally available",
+          "excerpt": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+          "publishedAt": "2026-12-14T14:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": [
+            "Generic DDoS protection works well for protocols it understands.",
+            "Think about HTTP traffic: DDoS protection can access the full context of the application, such as headers and body, and fingerprint a surge in spurious traffic and block it.",
+            "But when an application uses a custom protocol, for example for a gaming application or media stream, DDoS protection has limited context on what legitimate requests look like.",
+            "It can still rely on network-layer signals such as packet rates, source reputation, and anomalies in the IP and UDP headers, but a UDP flood of random payloads can look a lot like real traffic.",
+            "The safe fallback, a rate limit on the port, can't tell players from bots and will likely impact legitimate traffic."
+          ]
+        },
+        {
+          "id": "09251f44e10f051b",
+          "title": "What we learned from scaling Git to 40 million repos in 3 months",
+          "excerpt": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+          "publishedAt": "2026-12-10T14:02:57.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": [
+            "Across the industry, every major provider is taking the same approach to rearchitecting Git for agentic development: taking one massive monorepo and scaling it so thousands of agents, developers, and CI runners can push and pull from it at the same time.",
+            "At Cloudflare, we have seen our customers take a different approach to scaling, using Artifacts. Instead of everyone working inside one giant codebase, platforms and agents are spinning up repositories on demand: a new repo for every project, every agent session, and every task.",
+            "When you have tens of millions of repositories instead of one big one, you optimize for a completely different set of things: near-instant repo creation, strict isolation between every repo, zero overhead when a repo is idle, and fast programmatic access without spinning up a sandbox.",
+            "Over the last 90 days, Cloudflare Artifacts has grown roughly 5x in the last 90 days to more than 40 million repositories, with over 500,000 repositories created a day, serving about 1.5 billion operations per month.",
+            "Artifacts is now Generally Available (GA) to all Cloudflare customers, including those on the free tier. Today we’ll share how we got to our current scale, what we learned along the way, and how we rearchitected our infrastructure for the next wave of growth."
+          ]
+        },
+        {
+          "id": "372ed3155ea723c8",
+          "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+          "excerpt": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet. We are making this…",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+          "publishedAt": "2026-12-10T10:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": [
+            "On January 2, 2027, Cloudflare will stop offering its public DNS resolver 1.1.1.1 in Belgium, as a result of a recent court order directed at online infringement.",
+            "On that date, 1.1.1.1 will stop answering requests from clients with IP addresses geolocated to Belgium.",
+            "That means that those organizations or individuals still relying on 1.1.1.1 in Belgium will find themselves unable to access websites or applications, without explanation.",
+            "Because we know the importance of a functioning Internet, we are alerting the public now so that affected users can change their DNS resolvers and avoid interruption.",
+            "We do not take this step lightly, and we are genuinely sad for what it means for the Internet in Belgium and more broadly. In the long term, driving reliable, secure, and privacy-protecting DNS resolvers out of the market harms Internet users while doing nothing to meaningfully prevent online piracy. In the short term, shutting down a public DNS resolver in a country creates a real risk of significant disruptions."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Security",
+      "articles": [
+        {
+          "id": "136ecec649a432d2",
+          "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+          "excerpt": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/pq-your-domain/",
+          "publishedAt": "2026-12-11T15:59:41.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "You’ve probably heard the news about the Internet’s urgent need to migrate to post-quantum (PQ) cryptography. At Cloudflare, we’re working to accelerate the Internet’s PQ migration, so we wanted to share guidance, key actions, and new features we’re adding to protect sites proxied by Cloudflare right now.",
+            "Before we get into it, here’s the most time-sensitive item: we’re reissuing the Cloudflare-managed certificates on the visitor-to-Cloudflare connection by January 15, 2027, well ahead of the browsers and Windows deadline.",
+            "If Cloudflare manages your certificate on this connection, there’s nothing you need to do.",
+            "If you upload your own certificate, you may need to replace it by February 23, 2027; read on for more details.",
+            "Over the last few days, several events have created an urgent need to upgrade the Internet’s cryptography."
+          ]
+        },
+        {
+          "id": "21e50d90d7ee5b05",
+          "title": "Update on the May 2026 GitHub security incident",
+          "excerpt": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+          "publishedAt": "2026-12-10T22:01:44.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "GitHub is publishing this update of a previously reported May 2026 data exfiltration incident to provide customers and the broader community with a clear account of what happened, what we learned, and the actions we have taken to protect our systems from similar threats.",
+            "We are publishing this update now because we have completed the extensive review of the data copied during the incident and notified affected customers. Given the size of the data set, we engaged a third-party firm to review it comprehensively, which took time but was essential to understanding what information was exposed and identifying all affected customers.",
+            "Our goal is to be factual and transparent about the incident while avoiding speculation beyond the evidence available to us. Based on our review, we do not expect to identify additional impact. If that changes, we will notify affected customers directly and update this post. Here’s what we know:",
+            "On May 18, 2026, an attacker stole a GitHub CLI OAuth token from a GitHub employee's laptop through a malicious release of a widely used third-party Visual Studio Code extension, Nx Console (nrwl.angular-console v18.95.0).",
+            "Using that token, and credentials obtained with it, the attacker copied approximately 4,300 GitHub-internal repositories (updated from the approximately 3,800 we reported in May, following further forensic analysis) and ran unauthorized GitHub Actions workflows in 11 internal repositories to extract the secrets available to those workflows."
+          ]
+        },
+        {
+          "id": "299cadbfc45fb80e",
+          "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+          "excerpt": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+          "publishedAt": "2026-12-10T14:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "Most cloud security tools detect misconfigurations after deployment.",
+            "Whether it is a database left public or an overly permissive IAM policy, by the time an alert fires, the risky resource is already live - adding to a backlog of issues for security teams to investigate, and developers to fix retroactively.",
+            "Beyond the operational drag, this reactive approach leaves a window of exposure, and particularly for teams under strict compliance requirements, that window of exposure is simply not acceptable.",
+            "Cloud Workload Security (CWS) takes a different approach by moving the security check directly into the API request path. Today, we are introducing CWS in beta with support for AWS, Google Cloud, and Cloudflare APIs.",
+            "Bringing Kivera’s technology to Cloudflare, CWS operates as a proxy deployed locally within your environment, ensuring you maintain full ownership of your data and logs."
+          ]
+        },
+        {
+          "id": "a09bb12f9ff0c34f",
+          "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+          "excerpt": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+          "publishedAt": "2026-12-09T20:27:24.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "Every security team is racing to find and fix vulnerabilities before AI-assisted attackers do. In June, before most teams had a playbook for this, we open-sourced security-audit-skill alongside our post on building a vulnerability research harness . It has since become the most-starred security skill on GitHub, with over 80,000 stars, so we thought it was time to repay the love and share a new and improved version.",
+            "Today we’re releasing that new version open source, built from everything we’ve learned about finding bugs in source code.",
+            "It doesn’t need access to a special cyber model: we built it to run on whatever modern frontier model you already use.",
+            "It finds bugs that other open source tools miss, and tries to really come to grips with your codebase.",
+            "A full audit of a typical service costs about $15 to $100 in model spend, so it’s feasible to do it even on large codebases."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mobile",
+      "articles": [
+        {
+          "id": "be7dd943d5814661",
+          "title": "How teams across MIXI build software with Codex",
+          "excerpt": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/mixi-codex",
+          "publishedAt": "2026-12-14T00:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Mobile",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/business/customer-stories/mixi-codex/ MIXI is a leading Japanese technology company that brings people together through entertainment and communication.",
+            "Friends play its mobile game Monster Strike, and families use its FamilyAlbum app to share photos and videos of their children.",
+            "MIXI rolled out ChatGPT Enterprise companywide⁠, and employees quickly began using it to streamline everyday tasks.",
+            "After evaluating AI-assisted coding, MIXI began using Codex more widely in spring 2026.",
+            "Game testers now use Codex to play through games on real devices, and employees outside engineering use it to turn their ideas into working software."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Languages",
+      "articles": [
+        {
+          "id": "2facd0b0efac0786",
+          "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+          "excerpt": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+          "publishedAt": "2026-12-11T14:00:00.000Z",
+          "technologies": [
+            "Rust"
+          ],
+          "category": "Languages",
+          "scanMinutes": 1,
+          "details": [
+            "Last year, we introduced Infire , Cloudflare’s high-performance inference engine. Like many ambitious projects at Cloudflare, Infire started with a simple problem: AI demand was growing, and so was our need for GPU capacity. GPUs were expensive then, and they still are.",
+            "Our team was tasked with coming up with ideas to improve efficiency.",
+            "Some projects that we’ve already blogged about came out of this: Omni tackled scheduling and colocating models, Unweight tackled weight memory use, and Infire let us experiment with the engine itself.",
+            "The idea behind Infire was simple: higher throughput per GPU could let us serve the same workload with fewer GPUs without sacrificing latency.",
+            "So we set out on a mission to build the fastest and most efficient inference engine."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Developer Tools",
+      "articles": [
+        {
+          "id": "db0dc8bb8f489155",
+          "title": "Meet Skydive",
+          "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/meet-skydive",
+          "publishedAt": "2026-12-14T18:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/index/meet-skydive/ Skydive product demo Skydive is a new interface for your computer that turns words into actions.",
+            "Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds **over 10× faster**⁠**than ChatGPT’s existing computer use capabilities**.",
+            "You can access Skydive through the ChatGPT desktop app for macOS.",
+            "With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop.",
+            "You can watch what it’s doing, give feedback, and change direction as you go."
+          ]
+        },
+        {
+          "id": "5410625b4f9dcddc",
+          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+          "excerpt": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+          "publishedAt": "2026-12-14T00:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/business/customer-stories/coderabbit-design-production-codex/ CodeRabbit helps developers review code, understand changes, and identify flaws and security issues, including in AI-generated code.",
+            "Product designer Isabella Wang shapes the app and the review comments that developers interact with.",
+            "Before Isabella joined CodeRabbit, her design process started with creating designs in Figma or Photoshop and ended with waiting for an engineer to implement them.",
+            "Even a small change after launch meant another handoff.",
+            "At CodeRabbit, Isabella takes her designs all the way to customers with Codex⁠."
+          ]
+        },
+        {
+          "id": "7508621543cf5c8e",
+          "title": "GitHub availability report: November 2026",
+          "excerpt": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+          "publishedAt": "2026-12-10T01:36:41.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "We continue to share monthly updates on the work behind GitHub's availability and reliability.",
+            "The short version of November : Now, github.com runs mostly on independently scalable Azure capacity and has started serving traffic from a second Azure region. Incidents in mid-November and early December showed that we still have to find and remove the new limits that come with new infrastructure.",
+            "We moved six tightly coupled core databases to Azure Central US together, including the ones behind repositories, issues, pull requests, and sign-in.",
+            "We chose a low-traffic weekend window and moved the related background work at the same time.",
+            "With that move, 46 of 51 production MySQL primaries now run in Azure, up from 32 at the start of November."
+          ]
+        },
+        {
+          "id": "ecd6b38b3c564e5b",
+          "title": "Creative coding from algoraves to quantum computing",
+          "excerpt": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+          "publishedAt": "2026-12-09T18:29:37.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "In this era of AI, people are creating more than ever, which is awesome. The catch is that so much of it starts to feel the same, with the same patterns and \"AI tells\" we can all spot from a mile away. That is why I felt refreshed when I recently entered a space that oozed authentic creativity: an algorave.",
+            "It was one of the most inspiring live events I've ever been to. At an algorave, artists write code live to make music and visuals, projecting their screens so you can watch every change happen in real time. Most of the time, we think of code as a way to ship a product or build an app. Watching it turn a room into a dance floor reminded me just how much breadth and depth there is to what you can actually do with code.",
+            "One of the performers that night was Char Stiles, a computational artist, software developer, and educator.",
+            "Cassidy Williams and I sat down with Char on the GitHub Podcast . We talked about creative coding, how she uses AI, and what it means to keep learning without limiting yourself to one thing.",
+            "Here are a few things from our conversation that stuck with me."
+          ]
+        }
+      ]
+    }
+  ]
+}
