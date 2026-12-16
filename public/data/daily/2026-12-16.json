@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T09:30:58.629Z",
+  "generatedAt": "2026-12-16T09:52:43.572Z",
   "sourceHealth": {
     "healthy": 8,
     "attempted": 8
@@ -107,7 +107,7 @@
           "category": "Web",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://developer.chrome.com/blog/d3d12-video-encoding?hl=en !Image 1: Eugene Zemtsov Eugene Zemtsov !Image 2: Jianlin Qiu Published: December 11, 2026 Starting in Chrome 158, Chrome on Windows uses the Direct3D 12 (D3D12) video encoding API for hardware-accelerated video encoding.",
+            "Final URL: https://developer.chrome.com/blog/d3d12-video-encoding?hl=en Published Time: Fri, 11 Dec 2026 08:00:00 GMT !Image 1: Eugene Zemtsov Eugene Zemtsov !Image 2: Jianlin Qiu Published: December 11, 2026 Starting in Chrome 158, Chrome on Windows uses the Direct3D 12 (D3D12) video encoding API for hardware-accelerated video encoding.",
             "Web apps that encode video with WebCodecs, WebRTC, or MediaRecorder use it automatically on supported GPUs, with no code changes.",
             "The new encoder brings hardware encoding options that Chrome on Windows didn't have before: 10-bit HEVC and AV1 with high dynamic range (HDR) signaling, and 4:4:4 and 4:2:2 chroma through AV1 High profile and HEVC Range Extensions.",
             "It also puts Chrome in control of how bitstreams are built, which makes encoding behavior more consistent across GPUs.",
@@ -307,8 +307,11 @@
           "category": "Developer Tools",
           "scanMinutes": 1,
           "details": [
-            "Skydive lets ChatGPT see and operate your Mac in real time.",
-            "Give it typed or voice instructions and guide it while it works."
+            "Final URL: https://openai.com/index/meet-skydive/ Skydive product demo Skydive is a new interface for your computer that turns words into actions.",
+            "Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds **over 10× faster**⁠**than ChatGPT’s existing computer use capabilities**.",
+            "You can access Skydive through the ChatGPT desktop app for macOS.",
+            "With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop.",
+            "You can watch what it’s doing, give feedback, and change direction as you go."
           ]
         },
         {
