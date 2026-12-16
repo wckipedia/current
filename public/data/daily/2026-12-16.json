@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-15T16:02:53.639Z",
+  "generatedAt": "2026-12-16T09:30:58.629Z",
   "sourceHealth": {
     "healthy": 8,
     "attempted": 8
@@ -30,6 +30,26 @@
           ]
         },
         {
+          "id": "4e15380ee7ce05b5",
+          "title": "The judgement bubble",
+          "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "publishedAt": "2026-12-15T18:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/index/the-judgement-bubble/ _**Authors’ note:**_ _This is the third essay in our series on the__next economy__.",
+            "It reflects our independent views, not those of OpenAI or our colleagues._ Put the two of us on a call with the world’s best lawyer and send us into court.",
+            "We would improve considerably, but you should still hire someone else.",
+            "There are economic limits on how much we can outsource our decisions.",
+            "We believe these limits apply even to a superintelligence."
+          ]
+        },
+        {
           "id": "44f76aa0187c8dc9",
           "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
           "excerpt": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
@@ -50,43 +70,23 @@
           ]
         },
         {
-          "id": "297804c941d40c1c",
-          "title": "AI use is accelerating. So is the gap between companies.",
-          "excerpt": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+          "id": "4e8d7ac29fe69b03",
+          "title": "How Meesho lets AI clear low-risk pull requests",
+          "excerpt": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
           "source": "OpenAI News",
-          "url": "https://openai.com/index/enterprise-ai-in-2027",
-          "publishedAt": "2026-12-15T06:00:00.000Z",
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "publishedAt": "2026-12-15T08:00:00.000Z",
           "technologies": [
             "Software Engineering"
           ],
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/index/enterprise-ai-in-2027/ AI usage grew rapidly across enterprises in 2026, with typical firms1 (those near the median) more than doubling their usage in the past year.",
-            "Even with this growth, the gap between typical and frontier firms (those in the top 10%) widened from 4.9× in May to 8.1× in November.",
-            "Frontier firms offer a glimpse into how AI is reshaping everyday work.",
-            "For example, regular use of AI agents to navigate websites and operate software was 7x as common at frontier firms as at typical firms.",
-            "At a typical firm, an engineer may ask AI to explain code or suggest a fix."
-          ]
-        },
-        {
-          "id": "974ad9b2839a5e5f",
-          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-          "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/norad-tracks-santa-2026",
-          "publishedAt": "2026-12-14T20:00:00.000Z",
-          "technologies": [
-            "OpenAI"
-          ],
-          "category": "AI",
-          "scanMinutes": 1,
-          "details": [
-            "Final URL: https://openai.com/index/norad-tracks-santa-2026/ Every December, millions of families around the world follow along as the North American Aerospace Defense Command (NORAD) tracks Santa’s journey across the globe.",
-            "It is a tradition that brings generations together, and this year, we are excited to continue our collaboration with NORAD to help families make the season a little more magical.",
-            "Building on last year’s collaboration, OpenAI and NORAD have brought together three holiday activities in a new experience within ChatGPT.",
-            "From designing an elf outfit to imagining a new toy or creating a holiday bedtime story, these activities offer simple and playful ways for parents and families to get creative together.",
-            "The experience is available through the NORAD Holiday Workshop, found amongst holiday activities offered onwww.NORADSanta.org. **🎄****Dress Your Elf**⁠ - Families can design their very own North Pole elf by choosing outfits, hairstyles, festive colors, and accessories."
+            "Final URL: https://openai.com/business/customer-stories/meesho-code-review-codex/ Meesho is an Indian e-commerce marketplace.",
+            "Many of its customers live outside major cities and are buying online for the first time.",
+            "“They are new to this entire experience of buying or selling online,” says Vibin Reddy, principal engineer at Meesho.",
+            "As AI writes more code across the industry, a change can look safe in one service and still affect the services that depend on it.",
+            "Meesho built mReview with GPT‑6.1 Sol⁠ and the Codex SDK to catch those problems while developers are still working on a change."
           ]
         }
       ]
@@ -107,7 +107,7 @@
           "category": "Web",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://developer.chrome.com/blog/d3d12-video-encoding?hl=en Published Time: Fri, 11 Dec 2026 08:00:00 GMT !Image 1: Eugene Zemtsov Eugene Zemtsov !Image 2: Jianlin Qiu Published: December 11, 2026 Starting in Chrome 158, Chrome on Windows uses the Direct3D 12 (D3D12) video encoding API for hardware-accelerated video encoding.",
+            "Final URL: https://developer.chrome.com/blog/d3d12-video-encoding?hl=en !Image 1: Eugene Zemtsov Eugene Zemtsov !Image 2: Jianlin Qiu Published: December 11, 2026 Starting in Chrome 158, Chrome on Windows uses the Direct3D 12 (D3D12) video encoding API for hardware-accelerated video encoding.",
             "Web apps that encode video with WebCodecs, WebRTC, or MediaRecorder use it automatically on supported GPUs, with no code changes.",
             "The new encoder brings hardware encoding options that Chrome on Windows didn't have before: 10-bit HEVC and AV1 with high dynamic range (HDR) signaling, and 4:4:4 and 4:2:2 chroma through AV1 High profile and HEVC Range Extensions.",
             "It also puts Chrome in control of how bitstreams are built, which makes encoding behavior more consistent across GPUs.",
@@ -162,7 +162,7 @@
         {
           "id": "372ed3155ea723c8",
           "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
-          "excerpt": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet. We are making this…",
+          "excerpt": "On January 9, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet. We are making this…",
           "source": "Cloudflare Blog",
           "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
           "publishedAt": "2026-12-10T10:00:00.000Z",
@@ -172,11 +172,11 @@
           "category": "Cloud",
           "scanMinutes": 1,
           "details": [
-            "On January 2, 2027, Cloudflare will stop offering its public DNS resolver 1.1.1.1 in Belgium, as a result of a recent court order directed at online infringement.",
+            "Update: An earlier version of this blog stated that Cloudflare would withdraw 1.1.1.1 from Belgium on January 2, 2027. In order to allow users of 1.1.1.1 more time to prepare, and following discussions with DAZN, we have moved the date of withdrawal to January 9, 2027.",
+            "On January 9, 2027, Cloudflare will stop offering its public DNS resolver 1.1.1.1 in Belgium, as a result of a recent court order directed at online infringement.",
             "On that date, 1.1.1.1 will stop answering requests from clients with IP addresses geolocated to Belgium.",
             "That means that those organizations or individuals still relying on 1.1.1.1 in Belgium will find themselves unable to access websites or applications, without explanation.",
-            "Because we know the importance of a functioning Internet, we are alerting the public now so that affected users can change their DNS resolvers and avoid interruption.",
-            "We do not take this step lightly, and we are genuinely sad for what it means for the Internet in Belgium and more broadly. In the long term, driving reliable, secure, and privacy-protecting DNS resolvers out of the market harms Internet users while doing nothing to meaningfully prevent online piracy. In the short term, shutting down a public DNS resolver in a country creates a real risk of significant disruptions."
+            "Because we know the importance of a functioning Internet, we are alerting the public now so that affected users can change their DNS resolvers and avoid interruption."
           ]
         }
       ]
@@ -184,6 +184,46 @@
     {
       "name": "Security",
       "articles": [
+        {
+          "id": "e86aae62215a24bc",
+          "title": "Dynamic Weird Machine Programming",
+          "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "publishedAt": "2026-12-15T18:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/index/dynamic-weird-machine-programming/ When we started building Aardvark nearly two years ago, we learned that finding bugs was often much easier than validating them.",
+            "A defender needs to know whether a finding is real, what an attacker can do with it, and how urgently to act.",
+            "Producing that evidence became the core of Aardvark, which evolved into Codex Security, now part of Daybreak.",
+            "A useful rough rubric is: **impact ≈ reliability of exploitation × number of vulnerable systems on the internet × importance of those systems**.",
+            "Measuring the first term increasingly means asking a capable model to exploit the bug, with an experienced researcher guiding it."
+          ]
+        },
+        {
+          "id": "7d1cdba7924a167d",
+          "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
+          "excerpt": "What Happened On December 10, we learned that a website called sorona.xyz was presenting itself as a channel for the disclosure of Kubernetes and etcd vulnerabilities and providing a bug bounty for those vulnerabilities. They were subsequently contacted and asked to delist both. The only authorized avenues…",
+          "source": "Kubernetes Blog",
+          "url": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
+          "publishedAt": "2026-12-15T00:00:00.000Z",
+          "technologies": [
+            "Kubernetes"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "On December 10, we learned that a website called sorona.xyz was presenting itself as a channel for the disclosure of Kubernetes and etcd vulnerabilities and providing a bug bounty for those vulnerabilities. They were subsequently contacted and asked to delist both.",
+            "The only authorized avenues for reporting a vulnerability in Kubernetes are via email to the Security Response Committee or through HackerOne . The only authorized avenue for reporting a vulnerability in etcd is via the Security Vulnerability Reporting form on GitHub. The Security Response Committee is the only CVE Numbering Authority (CNA) for both projects.",
+            "The fundamental problem with Sorona’s program is lack of consent. To help someone, they have to want your help and participate with you in whatever you are doing. “Helping” someone without their consent is not helpful; it’s causing a problem.",
+            "Project maintainers were not contacted by sorona.xyz prior to inclusion in their program. Furthermore, their terms include provisions that are not standard in the process of a security disclosure:",
+            "“For each Live Submission, you grant Sorona and its partners a worldwide, irrevocable, perpetual, non-exclusive, transferable, sublicensable, royalty-free license to use, reproduce, modify, create derivative works of, display, disclose, distribute, sublicense, and sell the Submission and any derivatives, for any purpose and without attribution or further compensation beyond any bounty actually paid."
+          ]
+        },
         {
           "id": "136ecec649a432d2",
           "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
@@ -222,71 +262,6 @@
             "Our goal is to be factual and transparent about the incident while avoiding speculation beyond the evidence available to us. Based on our review, we do not expect to identify additional impact. If that changes, we will notify affected customers directly and update this post. Here’s what we know:",
             "On May 18, 2026, an attacker stole a GitHub CLI OAuth token from a GitHub employee's laptop through a malicious release of a widely used third-party Visual Studio Code extension, Nx Console (nrwl.angular-console v18.95.0).",
             "Using that token, and credentials obtained with it, the attacker copied approximately 4,300 GitHub-internal repositories (updated from the approximately 3,800 we reported in May, following further forensic analysis) and ran unauthorized GitHub Actions workflows in 11 internal repositories to extract the secrets available to those workflows."
-          ]
-        },
-        {
-          "id": "299cadbfc45fb80e",
-          "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
-          "excerpt": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
-          "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
-          "publishedAt": "2026-12-10T14:00:00.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "Security",
-          "scanMinutes": 1,
-          "details": [
-            "Most cloud security tools detect misconfigurations after deployment.",
-            "Whether it is a database left public or an overly permissive IAM policy, by the time an alert fires, the risky resource is already live - adding to a backlog of issues for security teams to investigate, and developers to fix retroactively.",
-            "Beyond the operational drag, this reactive approach leaves a window of exposure, and particularly for teams under strict compliance requirements, that window of exposure is simply not acceptable.",
-            "Cloud Workload Security (CWS) takes a different approach by moving the security check directly into the API request path. Today, we are introducing CWS in beta with support for AWS, Google Cloud, and Cloudflare APIs.",
-            "Bringing Kivera’s technology to Cloudflare, CWS operates as a proxy deployed locally within your environment, ensuring you maintain full ownership of your data and logs."
-          ]
-        },
-        {
-          "id": "a09bb12f9ff0c34f",
-          "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-          "excerpt": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
-          "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/new-security-audit-skill/",
-          "publishedAt": "2026-12-09T20:27:24.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "Security",
-          "scanMinutes": 1,
-          "details": [
-            "Every security team is racing to find and fix vulnerabilities before AI-assisted attackers do. In June, before most teams had a playbook for this, we open-sourced security-audit-skill alongside our post on building a vulnerability research harness . It has since become the most-starred security skill on GitHub, with over 80,000 stars, so we thought it was time to repay the love and share a new and improved version.",
-            "Today we’re releasing that new version open source, built from everything we’ve learned about finding bugs in source code.",
-            "It doesn’t need access to a special cyber model: we built it to run on whatever modern frontier model you already use.",
-            "It finds bugs that other open source tools miss, and tries to really come to grips with your codebase.",
-            "A full audit of a typical service costs about $15 to $100 in model spend, so it’s feasible to do it even on large codebases."
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Mobile",
-      "articles": [
-        {
-          "id": "be7dd943d5814661",
-          "title": "How teams across MIXI build software with Codex",
-          "excerpt": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/mixi-codex",
-          "publishedAt": "2026-12-14T00:00:00.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "Mobile",
-          "scanMinutes": 1,
-          "details": [
-            "Final URL: https://openai.com/business/customer-stories/mixi-codex/ MIXI is a leading Japanese technology company that brings people together through entertainment and communication.",
-            "Friends play its mobile game Monster Strike, and families use its FamilyAlbum app to share photos and videos of their children.",
-            "MIXI rolled out ChatGPT Enterprise companywide⁠, and employees quickly began using it to streamline everyday tasks.",
-            "After evaluating AI-assisted coding, MIXI began using Codex more widely in spring 2026.",
-            "Game testers now use Codex to play through games on real devices, and employees outside engineering use it to turn their ideas into working software."
           ]
         }
       ]
@@ -332,31 +307,8 @@
           "category": "Developer Tools",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/index/meet-skydive/ Skydive product demo Skydive is a new interface for your computer that turns words into actions.",
-            "Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds **over 10× faster**⁠**than ChatGPT’s existing computer use capabilities**.",
-            "You can access Skydive through the ChatGPT desktop app for macOS.",
-            "With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop.",
-            "You can watch what it’s doing, give feedback, and change direction as you go."
-          ]
-        },
-        {
-          "id": "5410625b4f9dcddc",
-          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "excerpt": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-          "publishedAt": "2026-12-14T00:00:00.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "Developer Tools",
-          "scanMinutes": 1,
-          "details": [
-            "Final URL: https://openai.com/business/customer-stories/coderabbit-design-production-codex/ CodeRabbit helps developers review code, understand changes, and identify flaws and security issues, including in AI-generated code.",
-            "Product designer Isabella Wang shapes the app and the review comments that developers interact with.",
-            "Before Isabella joined CodeRabbit, her design process started with creating designs in Figma or Photoshop and ended with waiting for an engineer to implement them.",
-            "Even a small change after launch meant another handoff.",
-            "At CodeRabbit, Isabella takes her designs all the way to customers with Codex⁠."
+            "Skydive lets ChatGPT see and operate your Mac in real time.",
+            "Give it typed or voice instructions and guide it while it works."
           ]
         },
         {
