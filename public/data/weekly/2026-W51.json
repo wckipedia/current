@@ -1,6 +1,6 @@
 {
   "week": "2026-W51",
-  "generatedAt": "2026-12-16T09:52:43.572Z",
+  "generatedAt": "2026-12-17T01:48:04.424Z",
   "sections": [
     {
       "name": "AI",
@@ -26,6 +26,26 @@
           ]
         },
         {
+          "id": "b9e09e746230010f",
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "excerpt": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/business/customer-stories/deutsche-telekom-iaw/ For decades, Deutsche Telekom has helped people connect.",
+            "As one of the world's leading integrated telecommunications companies, it has built the networks and services that allow millions of people to communicate across cities, countries and continents.",
+            "But connection alone does not always mean people can understand one another. > “We've had communication where people could hear each other, but they couldn't understand each other.",
+            "That’s where the new product comes in: real-time translation” -Mladen Mitic | Chief Product & Digital Officer, Deutsche Telekom The problem becomes most apparent when the conversation matters.",
+            "People often reach for the phone when something is complex, personal or urgent."
+          ]
+        },
+        {
           "id": "4e15380ee7ce05b5",
           "title": "The judgement bubble",
           "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
@@ -43,26 +63,6 @@
             "We would improve considerably, but you should still hire someone else.",
             "There are economic limits on how much we can outsource our decisions.",
             "We believe these limits apply even to a superintelligence."
-          ]
-        },
-        {
-          "id": "44f76aa0187c8dc9",
-          "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
-          "excerpt": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
-          "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
-          "publishedAt": "2026-12-14T17:16:25.000Z",
-          "technologies": [
-            "Next.js"
-          ],
-          "category": "AI",
-          "scanMinutes": 1,
-          "details": [
-            "Both the Internet and the practice of cybersecurity are undergoing a massive shift.",
-            "AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities.",
-            "The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible.",
-            "Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.",
-            "Our legal terms should reflect this new era and the way our customers increasingly use our services."
           ]
         }
       ]
@@ -83,7 +83,7 @@
           "category": "Web",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://developer.chrome.com/blog/d3d12-video-encoding?hl=en Published Time: Fri, 11 Dec 2026 08:00:00 GMT !Image 1: Eugene Zemtsov Eugene Zemtsov !Image 2: Jianlin Qiu Published: December 11, 2026 Starting in Chrome 158, Chrome on Windows uses the Direct3D 12 (D3D12) video encoding API for hardware-accelerated video encoding.",
+            "Final URL: https://developer.chrome.com/blog/d3d12-video-encoding?hl=en !Image 1: Eugene Zemtsov Eugene Zemtsov !Image 2: Jianlin Qiu Published: December 11, 2026 Starting in Chrome 158, Chrome on Windows uses the Direct3D 12 (D3D12) video encoding API for hardware-accelerated video encoding.",
             "Web apps that encode video with WebCodecs, WebRTC, or MediaRecorder use it automatically on supported GPUs, with no code changes.",
             "The new encoder brings hardware encoding options that Chrome on Windows didn't have before: 10-bit HEVC and AV1 with high dynamic range (HDR) signaling, and 4:4:4 and 4:2:2 chroma through AV1 High profile and HEVC Range Extensions.",
             "It also puts Chrome in control of how bitstreams are built, which makes encoding behavior more consistent across GPUs.",
@@ -96,63 +96,88 @@
       "name": "Cloud",
       "articles": [
         {
-          "id": "98404f0d39d690f3",
-          "title": "Programmable Flow Protection is now generally available",
-          "excerpt": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
+          "id": "5b5a97fd8aed472f",
+          "title": "A year in milliseconds: 2026 Radar Year in Review",
+          "excerpt": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
           "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
-          "publishedAt": "2026-12-14T14:00:00.000Z",
+          "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+          "publishedAt": "2026-12-16T14:01:07.000Z",
           "technologies": [
             "Software Engineering"
           ],
           "category": "Cloud",
           "scanMinutes": 1,
           "details": [
-            "Generic DDoS protection works well for protocols it understands.",
-            "Think about HTTP traffic: DDoS protection can access the full context of the application, such as headers and body, and fingerprint a surge in spurious traffic and block it.",
-            "But when an application uses a custom protocol, for example for a gaming application or media stream, DDoS protection has limited context on what legitimate requests look like.",
-            "It can still rely on network-layer signals such as packet rates, source reputation, and anomalies in the IP and UDP headers, but a UDP flood of random payloads can look a lot like real traffic.",
-            "The safe fallback, a rate limit on the port, can't tell players from bots and will likely impact legitimate traffic."
+            "A lot can happen in a year, particularly when measured in milliseconds.",
+            "At Internet scale, change is constant and fast, which is why every December, Cloudflare Radar takes a moment to step back and ask what changed.",
+            "In 2026, the Internet was shaped by a World Cup, wars, a wave of elections, a total solar eclipse, and a fast-growing population of bots and AI agents.",
+            "It became a bit more secure, a lot more automated, and, in some of the most remote places on Earth, newly connected from the sky.",
+            "The full 2026 Cloudflare Radar Year in Review has the interactive charts, the country-level breakdowns, and the methodology behind each number. In this blog post, we cover our key findings."
           ]
         },
         {
-          "id": "09251f44e10f051b",
-          "title": "What we learned from scaling Git to 40 million repos in 3 months",
-          "excerpt": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos.",
+          "id": "5f9ed9728d5f8b83",
+          "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+          "excerpt": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
           "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
-          "publishedAt": "2026-12-10T14:02:57.000Z",
+          "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+          "publishedAt": "2026-12-16T14:00:00.000Z",
           "technologies": [
-            "Software Engineering"
+            "OpenAI"
           ],
           "category": "Cloud",
           "scanMinutes": 1,
           "details": [
-            "Across the industry, every major provider is taking the same approach to rearchitecting Git for agentic development: taking one massive monorepo and scaling it so thousands of agents, developers, and CI runners can push and pull from it at the same time.",
-            "At Cloudflare, we have seen our customers take a different approach to scaling, using Artifacts. Instead of everyone working inside one giant codebase, platforms and agents are spinning up repositories on demand: a new repo for every project, every agent session, and every task.",
-            "When you have tens of millions of repositories instead of one big one, you optimize for a completely different set of things: near-instant repo creation, strict isolation between every repo, zero overhead when a repo is idle, and fast programmatic access without spinning up a sandbox.",
-            "Over the last 90 days, Cloudflare Artifacts has grown roughly 5x in the last 90 days to more than 40 million repositories, with over 500,000 repositories created a day, serving about 1.5 billion operations per month.",
-            "Artifacts is now Generally Available (GA) to all Cloudflare customers, including those on the free tier. Today we’ll share how we got to our current scale, what we learned along the way, and how we rearchitected our infrastructure for the next wave of growth."
+            "Static API tokens are a liability: if one leaks, it stays valid until you notice and revoke it.",
+            "OpenID Connect (OIDC) workload identity narrows that window by replacing static keys with short-lived tokens. But OIDC still leaves two secrets in your application's hands - the OIDC token your platform signs, and the short-lived credential the external service returns. If either token leaks, an attacker may be able to use it before it expires.",
+            "This is the same boundary problem that teams building AI agents and sandboxes are grappling with right now.",
+            "To keep secrets out of untrusted code, the industry has converged on credential-injecting egress proxies - keeping API keys outside the sandbox and injecting them only on outbound requests to allowlisted hosts.",
+            "That keeps keys out of the sandbox, but most egress proxies still hold long-lived static keys (or raw OIDC tokens) in memory."
           ]
         },
         {
-          "id": "372ed3155ea723c8",
-          "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
-          "excerpt": "On January 9, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet. We are making this…",
+          "id": "02ad8e7066738cfb",
+          "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+          "excerpt": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
           "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-          "publishedAt": "2026-12-10T10:00:00.000Z",
+          "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+          "publishedAt": "2026-12-16T14:00:00.000Z",
           "technologies": [
             "Software Engineering"
           ],
           "category": "Cloud",
           "scanMinutes": 1,
           "details": [
-            "Update: An earlier version of this blog stated that Cloudflare would withdraw 1.1.1.1 from Belgium on January 2, 2027. In order to allow users of 1.1.1.1 more time to prepare, and following discussions with DAZN, we have moved the date of withdrawal to January 9, 2027.",
-            "On January 9, 2027, Cloudflare will stop offering its public DNS resolver 1.1.1.1 in Belgium, as a result of a recent court order directed at online infringement.",
-            "On that date, 1.1.1.1 will stop answering requests from clients with IP addresses geolocated to Belgium.",
-            "That means that those organizations or individuals still relying on 1.1.1.1 in Belgium will find themselves unable to access websites or applications, without explanation.",
-            "Because we know the importance of a functioning Internet, we are alerting the public now so that affected users can change their DNS resolvers and avoid interruption."
+            "Somewhere right now, a crawler is asking a website for a page it fetched an hour ago. Nothing on the page has changed, but the crawler has no way to know that without asking. The site’s server builds it again and sends it again, and the crawler receives a copy identical to the one it already had. Tomorrow the crawler may come back and do the same thing.",
+            "Nobody gains from a request like that. When a response isn’t cached, the site’s origin pays to serve it, while the crawler spends part of its budget fetching it and risks being blocked if it asks too often. And the person asking an AI assistant a question gets an answer no fresher than what was available before.",
+            "Crawling can work better than this. Every useful page should be found. A crawler should come back when something changes, whether that’s breaking news, a new price, or a rare update to a page that usually stays the same. And when nothing has changed, it shouldn’t need to make the trip at all.",
+            "In July, we launched a research program to help make AI search smarter and cut wasted crawls.",
+            "We expected to start by addressing those wasted crawls."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "articles": [
+        {
+          "id": "7e435f167e720cf5",
+          "title": "Kubernetes v1.38: The Lotus of the Heart",
+          "excerpt": "Editors: Aaron Braundmeier, Arsh Sharma, Kirti Goyal, Omar Nasser, Sayan Chowdhury, Urvashi Choubey Similar to previous releases, the release of Kubernetes v1.38 introduces new Stable, Beta, and Alpha features. The consistent delivery of high-quality releases underscores the strength of our development cycle…",
+          "source": "Kubernetes Blog",
+          "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "technologies": [
+            "Kubernetes"
+          ],
+          "category": "DevOps",
+          "scanMinutes": 1,
+          "details": [
+            "Similar to previous releases, the release of Kubernetes v1.38 introduces new Stable, Beta, and Alpha features. The consistent delivery of high-quality releases underscores the strength of our development cycle and the vibrant support from our community.",
+            "This release consists of 69 enhancements. Of those enhancements, 12 have graduated to Stable, 28 have graduated to Beta, and 29 are entering Alpha.",
+            "2026 dawned under the clear spring skies of ハル (Haru) (v1.36) and wound its way up the Himalayan trails of Garhwal (v1.37). Now, as the year comes to a close, we come down from the peaks to still water, where the Hridaya Kamalam, the Lotus of the Heart, blooms.",
+            "Inspired by the South Indian tradition of Kolam 1 , the geometric art drawn at the doorsteps of homes, the Lotus of the Heart reimagines the Kubernetes logo we all know and love. The Hridaya Kamalam kolam is drawn in a single unbroken line that loops around every dot and closes back where it began, much like our community, which carries each release straight into the next without ever breaking the streak.",
+            "Kubernetes v1.38 also arrives on the first day of Margazhi (மார்கழி), the winter month of the Tamil calendar 2 . For the next thirty days, people across South India will wake before dawn to draw their biggest, most elaborate kolams of the year, with each house greeting the sunrise with a pattern at its door. We think that's a fitting season for a release to bloom."
           ]
         }
       ]
@@ -160,6 +185,26 @@
     {
       "name": "Security",
       "articles": [
+        {
+          "id": "620dd4cd8a62a45f",
+          "title": "How Brex is testing Daybreak to speed up security reviews",
+          "excerpt": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/business/customer-stories/brex-daybreak-security-reviews/ Tens of thousands of companies use Brex to move money and manage their spending.",
+            "For Eileen Filmus, Brex’s Head of Trust, protecting those transactions means reviewing changes to the software as fast as developers can ship them. > “It’s really important for us to keep up with the speed that developers are shipping at, let alone attackers.” -Eileen Filmus, Head of Trust, Brex Brex chose application security for its first tests of Daybreak, OpenAI’s suite of cybersecurity tools.",
+            "That’s where Filmus sees the widest gap between writing code and reviewing it.",
+            "She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team decide to try Daybreak.",
+            "One proposed test would start with a known issue in a single code repository."
+          ]
+        },
         {
           "id": "e86aae62215a24bc",
           "title": "Dynamic Weird Machine Programming",
@@ -199,26 +244,6 @@
             "Project maintainers were not contacted by sorona.xyz prior to inclusion in their program. Furthermore, their terms include provisions that are not standard in the process of a security disclosure:",
             "“For each Live Submission, you grant Sorona and its partners a worldwide, irrevocable, perpetual, non-exclusive, transferable, sublicensable, royalty-free license to use, reproduce, modify, create derivative works of, display, disclose, distribute, sublicense, and sell the Submission and any derivatives, for any purpose and without attribution or further compensation beyond any bounty actually paid."
           ]
-        },
-        {
-          "id": "136ecec649a432d2",
-          "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
-          "excerpt": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
-          "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/pq-your-domain/",
-          "publishedAt": "2026-12-11T15:59:41.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "Security",
-          "scanMinutes": 1,
-          "details": [
-            "You’ve probably heard the news about the Internet’s urgent need to migrate to post-quantum (PQ) cryptography. At Cloudflare, we’re working to accelerate the Internet’s PQ migration, so we wanted to share guidance, key actions, and new features we’re adding to protect sites proxied by Cloudflare right now.",
-            "Before we get into it, here’s the most time-sensitive item: we’re reissuing the Cloudflare-managed certificates on the visitor-to-Cloudflare connection by January 15, 2027, well ahead of the browsers and Windows deadline.",
-            "If Cloudflare manages your certificate on this connection, there’s nothing you need to do.",
-            "If you upload your own certificate, you may need to replace it by February 23, 2027; read on for more details.",
-            "Over the last few days, several events have created an urgent need to upgrade the Internet’s cryptography."
-          ]
         }
       ]
     },
@@ -250,6 +275,26 @@
     {
       "name": "Developer Tools",
       "articles": [
+        {
+          "id": "8b3ae0f2ad6b9568",
+          "title": "How to use evals to make GitHub Copilot more effective",
+          "excerpt": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+          "publishedAt": "2026-12-16T17:31:44.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "You use skills to get GitHub Copilot to handle your recurring tasks. But how do you know a skill actually gets every part of the job right, with different inputs and different models? An eval checks that. It runs your task and compares the results to what you expect.",
+            "In this walkthrough, you'll pick a task from your own work, or use our example, and decide what a good result looks like. You'll use GitHub Copilot Evals to turn those expectations into an eval. Then you'll build the skill, run the eval to see what needs fixing, and use GitHub Copilot Evals to help fix it. You'll also compare how your skill performs with different models to see which one works best with it.",
+            "GitHub Copilot Evals lets you create, run, and review evals by chatting with Copilot. The GitHub Copilot Evals Canvas gives you another way to do the same things: draft and save evals, run them, and read the results.",
+            "Use this guide to evaluate an existing skill. Even if you use it every day, it's worth writing down the job the skill does (or at least the job you think it does), what a good result looks like, and your success criteria. Those become an eval that shows whether the skill really does all of that, and does it consistently.",
+            "Install the tools: Follow the GitHub Copilot Evals getting started guide for the VS Code extension, VS Code Agents, Visual Studio, the GitHub Copilot app, or Copilot CLI. Pick your tool on that page."
+          ]
+        },
         {
           "id": "db0dc8bb8f489155",
           "title": "Meet Skydive",
@@ -288,26 +333,6 @@
             "We moved six tightly coupled core databases to Azure Central US together, including the ones behind repositories, issues, pull requests, and sign-in.",
             "We chose a low-traffic weekend window and moved the related background work at the same time.",
             "With that move, 46 of 51 production MySQL primaries now run in Azure, up from 32 at the start of November."
-          ]
-        },
-        {
-          "id": "ecd6b38b3c564e5b",
-          "title": "Creative coding from algoraves to quantum computing",
-          "excerpt": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
-          "source": "GitHub Blog",
-          "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-          "publishedAt": "2026-12-09T18:29:37.000Z",
-          "technologies": [
-            "GitHub"
-          ],
-          "category": "Developer Tools",
-          "scanMinutes": 1,
-          "details": [
-            "In this era of AI, people are creating more than ever, which is awesome. The catch is that so much of it starts to feel the same, with the same patterns and \"AI tells\" we can all spot from a mile away. That is why I felt refreshed when I recently entered a space that oozed authentic creativity: an algorave.",
-            "It was one of the most inspiring live events I've ever been to. At an algorave, artists write code live to make music and visuals, projecting their screens so you can watch every change happen in real time. Most of the time, we think of code as a way to ship a product or build an app. Watching it turn a room into a dance floor reminded me just how much breadth and depth there is to what you can actually do with code.",
-            "One of the performers that night was Char Stiles, a computational artist, software developer, and educator.",
-            "Cassidy Williams and I sat down with Char on the GitHub Podcast . We talked about creative coding, how she uses AI, and what it means to keep learning without limiting yourself to one thing.",
-            "Here are a few things from our conversation that stuck with me."
           ]
         }
       ]
