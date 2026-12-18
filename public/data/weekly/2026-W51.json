@@ -1,68 +1,65 @@
 {
   "week": "2026-W51",
-  "generatedAt": "2026-12-17T02:30:45.662Z",
+  "generatedAt": "2026-12-18T00:35:33.124Z",
   "sections": [
     {
       "name": "AI",
       "articles": [
         {
-          "id": "e1430ad15c8a9c93",
-          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-          "excerpt": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+          "id": "ef9e4bc38abeaba4",
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "excerpt": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
           "source": "GitHub Blog",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-          "publishedAt": "2026-12-15T16:00:00.000Z",
+          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+          "publishedAt": "2026-12-17T23:34:10.000Z",
           "technologies": [
             "GitHub"
           ],
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "GitHub Copilot Fusion delivers frontier-level coding performance at a lower cost, as demonstrated by recently published benchmarks on Artificial Analysis and Terminal-Bench 4.1 . [1] [5] New analysis suggests that the same efficiency can also reduce the energy needed to get work done while maintaining excellent coding performance.",
-            "This analysis estimated the energy used to complete the tasks in the Terminal 4.1 benchmark and builds on Microsoft’s AI for Good Lab’s earlier peer-reviewed work on the energy demand of large language models. [3] We found that Copilot Fusion Max cost 58% less and used an estimated 41% less energy per attempt than the runner-up at the time of the study, Opus 5.5 Max with Claude Code.",
-            "Instead of picking the same model for every task in a long coding session, Copilot Fusion decides and orchestrates which models to call and when. Sometimes one model can handle the whole task. Other times, it helps to have a second model check the work.",
-            "For example, in a pattern called a cascade, an efficient model drafts a solution. A second model checks the draft and decides whether to accept it or ask a stronger model to try again. [4] That review takes energy, too. To see how the choices added up, we counted the work of all models Copilot Fusion Max used on Terminal-Bench 4.1.",
-            "Terminal-Bench 4.1 uses automated, task-specific tests to determine whether an agent successfully completes a coding or other computational task. Each coding agent configuration was evaluated five times on each of the same 66 tasks, for a total of 330 attempts. The reported cost and estimated energy consumption are averaged across all attempts, including unsuccessful ones. [1]"
+            "GitHub Copilot Day streamed live on December 15, 2026 to discuss the latest and greatest from the people building it and the developers putting it to work.",
+            "GitHub Copilot Fusion picks the model, or combination of models, for each task at the effort level you choose. We also partnered with Microsoft AI for Good Lab and announced new energy savings from Copilot Fusion : 58% lower cost than Opus 5.5 Max with Claude Code and 41% lower energy.",
+            "Software factories in GitHub Copilot build a team’s standards, checks, and reviews into workflows that agents can run around the clock. You set the direction, review the results, and decide what merges. You can build these factories with the Copilot SDK alongside decision models and programmatic tool calling , both now in public preview.",
+            "Computer use in cloud sessions lets GitHub Copilot run and test apps in its cloud sandbox, then share screenshots and videos for you to review. Cloud sandboxes now have a file browser, terminal, port forwarding, and Tailscale connectivity , all generally available.",
+            "Automations can be copied between repositories, shared with a link, and attach their results to issues and pull requests."
           ]
         },
         {
-          "id": "b9e09e746230010f",
-          "title": "How Deutsche Telekom turns conversation into connection",
-          "excerpt": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+          "id": "01f05b5c69055d9e",
+          "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+          "excerpt": "AI/ML training, batch processing and other distributed workloads need the scheduler to treat a group of Pods as one unit: place all of it or none of it, keep it close together on the network, and preempt it as a whole rather than Pod by Pod. Since Kubernetes v1.35, the Workload-Aware Scheduling (WAS) effort…",
+          "source": "Kubernetes Blog",
+          "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+          "publishedAt": "2026-12-17T18:30:00.000Z",
+          "technologies": [
+            "Kubernetes"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "In Kubernetes v1.38, topology-aware scheduling and the CompositePodGroup API graduate to Beta.",
+            "They join gang scheduling and workload-aware preemption, which got there in v1.37, so for the first time the entire WAS core is in Beta.",
+            "Workload controllers get a common language for these features, too: the building blocks they embed in their own APIs graduate alongside the core, so gang scheduling or a topology constraint looks the same on a Job, a Deployment, or any other workload whose controller adopts them.",
+            "The Job integration built on them is Beta, and the Deployment integration debuts in Alpha.",
+            "This release is less about new concepts and more about making the existing ones dependable. kube-apiserver and kube-scheduler now enforce the same consistency rules at every level of a workload, scheduling failures are reported on the objects you would check first, preemption prefers cheaper victims, and topology-aware scheduling stays fast in large clusters because it no longer evaluates every possible placement."
+          ]
+        },
+        {
+          "id": "87588e29dd0215bb",
+          "title": "Global post-election report",
+          "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
           "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "url": "https://openai.com/index/global-post-election-report",
+          "publishedAt": "2026-12-17T17:00:00.000Z",
           "technologies": [
             "OpenAI"
           ],
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/business/customer-stories/deutsche-telekom-iaw/ For decades, Deutsche Telekom has helped people connect.",
-            "As one of the world's leading integrated telecommunications companies, it has built the networks and services that allow millions of people to communicate across cities, countries and continents.",
-            "But connection alone does not always mean people can understand one another. > “We've had communication where people could hear each other, but they couldn't understand each other.",
-            "That’s where the new product comes in: real-time translation” -Mladen Mitic | Chief Product & Digital Officer, Deutsche Telekom The problem becomes most apparent when the conversation matters.",
-            "People often reach for the phone when something is complex, personal or urgent."
-          ]
-        },
-        {
-          "id": "4e15380ee7ce05b5",
-          "title": "The judgement bubble",
-          "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/the-judgement-bubble",
-          "publishedAt": "2026-12-15T18:00:00.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "AI",
-          "scanMinutes": 1,
-          "details": [
-            "Final URL: https://openai.com/index/the-judgement-bubble/ _**Authors’ note:**_ _This is the third essay in our series on the__next economy__.",
-            "It reflects our independent views, not those of OpenAI or our colleagues._ Put the two of us on a call with the world’s best lawyer and send us into court.",
-            "We would improve considerably, but you should still hire someone else.",
-            "There are economic limits on how much we can outsource our decisions.",
-            "We believe these limits apply even to a superintelligence."
+            "OpenAI reviews how ChatGPT helped voters find reliable information in 2026.",
+            "The report covers efforts to curb AI misuse and protect election systems.."
           ]
         }
       ]
@@ -71,23 +68,43 @@
       "name": "Web",
       "articles": [
         {
-          "id": "196fb2f38745c922",
-          "title": "Direct3D 12 video encoding ships in Chrome on Windows",
-          "excerpt": "Starting in Chrome 158, Chrome on Windows encodes video with Direct3D 12, adding hardware 10-bit, HDR, and 4:4:4 encoding for WebCodecs.",
+          "id": "8ae91ddab04b5367",
+          "title": "Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more",
+          "excerpt": "Explore the latest Chrome Web Store updates, including API v2 expansion, Editors' choice, dark mode, privacy changes, and expanded country support.",
           "source": "Chrome for Developers",
-          "url": "https://developer.chrome.com/blog/d3d12-video-encoding?hl=en",
-          "publishedAt": "2026-12-11T08:00:00.000Z",
+          "url": "https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en",
+          "publishedAt": "2026-12-16T08:00:00.000Z",
           "technologies": [
             "Chrome"
           ],
           "category": "Web",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://developer.chrome.com/blog/d3d12-video-encoding?hl=en Published Time: Fri, 11 Dec 2026 08:00:00 GMT !Image 1: Eugene Zemtsov Eugene Zemtsov !Image 2: Jianlin Qiu Published: December 11, 2026 Starting in Chrome 158, Chrome on Windows uses the Direct3D 12 (D3D12) video encoding API for hardware-accelerated video encoding.",
-            "Web apps that encode video with WebCodecs, WebRTC, or MediaRecorder use it automatically on supported GPUs, with no code changes.",
-            "The new encoder brings hardware encoding options that Chrome on Windows didn't have before: 10-bit HEVC and AV1 with high dynamic range (HDR) signaling, and 4:4:4 and 4:2:2 chroma through AV1 High profile and HEVC Range Extensions.",
-            "It also puts Chrome in control of how bitstreams are built, which makes encoding behavior more consistent across GPUs.",
-            "This post covers what changed, what you can do with it, and how to check which encoder your app is using."
+            "Final URL: https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en Published: December 16, 2026 Over the past few months, we've focused on giving developers more programmatic control, expanding global access to the platform, and modernizing both the Developer Dashboard and how we recognize standout extensions.",
+            "Here is a roundup of the latest and additional upcoming updates across the Chrome Web Store.",
+            "Updates to Privacy practices In January, we will update the **Privacy** section in the Chrome Web Store Developer Dashboard to make data collection reporting clearer and more consistent: * **Explicit \"I do not collect any user data\" option:** You will be able to select a dedicated **I do not collect any user data** checkbox in the **Privacy** section of your extension.",
+            "There will be a four-week transition period once these changes are live.",
+            "During this time, you can continue submitting item updates without completing the new Data collection fields or adding a Privacy Policy URL."
+          ]
+        },
+        {
+          "id": "6a0b818cb0d1ebbd",
+          "title": "What's new in WebGPU (Chrome 157-160)",
+          "excerpt": "64-bit atomic min and max, unsafe features in chrome://gpu, force WebGPU adapter flag, WebGPU opt-out for Android WebView apps, and more.",
+          "source": "Chrome for Developers",
+          "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
+          "publishedAt": "2026-12-15T08:00:00.000Z",
+          "technologies": [
+            "Chrome"
+          ],
+          "category": "Web",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en !Image 1: François Beaufort François Beaufort Published: December 15, 2026 64-bit atomic min and max with atomic-vec2u-min-max The `atomic-vec2u-min-max` GPU feature lets you run 64-bit unsigned integer atomic minimum and maximum operations on `atomic ` values in WGSL.",
+            "This lets you use algorithms that need 64-bit atomics even though WGSL doesn't have 64-bit integer support.",
+            "A common use is a visibility buffer for software rasterization.",
+            "Each invocation packs a 32-bit depth into the most significant bits and a 32-bit payload, like a triangle ID, into the least significant bits.",
+            "Then one atomic writes both values for the closest fragment."
           ]
         }
       ]
@@ -161,6 +178,26 @@
       "name": "DevOps",
       "articles": [
         {
+          "id": "c98c57479f396b32",
+          "title": "How to Use Docker Sandboxes with Cline",
+          "excerpt": "Run Cline in a sandbox with auto-approve on. Docker Sandboxes keeps its edits in a private Git clone so you can review each commit before it reaches your files.",
+          "source": "Docker Blog",
+          "url": "https://www.docker.com/blog/docker-sandboxes-cline/",
+          "publishedAt": "2026-12-17T19:30:00.000Z",
+          "technologies": [
+            "Docker"
+          ],
+          "category": "DevOps",
+          "scanMinutes": 1,
+          "details": [
+            "You can run Cline in Docker Sandboxes by creating a Shell sandbox, installing Cline CLI inside it, and using its default auto-approve mode for the task. Use clone mode to keep Cline’s edits in a separate copy of your Git repository, then retrieve and review its commit before applying the change on your computer.",
+            "A coding agent needs more than permission to suggest code if you want it to finish a task. It needs to edit files, install dependencies, and run tests. Approving every action interrupts that work, but removing the prompts leaves an important decision: which files should those actions be able to change?",
+            "You’ll give Cline a small Flask application and ask it to add a health endpoint, write tests, and commit the change.",
+            "The steps below show you how to set up Cline inside the sandbox, give it a bounded task, and review its commit before applying the changes to your working files.",
+            "Cline’s auto-approve setting removes repeated tool prompts; Docker’s sandbox configuration controls resource access."
+          ]
+        },
+        {
           "id": "7e435f167e720cf5",
           "title": "Kubernetes v1.38: The Lotus of the Heart",
           "excerpt": "Editors: Aaron Braundmeier, Arsh Sharma, Kirti Goyal, Omar Nasser, Sayan Chowdhury, Urvashi Choubey Similar to previous releases, the release of Kubernetes v1.38 introduces new Stable, Beta, and Alpha features. The consistent delivery of high-quality releases underscores the strength of our development cycle…",
@@ -198,11 +235,7 @@
           "category": "Security",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/business/customer-stories/brex-daybreak-security-reviews/ Tens of thousands of companies use Brex to move money and manage their spending.",
-            "For Eileen Filmus, Brex’s Head of Trust, protecting those transactions means reviewing changes to the software as fast as developers can ship them. > “It’s really important for us to keep up with the speed that developers are shipping at, let alone attackers.” -Eileen Filmus, Head of Trust, Brex Brex chose application security for its first tests of Daybreak, OpenAI’s suite of cybersecurity tools.",
-            "That’s where Filmus sees the widest gap between writing code and reviewing it.",
-            "She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team decide to try Daybreak.",
-            "One proposed test would start with a known issue in a single code repository."
+            "Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.."
           ]
         },
         {
@@ -218,31 +251,7 @@
           "category": "Security",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/index/dynamic-weird-machine-programming/ When we started building Aardvark nearly two years ago, we learned that finding bugs was often much easier than validating them.",
-            "A defender needs to know whether a finding is real, what an attacker can do with it, and how urgently to act.",
-            "Producing that evidence became the core of Aardvark, which evolved into Codex Security, now part of Daybreak.",
-            "A useful rough rubric is: **impact ≈ reliability of exploitation × number of vulnerable systems on the internet × importance of those systems**.",
-            "Measuring the first term increasingly means asking a capable model to exploit the bug, with an experienced researcher guiding it."
-          ]
-        },
-        {
-          "id": "7d1cdba7924a167d",
-          "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
-          "excerpt": "What Happened On December 10, we learned that a website called sorona.xyz was presenting itself as a channel for the disclosure of Kubernetes and etcd vulnerabilities and providing a bug bounty for those vulnerabilities. They were subsequently contacted and asked to delist both. The only authorized avenues…",
-          "source": "Kubernetes Blog",
-          "url": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
-          "publishedAt": "2026-12-15T00:00:00.000Z",
-          "technologies": [
-            "Kubernetes"
-          ],
-          "category": "Security",
-          "scanMinutes": 1,
-          "details": [
-            "On December 10, we learned that a website called sorona.xyz was presenting itself as a channel for the disclosure of Kubernetes and etcd vulnerabilities and providing a bug bounty for those vulnerabilities. They were subsequently contacted and asked to delist both.",
-            "The only authorized avenues for reporting a vulnerability in Kubernetes are via email to the Security Response Committee or through HackerOne . The only authorized avenue for reporting a vulnerability in etcd is via the Security Vulnerability Reporting form on GitHub. The Security Response Committee is the only CVE Numbering Authority (CNA) for both projects.",
-            "The fundamental problem with Sorona’s program is lack of consent. To help someone, they have to want your help and participate with you in whatever you are doing. “Helping” someone without their consent is not helpful; it’s causing a problem.",
-            "Project maintainers were not contacted by sorona.xyz prior to inclusion in their program. Furthermore, their terms include provisions that are not standard in the process of a security disclosure:",
-            "“For each Live Submission, you grant Sorona and its partners a worldwide, irrevocable, perpetual, non-exclusive, transferable, sublicensable, royalty-free license to use, reproduce, modify, create derivative works of, display, disclose, distribute, sublicense, and sell the Submission and any derivatives, for any purpose and without attribution or further compensation beyond any bounty actually paid."
+            "Some flaws may be more reliably exploitable than previously thought.."
           ]
         }
       ]
@@ -251,23 +260,23 @@
       "name": "Languages",
       "articles": [
         {
-          "id": "2facd0b0efac0786",
-          "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-          "excerpt": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
-          "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-          "publishedAt": "2026-12-11T14:00:00.000Z",
+          "id": "d4921f0b960bfd5c",
+          "title": "Announcing rustup 1.29.4",
+          "excerpt": "The rustup team has published a new point release of rustup, 1.29.4. Rustup is the recommended tool to install Rust , a programming language that empowers everyone to build reliable and efficient software. What's new in rustup 1.29.4 This is a small release which brings the following changes: rustls and…",
+          "source": "Rust Blog",
+          "url": "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
+          "publishedAt": "2026-12-17T00:00:00.000Z",
           "technologies": [
             "Rust"
           ],
           "category": "Languages",
           "scanMinutes": 1,
           "details": [
-            "Last year, we introduced Infire , Cloudflare’s high-performance inference engine. Like many ambitious projects at Cloudflare, Infire started with a simple problem: AI demand was growing, and so was our need for GPU capacity. GPUs were expensive then, and they still are.",
-            "Our team was tasked with coming up with ideas to improve efficiency.",
-            "Some projects that we’ve already blogged about came out of this: Omni tackled scheduling and colocating models, Unweight tackled weight memory use, and Infire let us experiment with the engine itself.",
-            "The idea behind Infire was simple: higher throughput per GPU could let us serve the same workload with fewer GPUs without sacrificing latency.",
-            "So we set out on a mission to build the fastest and most efficient inference engine."
+            "The rustup team has published a new point release of rustup, 1.29.4.",
+            "Rustup is the recommended tool to install Rust , a programming language that empowers everyone to build reliable and efficient software.",
+            "This is a small release which brings the following changes:",
+            "rustls and OpenSSL are updated to make rustup use post-quantum cryptography key exchange algorithms whenever possible. See also Rust, Post-Quantum Cryptography, and You .",
+            "rustup-init 's auto-installation of MSVC on Windows now defaults to Visual Studio 2026 and supports ARM64 hosts."
           ]
         }
       ]
@@ -293,46 +302,6 @@
             "GitHub Copilot Evals lets you create, run, and review evals by chatting with Copilot. The GitHub Copilot Evals Canvas gives you another way to do the same things: draft and save evals, run them, and read the results.",
             "Use this guide to evaluate an existing skill. Even if you use it every day, it's worth writing down the job the skill does (or at least the job you think it does), what a good result looks like, and your success criteria. Those become an eval that shows whether the skill really does all of that, and does it consistently.",
             "Install the tools: Follow the GitHub Copilot Evals getting started guide for the VS Code extension, VS Code Agents, Visual Studio, the GitHub Copilot app, or Copilot CLI. Pick your tool on that page."
-          ]
-        },
-        {
-          "id": "db0dc8bb8f489155",
-          "title": "Meet Skydive",
-          "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/meet-skydive",
-          "publishedAt": "2026-12-14T18:00:00.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "Developer Tools",
-          "scanMinutes": 1,
-          "details": [
-            "Final URL: https://openai.com/index/meet-skydive/ Skydive product demo Skydive is a new interface for your computer that turns words into actions.",
-            "Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds **over 10× faster**⁠**than ChatGPT’s existing computer use capabilities**.",
-            "You can access Skydive through the ChatGPT desktop app for macOS.",
-            "With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop.",
-            "You can watch what it’s doing, give feedback, and change direction as you go."
-          ]
-        },
-        {
-          "id": "7508621543cf5c8e",
-          "title": "GitHub availability report: November 2026",
-          "excerpt": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
-          "source": "GitHub Blog",
-          "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-          "publishedAt": "2026-12-10T01:36:41.000Z",
-          "technologies": [
-            "GitHub"
-          ],
-          "category": "Developer Tools",
-          "scanMinutes": 1,
-          "details": [
-            "We continue to share monthly updates on the work behind GitHub's availability and reliability.",
-            "The short version of November : Now, github.com runs mostly on independently scalable Azure capacity and has started serving traffic from a second Azure region. Incidents in mid-November and early December showed that we still have to find and remove the new limits that come with new infrastructure.",
-            "We moved six tightly coupled core databases to Azure Central US together, including the ones behind repositories, issues, pull requests, and sign-in.",
-            "We chose a low-traffic weekend window and moved the related background work at the same time.",
-            "With that move, 46 of 51 production MySQL primaries now run in Azure, up from 32 at the start of November."
           ]
         }
       ]
