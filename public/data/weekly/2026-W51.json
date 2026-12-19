@@ -1,6 +1,6 @@
 {
   "week": "2026-W51",
-  "generatedAt": "2026-12-18T01:31:24.803Z",
+  "generatedAt": "2026-12-19T00:30:21.708Z",
   "sections": [
     {
       "name": "AI",
@@ -26,43 +26,43 @@
           ]
         },
         {
-          "id": "01f05b5c69055d9e",
-          "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
-          "excerpt": "AI/ML training, batch processing and other distributed workloads need the scheduler to treat a group of Pods as one unit: place all of it or none of it, keep it close together on the network, and preempt it as a whole rather than Pod by Pod. Since Kubernetes v1.35, the Workload-Aware Scheduling (WAS) effort…",
-          "source": "Kubernetes Blog",
-          "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
-          "publishedAt": "2026-12-17T18:30:00.000Z",
-          "technologies": [
-            "Kubernetes"
-          ],
-          "category": "AI",
-          "scanMinutes": 1,
-          "details": [
-            "In Kubernetes v1.38, topology-aware scheduling and the CompositePodGroup API graduate to Beta.",
-            "They join gang scheduling and workload-aware preemption, which got there in v1.37, so for the first time the entire WAS core is in Beta.",
-            "Workload controllers get a common language for these features, too: the building blocks they embed in their own APIs graduate alongside the core, so gang scheduling or a topology constraint looks the same on a Job, a Deployment, or any other workload whose controller adopts them.",
-            "The Job integration built on them is Beta, and the Deployment integration debuts in Alpha.",
-            "This release is less about new concepts and more about making the existing ones dependable. kube-apiserver and kube-scheduler now enforce the same consistency rules at every level of a workload, scheduling failures are reported on the objects you would check first, preemption prefers cheaper victims, and topology-aware scheduling stays fast in large clusters because it no longer evaluates every possible placement."
-          ]
-        },
-        {
-          "id": "87588e29dd0215bb",
-          "title": "Global post-election report",
-          "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+          "id": "88f5bfc0a828ea1a",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
           "source": "OpenAI News",
-          "url": "https://openai.com/index/global-post-election-report",
-          "publishedAt": "2026-12-17T17:00:00.000Z",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "publishedAt": "2026-12-18T11:30:00.000Z",
           "technologies": [
             "OpenAI"
           ],
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/index/global-post-election-report/ ChatGPT added roughly a billion weekly active users since voters went to the polls two years ago.",
-            "Frontier models have advanced quickly, with new tool integrations, agentic workflows, and improvements across reasoning and coding that have changed how people explore, create, and build.",
-            "OpenAI’s teams prepared for many different scenarios as technology continued to evolve in the lead-up to the 2026 election cycle in democracies around the world.",
-            "Election preparedness remains a shared responsibility across industry, government, and civil society, and we are committed to surfacing insights that empower our partners, industry peers, regulators, and the public as we work together to secure elections and participation.",
-            "This report highlights notable trends we observed and insights surfaced from our approach this year."
+            "Final URL: https://openai.com/index/human-oversight-of-ai-research/ We believe that people must remain in control of the future⁠-including the future of AI development.",
+            "If we continue to scale model capabilities without augmenting our capacity for understanding, we risk offloading the key decisions shaping AI to AI itself.",
+            "Making evidence-based decisions, especially regarding safety and alignment, is important for reducing l oss of control risks⁠.",
+            "We recently published reports on the rapid⁠adoption⁠ of AI agents to conduct research at OpenAI, and a piece on the importance of preserving human understanding⁠.",
+            "Today, we build on that work by sharing investigations on the most impactful decisions agents make during the research process, how human researchers oversee them, and how well researchers understand the systems they use."
+          ]
+        },
+        {
+          "id": "30bc467cf00aa228",
+          "title": "From better models to faster inference with Etched",
+          "excerpt": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/faster-inference-with-etched",
+          "publishedAt": "2026-12-18T00:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/index/faster-inference-with-etched/ Developing and optimizing kernels for new silicon has traditionally required a deep understanding of the target hardware and painstaking kernel engineering.",
+            "OpenAI and Etched collaborated to demonstrate how our models can dramatically accelerate this process, automatically developing and optimizing inference software for an architecture absent from the models’ training data in a matter of hours.",
+            "Given documentation for Etched’s programming model and architecture, our models created a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to **97% of roofline in 28 hours**.",
+            "OpenAI models were also able to improve inference performance of already optimized models like Kimi-K3-2.8T and DeepSeek-V3.1 on Etched hardware, across both prefill and decode.",
+            "These early results demonstrate the potential of our models to generalize across heterogeneous compute platforms."
           ]
         }
       ]
@@ -83,31 +83,11 @@
           "category": "Web",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en Published Time: Wed, 16 Dec 2026 08:00:00 GMT Published: December 16, 2026 Over the past few months, we've focused on giving developers more programmatic control, expanding global access to the platform, and modernizing both the Developer Dashboard and how we recognize standout extensions.",
+            "Final URL: https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en Published: December 16, 2026 Over the past few months, we've focused on giving developers more programmatic control, expanding global access to the platform, and modernizing both the Developer Dashboard and how we recognize standout extensions.",
             "Here is a roundup of the latest and additional upcoming updates across the Chrome Web Store.",
             "Updates to Privacy practices In January, we will update the **Privacy** section in the Chrome Web Store Developer Dashboard to make data collection reporting clearer and more consistent: * **Explicit \"I do not collect any user data\" option:** You will be able to select a dedicated **I do not collect any user data** checkbox in the **Privacy** section of your extension.",
             "There will be a four-week transition period once these changes are live.",
             "During this time, you can continue submitting item updates without completing the new Data collection fields or adding a Privacy Policy URL."
-          ]
-        },
-        {
-          "id": "6a0b818cb0d1ebbd",
-          "title": "What's new in WebGPU (Chrome 157-160)",
-          "excerpt": "64-bit atomic min and max, unsafe features in chrome://gpu, force WebGPU adapter flag, WebGPU opt-out for Android WebView apps, and more.",
-          "source": "Chrome for Developers",
-          "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
-          "publishedAt": "2026-12-15T08:00:00.000Z",
-          "technologies": [
-            "Chrome"
-          ],
-          "category": "Web",
-          "scanMinutes": 1,
-          "details": [
-            "Final URL: https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en Published Time: Tue, 15 Dec 2026 08:00:00 GMT !Image 1: François Beaufort François Beaufort Published: December 15, 2026 64-bit atomic min and max with atomic-vec2u-min-max The `atomic-vec2u-min-max` GPU feature lets you run 64-bit unsigned integer atomic minimum and maximum operations on `atomic ` values in WGSL.",
-            "This lets you use algorithms that need 64-bit atomics even though WGSL doesn't have 64-bit integer support.",
-            "A common use is a visibility buffer for software rasterization.",
-            "Each invocation packs a 32-bit depth into the most significant bits and a 32-bit payload, like a triangle ID, into the least significant bits.",
-            "Then one atomic writes both values for the closest fragment."
           ]
         }
       ]
@@ -181,6 +161,26 @@
       "name": "DevOps",
       "articles": [
         {
+          "id": "d4cf6d9f914c009c",
+          "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+          "excerpt": "With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap , secret , downwardAPI and projected volumes were promoted to beta. This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate. The problem Many popular software requires strict file ownerships,…",
+          "source": "Kubernetes Blog",
+          "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
+          "publishedAt": "2026-12-18T18:30:00.000Z",
+          "technologies": [
+            "Kubernetes"
+          ],
+          "category": "DevOps",
+          "scanMinutes": 1,
+          "details": [
+            "This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate.",
+            "Many popular software requires strict file ownerships, such as MongoDB replica set key files and SSHD host keys . The existing implementation creates files owned by root and therefore not satisfying such ownership requirements. A known workaround involves running initContainers as root to perform chown .",
+            "However, this workaround is not feasible in clusters that enforce Pods to meet the restricted Pod Security Standard. Requiring that Pods meet the restricted standard means that all of their containers, even init containers and sidecars, must run as non-root and drop all capabilities, therefore rendering the workaround impossible.",
+            "Even in less hardened clusters, this init containers workaround still adds unnecessary friction and maintenance overhead.",
+            "When defaultUser is specified at the volume level, it sets the owner UID for all its data files at creation time. At the item level, the user field controls owner UID of an individual file and takes precedence over defaultUser ."
+          ]
+        },
+        {
           "id": "c98c57479f396b32",
           "title": "How to Use Docker Sandboxes with Cline",
           "excerpt": "Run Cline in a sandbox with auto-approve on. Docker Sandboxes keeps its edits in a private Git clone so you can review each commit before it reaches your files.",
@@ -199,77 +199,52 @@
             "The steps below show you how to set up Cline inside the sandbox, give it a bounded task, and review its commit before applying the changes to your working files.",
             "Cline’s auto-approve setting removes repeated tool prompts; Docker’s sandbox configuration controls resource access."
           ]
-        },
-        {
-          "id": "7e435f167e720cf5",
-          "title": "Kubernetes v1.38: The Lotus of the Heart",
-          "excerpt": "Editors: Aaron Braundmeier, Arsh Sharma, Kirti Goyal, Omar Nasser, Sayan Chowdhury, Urvashi Choubey Similar to previous releases, the release of Kubernetes v1.38 introduces new Stable, Beta, and Alpha features. The consistent delivery of high-quality releases underscores the strength of our development cycle…",
-          "source": "Kubernetes Blog",
-          "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
-          "publishedAt": "2026-12-16T00:00:00.000Z",
-          "technologies": [
-            "Kubernetes"
-          ],
-          "category": "DevOps",
-          "scanMinutes": 1,
-          "details": [
-            "Similar to previous releases, the release of Kubernetes v1.38 introduces new Stable, Beta, and Alpha features. The consistent delivery of high-quality releases underscores the strength of our development cycle and the vibrant support from our community.",
-            "This release consists of 69 enhancements. Of those enhancements, 12 have graduated to Stable, 28 have graduated to Beta, and 29 are entering Alpha.",
-            "2026 dawned under the clear spring skies of ハル (Haru) (v1.36) and wound its way up the Himalayan trails of Garhwal (v1.37). Now, as the year comes to a close, we come down from the peaks to still water, where the Hridaya Kamalam, the Lotus of the Heart, blooms.",
-            "Inspired by the South Indian tradition of Kolam 1 , the geometric art drawn at the doorsteps of homes, the Lotus of the Heart reimagines the Kubernetes logo we all know and love. The Hridaya Kamalam kolam is drawn in a single unbroken line that loops around every dot and closes back where it began, much like our community, which carries each release straight into the next without ever breaking the streak.",
-            "Kubernetes v1.38 also arrives on the first day of Margazhi (மார்கழி), the winter month of the Tamil calendar 2 . For the next thirty days, people across South India will wake before dawn to draw their biggest, most elaborate kolams of the year, with each house greeting the sunrise with a pattern at its door. We think that's a fitting season for a release to bloom."
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Security",
-      "articles": [
-        {
-          "id": "620dd4cd8a62a45f",
-          "title": "How Brex is testing Daybreak to speed up security reviews",
-          "excerpt": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-          "publishedAt": "2026-12-16T00:00:00.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "Security",
-          "scanMinutes": 1,
-          "details": [
-            "Final URL: https://openai.com/business/customer-stories/brex-daybreak-security-reviews/ Tens of thousands of companies use Brex to move money and manage their spending.",
-            "For Eileen Filmus, Brex’s Head of Trust, protecting those transactions means reviewing changes to the software as fast as developers can ship them. > “It’s really important for us to keep up with the speed that developers are shipping at, let alone attackers.” -Eileen Filmus, Head of Trust, Brex Brex chose application security for its first tests of Daybreak, OpenAI’s suite of cybersecurity tools.",
-            "That’s where Filmus sees the widest gap between writing code and reviewing it.",
-            "She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team decide to try Daybreak.",
-            "One proposed test would start with a known issue in a single code repository."
-          ]
-        },
-        {
-          "id": "e86aae62215a24bc",
-          "title": "Dynamic Weird Machine Programming",
-          "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
-          "publishedAt": "2026-12-15T18:00:00.000Z",
-          "technologies": [
-            "OpenAI"
-          ],
-          "category": "Security",
-          "scanMinutes": 1,
-          "details": [
-            "Final URL: https://openai.com/index/dynamic-weird-machine-programming/ When we started building Aardvark nearly two years ago, we learned that finding bugs was often much easier than validating them.",
-            "A defender needs to know whether a finding is real, what an attacker can do with it, and how urgently to act.",
-            "Producing that evidence became the core of Aardvark, which evolved into Codex Security, now part of Daybreak.",
-            "A useful rough rubric is: **impact ≈ reliability of exploitation × number of vulnerable systems on the internet × importance of those systems**.",
-            "Measuring the first term increasingly means asking a capable model to exploit the bug, with an experienced researcher guiding it."
-          ]
         }
       ]
     },
     {
       "name": "Languages",
       "articles": [
+        {
+          "id": "60f468f820b84ff8",
+          "title": "Observing BGP during an RPKI outage",
+          "excerpt": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+          "publishedAt": "2026-12-18T16:45:08.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Languages",
+          "scanMinutes": 1,
+          "details": [
+            "This article, co-authored by Cloudflare Senior Principal Network Engineer Bryton Herdes and Ties de Kock of RIPE NCC, was originally published on the website of RIPE Labs, a publication and experimentation platform created by the RIPE NCC (Réseaux IP Européens Network Coordination Centre).",
+            "On November 18, 2026, something went wrong with the renewal of the RIPE Network Coordination Centre (NCC)’s Resource Public Key Infrastructure (RPKI) trust anchor (TA) certificate.",
+            "RIPE NCC is the Regional Internet Registry (RIR) for Europe, the Middle East, and parts of Central Asia.",
+            "In an article on RIPE Labs , Job Snijders and Tim Bruijnzeels explained what happened and showed how changes to the protocol, or actions taken by operators to improve the resiliency of RPKI validation, such as deploying diverse validator implementations, could help mitigate similar incidents in the future.",
+            "Although we tend to think of RPKI in terms of routing security , the incident highlighted just how important it has become to the stability of Internet routing too. In this article, we look at what happened in Border Gateway Protocol (BGP) during the incident."
+          ]
+        },
+        {
+          "id": "88243b2551bd3a7b",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "publishedAt": "2026-12-18T08:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "Languages",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/index/how-we-built-intelligent-ui/ There’s almost no limit to the kinds of questions and tasks people bring to ChatGPT.",
+            "In the four years since launching it, our models have become much more capable of answering questions and getting things done, mostly in text.",
+            "Eventually, the answer format itself became a limit to tapping our models’ usefulness.",
+            "A model that understands a difficult idea, for example, should be able to draw a diagram to make it click.",
+            "A model that understands what you’re trying to do should be able to build a tool to help you take action."
+          ]
+        },
         {
           "id": "d4921f0b960bfd5c",
           "title": "Announcing rustup 1.29.4",
@@ -296,23 +271,63 @@
       "name": "Developer Tools",
       "articles": [
         {
-          "id": "8b3ae0f2ad6b9568",
-          "title": "How to use evals to make GitHub Copilot more effective",
-          "excerpt": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+          "id": "335585030f1da7f4",
+          "title": "Adding custom CodeQL queries to Code Scanning",
+          "excerpt": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
           "source": "GitHub Blog",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-          "publishedAt": "2026-12-16T17:31:44.000Z",
+          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+          "publishedAt": "2026-12-18T16:00:00.000Z",
           "technologies": [
             "GitHub"
           ],
           "category": "Developer Tools",
           "scanMinutes": 1,
           "details": [
-            "You use skills to get GitHub Copilot to handle your recurring tasks. But how do you know a skill actually gets every part of the job right, with different inputs and different models? An eval checks that. It runs your task and compares the results to what you expect.",
-            "In this walkthrough, you'll pick a task from your own work, or use our example, and decide what a good result looks like. You'll use GitHub Copilot Evals to turn those expectations into an eval. Then you'll build the skill, run the eval to see what needs fixing, and use GitHub Copilot Evals to help fix it. You'll also compare how your skill performs with different models to see which one works best with it.",
-            "GitHub Copilot Evals lets you create, run, and review evals by chatting with Copilot. The GitHub Copilot Evals Canvas gives you another way to do the same things: draft and save evals, run them, and read the results.",
-            "Use this guide to evaluate an existing skill. Even if you use it every day, it's worth writing down the job the skill does (or at least the job you think it does), what a good result looks like, and your success criteria. Those become an eval that shows whether the skill really does all of that, and does it consistently.",
-            "Install the tools: Follow the GitHub Copilot Evals getting started guide for the VS Code extension, VS Code Agents, Visual Studio, the GitHub Copilot app, or Copilot CLI. Pick your tool on that page."
+            "CodeQL is a static code analysis tool that finds vulnerabilities in code and is built into GitHub’s Code Scanning . In most cases, the default setting is sufficient, but for others, for example, when you would like to catch bug classes specific to your codebase, it could be beneficial to set up custom CodeQL queries.",
+            "CodeQL finds vulnerabilities by taking the source code of a project, parsing that code into a database of facts about your source code-a CodeQL database-and then running specialized CodeQL queries which spot vulnerable patterns in the code. Maintainers of open source repositories on GitHub can enable Code Scanning with CodeQL for free to detect vulnerabilities in their projects.",
+            "Code Scanning launches a GitHub Actions workflow which runs CodeQL analyses for various vulnerability types and then uploads their results to the Code Scanning tab of your repository.",
+            "You can configure Code Scanning with CodeQL in one of the three ways:",
+            "Default setup , which automatically chooses the languages to analyze, query suite to run, and events that trigger scans."
+          ]
+        },
+        {
+          "id": "59a3bc9939b05d6b",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "publishedAt": "2026-12-18T08:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/index/introducing-gpt-live-1-2/ We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.",
+            "With GPT‑Live‑1.2, **ChatGPT can listen, speak, and see all at once** with the same natural back-and-forth you’re used to with earlier GPT‑Live models.",
+            "Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text.",
+            "For example, you can point your camera at furniture you’re assembling and get live updates during each step of the process, or translate street signage while traveling abroad.",
+            "You’re always in control of what ChatGPT sees - the camera is only active when you turn on live video to ask questions about the world around you."
+          ]
+        },
+        {
+          "id": "0e4dbbaaeb716f41",
+          "title": "crates.io: API changes for crate versions",
+          "excerpt": "TL;DR On 2027-02-01 , GET /api/v1/crates/{name} will stop returning versions, keywords and categories by default. On the same day, GET /api/v1/crates/{name}/versions will always be paginated, with 10 versions per page by default. API clients that ignore meta.next_page will silently miss versions after this…",
+          "source": "Rust Blog",
+          "url": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
+          "publishedAt": "2026-12-18T00:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "On 2027-02-01 , GET /api/v1/crates/{name} will stop returning versions, keywords and categories by default.",
+            "On the same day, GET /api/v1/crates/{name}/versions will always be paginated, with 10 versions per page by default.",
+            "API clients that ignore meta.next_page will silently miss versions after this change.",
+            "If you need the list of versions of a crate, consider using the sparse index instead, which has no rate limits.",
+            "GET /api/v1/crates/{name} currently returns everything we know about a crate, unless the include query parameter asks for something more specific. After the change, the default response will be the same as for ?include=downloads today:"
           ]
         }
       ]
