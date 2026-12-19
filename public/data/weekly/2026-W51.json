@@ -1,6 +1,6 @@
 {
   "week": "2026-W51",
-  "generatedAt": "2026-12-19T00:30:21.708Z",
+  "generatedAt": "2026-12-19T01:22:54.760Z",
   "sections": [
     {
       "name": "AI",
@@ -46,23 +46,23 @@
           ]
         },
         {
-          "id": "30bc467cf00aa228",
-          "title": "From better models to faster inference with Etched",
-          "excerpt": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+          "id": "5bd559d3620895a8",
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "excerpt": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
           "source": "OpenAI News",
-          "url": "https://openai.com/index/faster-inference-with-etched",
+          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
           "publishedAt": "2026-12-18T00:00:00.000Z",
           "technologies": [
-            "OpenAI"
+            "Software Engineering"
           ],
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/index/faster-inference-with-etched/ Developing and optimizing kernels for new silicon has traditionally required a deep understanding of the target hardware and painstaking kernel engineering.",
-            "OpenAI and Etched collaborated to demonstrate how our models can dramatically accelerate this process, automatically developing and optimizing inference software for an architecture absent from the models’ training data in a matter of hours.",
-            "Given documentation for Etched’s programming model and architecture, our models created a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to **97% of roofline in 28 hours**.",
-            "OpenAI models were also able to improve inference performance of already optimized models like Kimi-K3-2.8T and DeepSeek-V3.1 on Etched hardware, across both prefill and decode.",
-            "These early results demonstrate the potential of our models to generalize across heterogeneous compute platforms."
+            "Final URL: https://openai.com/business/customer-stories/abundance-wealth-counselors/ A person may have an accountant, an attorney, and an investment adviser but still lack a financial plan.",
+            "Abundance Wealth Counselors aims to bring all that advice together and help clients make a plan for building and protecting their wealth in line with their values.",
+            "Ryan Ohlson, chief operating officer and chief compliance officer, oversees the operations, technology, HR, and finance behind that service.",
+            "At a small firm, he’s constantly moving between day-to-day problems and longer-term plans.",
+            "To manage that workload, Ryan has helped the firm adopt AI, starting with administrative tasks in ChatGPT and expanding access as team members found more uses."
           ]
         }
       ]
@@ -83,7 +83,7 @@
           "category": "Web",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en Published: December 16, 2026 Over the past few months, we've focused on giving developers more programmatic control, expanding global access to the platform, and modernizing both the Developer Dashboard and how we recognize standout extensions.",
+            "Final URL: https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en Published Time: Wed, 16 Dec 2026 08:00:00 GMT Published: December 16, 2026 Over the past few months, we've focused on giving developers more programmatic control, expanding global access to the platform, and modernizing both the Developer Dashboard and how we recognize standout extensions.",
             "Here is a roundup of the latest and additional upcoming updates across the Chrome Web Store.",
             "Updates to Privacy practices In January, we will update the **Privacy** section in the Chrome Web Store Developer Dashboard to make data collection reporting clearer and more consistent: * **Explicit \"I do not collect any user data\" option:** You will be able to select a dedicated **I do not collect any user data** checkbox in the **Privacy** section of your extension.",
             "There will be a four-week transition period once these changes are live.",
