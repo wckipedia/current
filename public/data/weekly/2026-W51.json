@@ -1,6 +1,6 @@
 {
   "week": "2026-W51",
-  "generatedAt": "2026-12-19T23:53:27.206Z",
+  "generatedAt": "2026-12-20T01:04:07.254Z",
   "sections": [
     {
       "name": "AI",
@@ -38,7 +38,11 @@
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/index/human-oversight-of-ai-research Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout."
+            "Final URL: https://openai.com/index/human-oversight-of-ai-research/ We believe that people must remain in control of the future⁠-including the future of AI development.",
+            "If we continue to scale model capabilities without augmenting our capacity for understanding, we risk offloading the key decisions shaping AI to AI itself.",
+            "Making evidence-based decisions, especially regarding safety and alignment, is important for reducing l oss of control risks⁠.",
+            "We recently published reports on the rapid⁠adoption⁠ of AI agents to conduct research at OpenAI, and a piece on the importance of preserving human understanding⁠.",
+            "Today, we build on that work by sharing investigations on the most impactful decisions agents make during the research process, how human researchers oversee them, and how well researchers understand the systems they use."
           ]
         },
         {
