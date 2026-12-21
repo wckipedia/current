@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T00:24:48.071Z",
+  "generatedAt": "2026-12-21T01:18:55.888Z",
   "sourceHealth": {
     "healthy": 8,
     "attempted": 8
@@ -42,7 +42,11 @@
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/index/human-oversight-of-ai-research Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page."
+            "Final URL: https://openai.com/index/human-oversight-of-ai-research/ We believe that people must remain in control of the future⁠-including the future of AI development.",
+            "If we continue to scale model capabilities without augmenting our capacity for understanding, we risk offloading the key decisions shaping AI to AI itself.",
+            "Making evidence-based decisions, especially regarding safety and alignment, is important for reducing l oss of control risks⁠.",
+            "We recently published reports on the rapid⁠adoption⁠ of AI agents to conduct research at OpenAI, and a piece on the importance of preserving human understanding⁠.",
+            "Today, we build on that work by sharing investigations on the most impactful decisions agents make during the research process, how human researchers oversee them, and how well researchers understand the systems they use."
           ]
         },
         {
@@ -58,7 +62,11 @@
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/business/customer-stories/abundance-wealth-counselors Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page."
+            "Final URL: https://openai.com/business/customer-stories/abundance-wealth-counselors/ A person may have an accountant, an attorney, and an investment adviser but still lack a financial plan.",
+            "Abundance Wealth Counselors aims to bring all that advice together and help clients make a plan for building and protecting their wealth in line with their values.",
+            "Ryan Ohlson, chief operating officer and chief compliance officer, oversees the operations, technology, HR, and finance behind that service.",
+            "At a small firm, he’s constantly moving between day-to-day problems and longer-term plans.",
+            "To manage that workload, Ryan has helped the firm adopt AI, starting with administrative tasks in ChatGPT and expanding access as team members found more uses."
           ]
         },
         {
@@ -74,7 +82,11 @@
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/business/customer-stories/qodo Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page."
+            "Final URL: https://openai.com/business/customer-stories/qodo/ As AI has transformed software development, code generation is happening faster than traditional review processes can scale, particularly in enterprises, where changes must align with complex systems, internal standards, and years of institutional knowledge.",
+            "Qodo’s first product, PR-Agent, was one of the earliest AI code review agents on the market.",
+            "Four years later, Qodo has grown into a governance platform that helps enterprises adopt AI-driven development with confidence.",
+            "Qodo brings organizational context, codebase standards, and independent review to developers with the Qodo for Codex⁠ plugin.",
+            "It also uses OpenAI models, including the GPT‑6 family⁠, to investigate code issues."
           ]
         }
       ]
@@ -95,7 +107,7 @@
           "category": "Web",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en Published: December 16, 2026 Over the past few months, we've focused on giving developers more programmatic control, expanding global access to the platform, and modernizing both the Developer Dashboard and how we recognize standout extensions.",
+            "Final URL: https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en Published Time: Wed, 16 Dec 2026 08:00:00 GMT Published: December 16, 2026 Over the past few months, we've focused on giving developers more programmatic control, expanding global access to the platform, and modernizing both the Developer Dashboard and how we recognize standout extensions.",
             "Here is a roundup of the latest and additional upcoming updates across the Chrome Web Store.",
             "Updates to Privacy practices In January, we will update the **Privacy** section in the Chrome Web Store Developer Dashboard to make data collection reporting clearer and more consistent: * **Explicit \"I do not collect any user data\" option:** You will be able to select a dedicated **I do not collect any user data** checkbox in the **Privacy** section of your extension.",
             "There will be a four-week transition period once these changes are live.",
@@ -355,7 +367,11 @@
           "category": "Developer Tools",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/index/market-beyond-your-means Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page."
+            "Install the Marketing plugin Listen to article 2:54 Audio 2 Share As marketers, we’ve learned to edit our ambition to fit our resources, often before we’ve even written the brief.",
+            "Today we’re introducing ChatGPT for Marketing to help teams take on more ambitious work with the resources they have.",
+            "The new Marketing plugin connects ChatGPT to the tools you already use and draws on your customer research, brand guidelines, and past campaigns to help you plan, create, and measure your next one.",
+            "This was going to be an email Video 3 When you get started with ChatGPT for Marketing, the plugin helps ChatGPT learn how you run your process.",
+            "You show ChatGPT where your context lives - guides, templates, design systems, research, and more."
           ]
         }
       ]
