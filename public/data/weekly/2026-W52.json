@@ -1,93 +1,56 @@
 {
   "week": "2026-W52",
-  "generatedAt": "2026-12-21T01:18:55.888Z",
+  "generatedAt": "2026-12-22T02:41:31.657Z",
   "sections": [
     {
       "name": "AI",
       "articles": [
         {
-          "id": "ef9e4bc38abeaba4",
-          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-          "excerpt": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
-          "source": "GitHub Blog",
-          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-          "publishedAt": "2026-12-17T23:34:10.000Z",
-          "technologies": [
-            "GitHub"
-          ],
-          "category": "AI",
-          "scanMinutes": 1,
-          "details": [
-            "GitHub Copilot Day streamed live on December 15, 2026 to discuss the latest and greatest from the people building it and the developers putting it to work.",
-            "GitHub Copilot Fusion picks the model, or combination of models, for each task at the effort level you choose. We also partnered with Microsoft AI for Good Lab and announced new energy savings from Copilot Fusion : 58% lower cost than Opus 5.5 Max with Claude Code and 41% lower energy.",
-            "Software factories in GitHub Copilot build a team’s standards, checks, and reviews into workflows that agents can run around the clock. You set the direction, review the results, and decide what merges. You can build these factories with the Copilot SDK alongside decision models and programmatic tool calling , both now in public preview.",
-            "Computer use in cloud sessions lets GitHub Copilot run and test apps in its cloud sandbox, then share screenshots and videos for you to review. Cloud sandboxes now have a file browser, terminal, port forwarding, and Tailscale connectivity , all generally available.",
-            "Automations can be copied between repositories, shared with a link, and attach their results to issues and pull requests."
-          ]
-        },
-        {
-          "id": "88f5bfc0a828ea1a",
-          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+          "id": "9935b53850acd722",
+          "title": "Introducing OpenAI Voyager",
+          "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
           "source": "OpenAI News",
-          "url": "https://openai.com/index/human-oversight-of-ai-research",
-          "publishedAt": "2026-12-18T11:30:00.000Z",
+          "url": "https://openai.com/index/voyager",
+          "publishedAt": "2026-12-21T14:00:00.000Z",
           "technologies": [
+            "Next.js",
             "OpenAI"
           ],
           "category": "AI",
           "scanMinutes": 1,
-          "details": [
-            "Final URL: https://openai.com/index/human-oversight-of-ai-research/ We believe that people must remain in control of the future⁠-including the future of AI development.",
-            "If we continue to scale model capabilities without augmenting our capacity for understanding, we risk offloading the key decisions shaping AI to AI itself.",
-            "Making evidence-based decisions, especially regarding safety and alignment, is important for reducing l oss of control risks⁠.",
-            "We recently published reports on the rapid⁠adoption⁠ of AI agents to conduct research at OpenAI, and a piece on the importance of preserving human understanding⁠.",
-            "Today, we build on that work by sharing investigations on the most impactful decisions agents make during the research process, how human researchers oversee them, and how well researchers understand the systems they use."
-          ]
+          "details": []
         },
         {
-          "id": "5bd559d3620895a8",
-          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-          "excerpt": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+          "id": "446ffdd3202a17c5",
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
           "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-          "publishedAt": "2026-12-18T00:00:00.000Z",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "publishedAt": "2026-12-21T06:00:00.000Z",
           "technologies": [
             "Software Engineering"
           ],
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/business/customer-stories/abundance-wealth-counselors/ A person may have an accountant, an attorney, and an investment adviser but still lack a financial plan.",
-            "Abundance Wealth Counselors aims to bring all that advice together and help clients make a plan for building and protecting their wealth in line with their values.",
-            "Ryan Ohlson, chief operating officer and chief compliance officer, oversees the operations, technology, HR, and finance behind that service.",
-            "At a small firm, he’s constantly moving between day-to-day problems and longer-term plans.",
-            "To manage that workload, Ryan has helped the firm adopt AI, starting with administrative tasks in ChatGPT and expanding access as team members found more uses."
+            "Final URL: https://openai.com/index/gpt-ada-physics Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page."
           ]
-        }
-      ]
-    },
-    {
-      "name": "Web",
-      "articles": [
+        },
         {
-          "id": "8ae91ddab04b5367",
-          "title": "Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more",
-          "excerpt": "Explore the latest Chrome Web Store updates, including API v2 expansion, Editors' choice, dark mode, privacy changes, and expanded country support.",
-          "source": "Chrome for Developers",
-          "url": "https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en",
-          "publishedAt": "2026-12-16T08:00:00.000Z",
+          "id": "7686e777aa8296aa",
+          "title": "The next generation of game development",
+          "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/next-generation-game-development",
+          "publishedAt": "2026-12-21T05:44:00.000Z",
           "technologies": [
-            "Chrome"
+            "Next.js",
+            "OpenAI"
           ],
-          "category": "Web",
+          "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en Published Time: Wed, 16 Dec 2026 08:00:00 GMT Published: December 16, 2026 Over the past few months, we've focused on giving developers more programmatic control, expanding global access to the platform, and modernizing both the Developer Dashboard and how we recognize standout extensions.",
-            "Here is a roundup of the latest and additional upcoming updates across the Chrome Web Store.",
-            "Updates to Privacy practices In January, we will update the **Privacy** section in the Chrome Web Store Developer Dashboard to make data collection reporting clearer and more consistent: * **Explicit \"I do not collect any user data\" option:** You will be able to select a dedicated **I do not collect any user data** checkbox in the **Privacy** section of your extension.",
-            "There will be a four-week transition period once these changes are live.",
-            "During this time, you can continue submitting item updates without completing the new Data collection fields or adding a Privacy Policy URL."
+            "We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.."
           ]
         }
       ]
@@ -95,6 +58,26 @@
     {
       "name": "Cloud",
       "articles": [
+        {
+          "id": "e1ac2f73eb91cd74",
+          "title": "Introducing global rate limiting",
+          "excerpt": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/global-rate-limiting/",
+          "publishedAt": "2026-12-21T14:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": [
+            "Rate limiting is a core security primitive, preventing overuse of resources by any one actor and encouraging fairer usage.",
+            "Over more than 16 years, Cloudflare has built one of the largest proxy anycast networks in the world with more than 340 data centers serving more than 500 Tbps. The size of our network allows us to serve 95% of the Internet-connected population with less than 50 ms latency. This capacity also allows us to absorb huge DDoS attacks without customers noticing.",
+            "DDoS protection natively supports coordination between data centers, but customer-defined Web Application Firewall rate limiting rules define the maximum request rate at a data center level.",
+            "While the rest of Cloudflare’s model matches Region: Earth, rate limiting rules are local to each data center.",
+            "When rate limiting is applied to IPs, this is not an issue because IPs tend to hit the same data center."
+          ]
+        },
         {
           "id": "5b5a97fd8aed472f",
           "title": "A year in milliseconds: 2026 Radar Year in Review",
@@ -134,32 +117,52 @@
             "To keep secrets out of untrusted code, the industry has converged on credential-injecting egress proxies - keeping API keys outside the sandbox and injecting them only on outbound requests to allowlisted hosts.",
             "That keeps keys out of the sandbox, but most egress proxies still hold long-lived static keys (or raw OIDC tokens) in memory."
           ]
-        },
-        {
-          "id": "02ad8e7066738cfb",
-          "title": "So much crawling goes to waste. We looked at how to make it smarter.",
-          "excerpt": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
-          "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
-          "publishedAt": "2026-12-16T14:00:00.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "Cloud",
-          "scanMinutes": 1,
-          "details": [
-            "Somewhere right now, a crawler is asking a website for a page it fetched an hour ago. Nothing on the page has changed, but the crawler has no way to know that without asking. The site’s server builds it again and sends it again, and the crawler receives a copy identical to the one it already had. Tomorrow the crawler may come back and do the same thing.",
-            "Nobody gains from a request like that. When a response isn’t cached, the site’s origin pays to serve it, while the crawler spends part of its budget fetching it and risks being blocked if it asks too often. And the person asking an AI assistant a question gets an answer no fresher than what was available before.",
-            "Crawling can work better than this. Every useful page should be found. A crawler should come back when something changes, whether that’s breaking news, a new price, or a rare update to a page that usually stays the same. And when nothing has changed, it shouldn’t need to make the trip at all.",
-            "In July, we launched a research program to help make AI search smarter and cut wasted crawls.",
-            "We expected to start by addressing those wasted crawls."
-          ]
         }
       ]
     },
     {
       "name": "DevOps",
       "articles": [
+        {
+          "id": "e669418c5b4349cc",
+          "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+          "excerpt": "Kubernetes has always been rather strict when it comes to backwards compatibility. You can read about it in the version skew policy or in the deprecation policy . On the one hand, this strong guarantee ensures that our users can always rely on kubectl's behavior to be consistent across versions. At the same…",
+          "source": "Kubernetes Blog",
+          "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+          "publishedAt": "2026-12-21T18:30:00.000Z",
+          "technologies": [
+            "Kubernetes"
+          ],
+          "category": "DevOps",
+          "scanMinutes": 1,
+          "details": [
+            "You can read about it in the version skew policy or in the deprecation policy .",
+            "On the one hand, this strong guarantee ensures that our users can always rely on kubectl's behavior to be consistent across versions.",
+            "At the same time, this puts a lot of pressure on the kubectl maintainers to ensure that this statement remains true.",
+            "Unfortunately, sometimes this means not being able to introduce breaking changes, even when they would protect users from unintentional deletions. kuberc solves this by letting each user opt into safer behavior, without breaking anyone else's scripts.",
+            "That's why, on behalf of Kubernetes SIG CLI, I'm excited to announce that kubectl user preferences ( kuberc ) are graduating to stable in the 1.38 release."
+          ]
+        },
+        {
+          "id": "472841447b1ceea1",
+          "title": "How to Sandbox Claude Code: Run It Unattended, Safely",
+          "excerpt": "A Claude Code sandbox lets you turn off permission prompts and step away. Learn what it has to contain and how to set one up in four commands.",
+          "source": "Docker Blog",
+          "url": "https://www.docker.com/blog/how-to-sandbox-claude-code/",
+          "publishedAt": "2026-12-21T21:04:02.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "DevOps",
+          "scanMinutes": 1,
+          "details": [
+            "You get the most from Claude Code when you’re able to just hand it a task and walk away. To do that safely, you need a sandbox for Claude Code that contains the whole session: every shell command, file write, and call. A microVM does that. With its own kernel, there’s deeper isolation between the agent session and your laptop. Docker Sandboxes gives you one optimized for agent isolation in a couple of commands.",
+            "Claude Code works by acting on your machine. It reads and edits files, runs shell commands, installs packages, and calls tools. But often, before it does anything risky, it stops and asks you to approve.",
+            "Those permission prompts keep you in control but they also keep you tethered at your desk. A refactor or a dependency upgrade can take dozens of steps, and each prompt pauses the work until you answer. That’s why Claude Code has a flag that turns the prompts off: --dangerously-skip-permissions. With it, Claude Code can work through a task while you do something else.",
+            "The flag doesn’t remove the risk but moves it. With no prompts, nothing checks an action before it runs, so the environment around Claude Code has to contain whatever happens. Anthropic’s own docs recommend exactly that: run those sessions inside a container, a VM, or a sandbox.",
+            "We’ll cover what a Claude Code sandbox has to contain, how the common options compare, and how to set one up in a few minutes."
+          ]
+        },
         {
           "id": "d4cf6d9f914c009c",
           "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
@@ -179,26 +182,25 @@
             "Even in less hardened clusters, this init containers workaround still adds unnecessary friction and maintenance overhead.",
             "When defaultUser is specified at the volume level, it sets the owner UID for all its data files at creation time. At the item level, the user field controls owner UID of an individual file and takes precedence over defaultUser ."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "name": "Security",
+      "articles": [
         {
-          "id": "c98c57479f396b32",
-          "title": "How to Use Docker Sandboxes with Cline",
-          "excerpt": "Run Cline in a sandbox with auto-approve on. Docker Sandboxes keeps its edits in a private Git clone so you can review each commit before it reaches your files.",
-          "source": "Docker Blog",
-          "url": "https://www.docker.com/blog/docker-sandboxes-cline/",
-          "publishedAt": "2026-12-17T19:30:00.000Z",
+          "id": "7bcfd617ed679f32",
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "publishedAt": "2026-12-21T00:00:00.000Z",
           "technologies": [
-            "Docker"
+            "OpenAI"
           ],
-          "category": "DevOps",
+          "category": "Security",
           "scanMinutes": 1,
-          "details": [
-            "You can run Cline in Docker Sandboxes by creating a Shell sandbox, installing Cline CLI inside it, and using its default auto-approve mode for the task. Use clone mode to keep Cline’s edits in a separate copy of your Git repository, then retrieve and review its commit before applying the change on your computer.",
-            "A coding agent needs more than permission to suggest code if you want it to finish a task. It needs to edit files, install dependencies, and run tests. Approving every action interrupts that work, but removing the prompts leaves an important decision: which files should those actions be able to change?",
-            "You’ll give Cline a small Flask application and ask it to add a health endpoint, write tests, and commit the change.",
-            "The steps below show you how to set up Cline inside the sandbox, give it a bounded task, and review its commit before applying the changes to your working files.",
-            "Cline’s auto-approve setting removes repeated tool prompts; Docker’s sandbox configuration controls resource access."
-          ]
+          "details": []
         }
       ]
     },
@@ -237,39 +239,53 @@
           ],
           "category": "Languages",
           "scanMinutes": 1,
-          "details": [
-            "Final URL: https://openai.com/index/how-we-built-intelligent-ui/ There’s almost no limit to the kinds of questions and tasks people bring to ChatGPT.",
-            "In the four years since launching it, our models have become much more capable of answering questions and getting things done, mostly in text.",
-            "Eventually, the answer format itself became a limit to tapping our models’ usefulness.",
-            "A model that understands a difficult idea, for example, should be able to draw a diagram to make it click.",
-            "A model that understands what you’re trying to do should be able to build a tool to help you take action."
-          ]
-        },
-        {
-          "id": "d4921f0b960bfd5c",
-          "title": "Announcing rustup 1.29.4",
-          "excerpt": "The rustup team has published a new point release of rustup, 1.29.4. Rustup is the recommended tool to install Rust , a programming language that empowers everyone to build reliable and efficient software. What's new in rustup 1.29.4 This is a small release which brings the following changes: rustls and…",
-          "source": "Rust Blog",
-          "url": "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
-          "publishedAt": "2026-12-17T00:00:00.000Z",
-          "technologies": [
-            "Rust"
-          ],
-          "category": "Languages",
-          "scanMinutes": 1,
-          "details": [
-            "The rustup team has published a new point release of rustup, 1.29.4.",
-            "Rustup is the recommended tool to install Rust , a programming language that empowers everyone to build reliable and efficient software.",
-            "This is a small release which brings the following changes:",
-            "rustls and OpenSSL are updated to make rustup use post-quantum cryptography key exchange algorithms whenever possible. See also Rust, Post-Quantum Cryptography, and You .",
-            "rustup-init 's auto-installation of MSVC on Windows now defaults to Visual Studio 2026 and supports ARM64 hosts."
-          ]
+          "details": []
         }
       ]
     },
     {
       "name": "Developer Tools",
       "articles": [
+        {
+          "id": "48857fa8de9b8c02",
+          "title": "Highlights from Git 2.98",
+          "excerpt": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+          "publishedAt": "2026-12-21T17:30:16.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "The open source Git project just released Git 2.98 . The release includes 707 non-merge commits and credits 161 contributors. We last caught up with you when Git 2.56 was released . If that looks like a lot of releases to catch up on, don't worry: after the 2.56.1 maintenance release , the next feature release is 2.98. The project skipped the intervening version numbers on purpose.",
+            "Jumping from 2.56.1 to 2.98.0 is intended to be a signal that Git 3.0 is approaching.",
+            "The major version number bump to 3.0 will include a number of significant changes that may require action or awareness from users.",
+            "At a minimum, some are breaking changes for third-party tools based on Git, such as making SHA-256 the default for object IDs in new repositories, making reftable the default for storing branches and tags and other references in newly created repositories, and requiring Rust to build Git from source.",
+            "Today's release of v2.98.0 is a regular feature release."
+          ]
+        },
+        {
+          "id": "7b4968b29b556a7c",
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "excerpt": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+          "publishedAt": "2026-12-21T16:00:00.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "You change one sentence in a snippet that other documentation pages reuse. Your pull request shows one changed file. Which documentation pages do you review to see the snippet in context?",
+            "Laura Coursen ( @lecoursen ), a technical writer at GitHub, built a Copilot skill to find and open the pages she needs to check. Laura still does the review.",
+            "I like the line Laura drew. She handed off the setup and kept the judgment. Try asking yourself: What do I want Copilot to get ready for me?",
+            "An agent skill is a folder with a SKILL.md file that tells Copilot when and how to do a task. You can share that folder with a teammate, review changes in a pull request and improve the instructions together.",
+            "First, teach Copilot to tell articles from shared snippets by looking at their file paths. You don’t need the GitHub Docs repository or any of the example files. Copilot will classify the names you give it."
+          ]
+        },
         {
           "id": "335585030f1da7f4",
           "title": "Adding custom CodeQL queries to Code Scanning",
@@ -288,46 +304,6 @@
             "Code Scanning launches a GitHub Actions workflow which runs CodeQL analyses for various vulnerability types and then uploads their results to the Code Scanning tab of your repository.",
             "You can configure Code Scanning with CodeQL in one of the three ways:",
             "Default setup , which automatically chooses the languages to analyze, query suite to run, and events that trigger scans."
-          ]
-        },
-        {
-          "id": "59a3bc9939b05d6b",
-          "title": "Introducing GPT-Live-1.2 with full-duplex video",
-          "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "publishedAt": "2026-12-18T08:00:00.000Z",
-          "technologies": [
-            "OpenAI"
-          ],
-          "category": "Developer Tools",
-          "scanMinutes": 1,
-          "details": [
-            "Final URL: https://openai.com/index/introducing-gpt-live-1-2/ We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.",
-            "With GPT‑Live‑1.2, **ChatGPT can listen, speak, and see all at once** with the same natural back-and-forth you’re used to with earlier GPT‑Live models.",
-            "Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text.",
-            "For example, you can point your camera at furniture you’re assembling and get live updates during each step of the process, or translate street signage while traveling abroad.",
-            "You’re always in control of what ChatGPT sees - the camera is only active when you turn on live video to ask questions about the world around you."
-          ]
-        },
-        {
-          "id": "0e4dbbaaeb716f41",
-          "title": "crates.io: API changes for crate versions",
-          "excerpt": "TL;DR On 2027-02-01 , GET /api/v1/crates/{name} will stop returning versions, keywords and categories by default. On the same day, GET /api/v1/crates/{name}/versions will always be paginated, with 10 versions per page by default. API clients that ignore meta.next_page will silently miss versions after this…",
-          "source": "Rust Blog",
-          "url": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
-          "publishedAt": "2026-12-18T00:00:00.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "Developer Tools",
-          "scanMinutes": 1,
-          "details": [
-            "On 2027-02-01 , GET /api/v1/crates/{name} will stop returning versions, keywords and categories by default.",
-            "On the same day, GET /api/v1/crates/{name}/versions will always be paginated, with 10 versions per page by default.",
-            "API clients that ignore meta.next_page will silently miss versions after this change.",
-            "If you need the list of versions of a crate, consider using the sparse index instead, which has no rate limits.",
-            "GET /api/v1/crates/{name} currently returns everything we know about a crate, unless the include query parameter asks for something more specific. After the change, the default response will be the same as for ?include=downloads today:"
           ]
         }
       ]

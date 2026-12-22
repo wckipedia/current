@@ -1,0 +1,349 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T02:41:31.657Z",
+  "sourceHealth": {
+    "healthy": 8,
+    "attempted": 8
+  },
+  "sections": [
+    {
+      "name": "AI",
+      "articles": [
+        {
+          "id": "9935b53850acd722",
+          "title": "Introducing OpenAI Voyager",
+          "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/voyager",
+          "publishedAt": "2026-12-21T14:00:00.000Z",
+          "technologies": [
+            "Next.js",
+            "OpenAI"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": []
+        },
+        {
+          "id": "446ffdd3202a17c5",
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "publishedAt": "2026-12-21T06:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/index/gpt-ada-physics Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page."
+          ]
+        },
+        {
+          "id": "7686e777aa8296aa",
+          "title": "The next generation of game development",
+          "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/next-generation-game-development",
+          "publishedAt": "2026-12-21T05:44:00.000Z",
+          "technologies": [
+            "Next.js",
+            "OpenAI"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.."
+          ]
+        },
+        {
+          "id": "8d12fe1fc95325c9",
+          "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+          "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+          "publishedAt": "2026-12-21T00:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cloud",
+      "articles": [
+        {
+          "id": "e1ac2f73eb91cd74",
+          "title": "Introducing global rate limiting",
+          "excerpt": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/global-rate-limiting/",
+          "publishedAt": "2026-12-21T14:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": [
+            "Rate limiting is a core security primitive, preventing overuse of resources by any one actor and encouraging fairer usage.",
+            "Over more than 16 years, Cloudflare has built one of the largest proxy anycast networks in the world with more than 340 data centers serving more than 500 Tbps. The size of our network allows us to serve 95% of the Internet-connected population with less than 50 ms latency. This capacity also allows us to absorb huge DDoS attacks without customers noticing.",
+            "DDoS protection natively supports coordination between data centers, but customer-defined Web Application Firewall rate limiting rules define the maximum request rate at a data center level.",
+            "While the rest of Cloudflare’s model matches Region: Earth, rate limiting rules are local to each data center.",
+            "When rate limiting is applied to IPs, this is not an issue because IPs tend to hit the same data center."
+          ]
+        },
+        {
+          "id": "5b5a97fd8aed472f",
+          "title": "A year in milliseconds: 2026 Radar Year in Review",
+          "excerpt": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+          "publishedAt": "2026-12-16T14:01:07.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": [
+            "A lot can happen in a year, particularly when measured in milliseconds.",
+            "At Internet scale, change is constant and fast, which is why every December, Cloudflare Radar takes a moment to step back and ask what changed.",
+            "In 2026, the Internet was shaped by a World Cup, wars, a wave of elections, a total solar eclipse, and a fast-growing population of bots and AI agents.",
+            "It became a bit more secure, a lot more automated, and, in some of the most remote places on Earth, newly connected from the sky.",
+            "The full 2026 Cloudflare Radar Year in Review has the interactive charts, the country-level breakdowns, and the methodology behind each number. In this blog post, we cover our key findings."
+          ]
+        },
+        {
+          "id": "5f9ed9728d5f8b83",
+          "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+          "excerpt": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+          "publishedAt": "2026-12-16T14:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": [
+            "Static API tokens are a liability: if one leaks, it stays valid until you notice and revoke it.",
+            "OpenID Connect (OIDC) workload identity narrows that window by replacing static keys with short-lived tokens. But OIDC still leaves two secrets in your application's hands - the OIDC token your platform signs, and the short-lived credential the external service returns. If either token leaks, an attacker may be able to use it before it expires.",
+            "This is the same boundary problem that teams building AI agents and sandboxes are grappling with right now.",
+            "To keep secrets out of untrusted code, the industry has converged on credential-injecting egress proxies - keeping API keys outside the sandbox and injecting them only on outbound requests to allowlisted hosts.",
+            "That keeps keys out of the sandbox, but most egress proxies still hold long-lived static keys (or raw OIDC tokens) in memory."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "articles": [
+        {
+          "id": "e669418c5b4349cc",
+          "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+          "excerpt": "Kubernetes has always been rather strict when it comes to backwards compatibility. You can read about it in the version skew policy or in the deprecation policy . On the one hand, this strong guarantee ensures that our users can always rely on kubectl's behavior to be consistent across versions. At the same…",
+          "source": "Kubernetes Blog",
+          "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+          "publishedAt": "2026-12-21T18:30:00.000Z",
+          "technologies": [
+            "Kubernetes"
+          ],
+          "category": "DevOps",
+          "scanMinutes": 1,
+          "details": [
+            "You can read about it in the version skew policy or in the deprecation policy .",
+            "On the one hand, this strong guarantee ensures that our users can always rely on kubectl's behavior to be consistent across versions.",
+            "At the same time, this puts a lot of pressure on the kubectl maintainers to ensure that this statement remains true.",
+            "Unfortunately, sometimes this means not being able to introduce breaking changes, even when they would protect users from unintentional deletions. kuberc solves this by letting each user opt into safer behavior, without breaking anyone else's scripts.",
+            "That's why, on behalf of Kubernetes SIG CLI, I'm excited to announce that kubectl user preferences ( kuberc ) are graduating to stable in the 1.38 release."
+          ]
+        },
+        {
+          "id": "472841447b1ceea1",
+          "title": "How to Sandbox Claude Code: Run It Unattended, Safely",
+          "excerpt": "A Claude Code sandbox lets you turn off permission prompts and step away. Learn what it has to contain and how to set one up in four commands.",
+          "source": "Docker Blog",
+          "url": "https://www.docker.com/blog/how-to-sandbox-claude-code/",
+          "publishedAt": "2026-12-21T21:04:02.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "DevOps",
+          "scanMinutes": 1,
+          "details": [
+            "You get the most from Claude Code when you’re able to just hand it a task and walk away. To do that safely, you need a sandbox for Claude Code that contains the whole session: every shell command, file write, and call. A microVM does that. With its own kernel, there’s deeper isolation between the agent session and your laptop. Docker Sandboxes gives you one optimized for agent isolation in a couple of commands.",
+            "Claude Code works by acting on your machine. It reads and edits files, runs shell commands, installs packages, and calls tools. But often, before it does anything risky, it stops and asks you to approve.",
+            "Those permission prompts keep you in control but they also keep you tethered at your desk. A refactor or a dependency upgrade can take dozens of steps, and each prompt pauses the work until you answer. That’s why Claude Code has a flag that turns the prompts off: --dangerously-skip-permissions. With it, Claude Code can work through a task while you do something else.",
+            "The flag doesn’t remove the risk but moves it. With no prompts, nothing checks an action before it runs, so the environment around Claude Code has to contain whatever happens. Anthropic’s own docs recommend exactly that: run those sessions inside a container, a VM, or a sandbox.",
+            "We’ll cover what a Claude Code sandbox has to contain, how the common options compare, and how to set one up in a few minutes."
+          ]
+        },
+        {
+          "id": "d4cf6d9f914c009c",
+          "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+          "excerpt": "With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap , secret , downwardAPI and projected volumes were promoted to beta. This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate. The problem Many popular software requires strict file ownerships,…",
+          "source": "Kubernetes Blog",
+          "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
+          "publishedAt": "2026-12-18T18:30:00.000Z",
+          "technologies": [
+            "Kubernetes"
+          ],
+          "category": "DevOps",
+          "scanMinutes": 1,
+          "details": [
+            "This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate.",
+            "Many popular software requires strict file ownerships, such as MongoDB replica set key files and SSHD host keys . The existing implementation creates files owned by root and therefore not satisfying such ownership requirements. A known workaround involves running initContainers as root to perform chown .",
+            "However, this workaround is not feasible in clusters that enforce Pods to meet the restricted Pod Security Standard. Requiring that Pods meet the restricted standard means that all of their containers, even init containers and sidecars, must run as non-root and drop all capabilities, therefore rendering the workaround impossible.",
+            "Even in less hardened clusters, this init containers workaround still adds unnecessary friction and maintenance overhead.",
+            "When defaultUser is specified at the volume level, it sets the owner UID for all its data files at creation time. At the item level, the user field controls owner UID of an individual file and takes precedence over defaultUser ."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Security",
+      "articles": [
+        {
+          "id": "7bcfd617ed679f32",
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "publishedAt": "2026-12-21T00:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": []
+        }
+      ]
+    },
+    {
+      "name": "Languages",
+      "articles": [
+        {
+          "id": "60f468f820b84ff8",
+          "title": "Observing BGP during an RPKI outage",
+          "excerpt": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+          "publishedAt": "2026-12-18T16:45:08.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Languages",
+          "scanMinutes": 1,
+          "details": [
+            "This article, co-authored by Cloudflare Senior Principal Network Engineer Bryton Herdes and Ties de Kock of RIPE NCC, was originally published on the website of RIPE Labs, a publication and experimentation platform created by the RIPE NCC (Réseaux IP Européens Network Coordination Centre).",
+            "On November 18, 2026, something went wrong with the renewal of the RIPE Network Coordination Centre (NCC)’s Resource Public Key Infrastructure (RPKI) trust anchor (TA) certificate.",
+            "RIPE NCC is the Regional Internet Registry (RIR) for Europe, the Middle East, and parts of Central Asia.",
+            "In an article on RIPE Labs , Job Snijders and Tim Bruijnzeels explained what happened and showed how changes to the protocol, or actions taken by operators to improve the resiliency of RPKI validation, such as deploying diverse validator implementations, could help mitigate similar incidents in the future.",
+            "Although we tend to think of RPKI in terms of routing security , the incident highlighted just how important it has become to the stability of Internet routing too. In this article, we look at what happened in Border Gateway Protocol (BGP) during the incident."
+          ]
+        },
+        {
+          "id": "88243b2551bd3a7b",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "publishedAt": "2026-12-18T08:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "Languages",
+          "scanMinutes": 1,
+          "details": []
+        }
+      ]
+    },
+    {
+      "name": "Developer Tools",
+      "articles": [
+        {
+          "id": "48857fa8de9b8c02",
+          "title": "Highlights from Git 2.98",
+          "excerpt": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+          "publishedAt": "2026-12-21T17:30:16.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "The open source Git project just released Git 2.98 . The release includes 707 non-merge commits and credits 161 contributors. We last caught up with you when Git 2.56 was released . If that looks like a lot of releases to catch up on, don't worry: after the 2.56.1 maintenance release , the next feature release is 2.98. The project skipped the intervening version numbers on purpose.",
+            "Jumping from 2.56.1 to 2.98.0 is intended to be a signal that Git 3.0 is approaching.",
+            "The major version number bump to 3.0 will include a number of significant changes that may require action or awareness from users.",
+            "At a minimum, some are breaking changes for third-party tools based on Git, such as making SHA-256 the default for object IDs in new repositories, making reftable the default for storing branches and tags and other references in newly created repositories, and requiring Rust to build Git from source.",
+            "Today's release of v2.98.0 is a regular feature release."
+          ]
+        },
+        {
+          "id": "7b4968b29b556a7c",
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "excerpt": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+          "publishedAt": "2026-12-21T16:00:00.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "You change one sentence in a snippet that other documentation pages reuse. Your pull request shows one changed file. Which documentation pages do you review to see the snippet in context?",
+            "Laura Coursen ( @lecoursen ), a technical writer at GitHub, built a Copilot skill to find and open the pages she needs to check. Laura still does the review.",
+            "I like the line Laura drew. She handed off the setup and kept the judgment. Try asking yourself: What do I want Copilot to get ready for me?",
+            "An agent skill is a folder with a SKILL.md file that tells Copilot when and how to do a task. You can share that folder with a teammate, review changes in a pull request and improve the instructions together.",
+            "First, teach Copilot to tell articles from shared snippets by looking at their file paths. You don’t need the GitHub Docs repository or any of the example files. Copilot will classify the names you give it."
+          ]
+        },
+        {
+          "id": "335585030f1da7f4",
+          "title": "Adding custom CodeQL queries to Code Scanning",
+          "excerpt": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+          "publishedAt": "2026-12-18T16:00:00.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "CodeQL is a static code analysis tool that finds vulnerabilities in code and is built into GitHub’s Code Scanning . In most cases, the default setting is sufficient, but for others, for example, when you would like to catch bug classes specific to your codebase, it could be beneficial to set up custom CodeQL queries.",
+            "CodeQL finds vulnerabilities by taking the source code of a project, parsing that code into a database of facts about your source code-a CodeQL database-and then running specialized CodeQL queries which spot vulnerable patterns in the code. Maintainers of open source repositories on GitHub can enable Code Scanning with CodeQL for free to detect vulnerabilities in their projects.",
+            "Code Scanning launches a GitHub Actions workflow which runs CodeQL analyses for various vulnerability types and then uploads their results to the Code Scanning tab of your repository.",
+            "You can configure Code Scanning with CodeQL in one of the three ways:",
+            "Default setup , which automatically chooses the languages to analyze, query suite to run, and events that trigger scans."
+          ]
+        },
+        {
+          "id": "59a3bc9939b05d6b",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "publishedAt": "2026-12-18T08:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
+            "It can see what you share while listening and responding to you in real time.."
+          ]
+        }
+      ]
+    }
+  ]
+}
