@@ -1,56 +1,68 @@
 {
   "week": "2026-W52",
-  "generatedAt": "2026-12-22T03:22:01.558Z",
+  "generatedAt": "2026-12-23T01:24:52.741Z",
   "sections": [
     {
       "name": "AI",
       "articles": [
         {
-          "id": "9935b53850acd722",
-          "title": "Introducing OpenAI Voyager",
-          "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/voyager",
-          "publishedAt": "2026-12-21T14:00:00.000Z",
-          "technologies": [
-            "Next.js",
-            "OpenAI"
-          ],
-          "category": "AI",
-          "scanMinutes": 1,
-          "details": []
-        },
-        {
-          "id": "446ffdd3202a17c5",
-          "title": "GPT-Ada helps physicists make progress on decades-old problems",
-          "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "publishedAt": "2026-12-21T06:00:00.000Z",
+          "id": "e12c09c1f45ab133",
+          "title": "Introducing Autonomous WAF: The attack is in the pattern",
+          "excerpt": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/autonomous-waf/",
+          "publishedAt": "2026-12-22T20:50:57.000Z",
           "technologies": [
             "Software Engineering"
           ],
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/index/gpt-ada-physics Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page."
+            "Web Application Firewalls (WAFs) are very good at answering one question: does this request look like an attack? A SQL injection payload, a path traversal, or an exploit for a known vulnerability each carries a signature that a WAF can recognize in a single request and block before it reaches the origin. Cloudflare Managed Rules answer that question for every request that is processed by our WAF.",
+            "Over the last few weeks, we have seen more attacks from agentic offensive frameworks such as ARTEX .",
+            "They chain off-the-shelf scanners, mine a site's JavaScript for API routes, and rotate tools and IP addresses as they go.",
+            "Most of their requests match no signature and look harmless on their own.",
+            "The attack is in the pattern: one client requests /backup.zip , /db.sql , and /.env , tries a few passwords on the login page, then calls /api/admin/users ."
           ]
         },
         {
-          "id": "7686e777aa8296aa",
-          "title": "The next generation of game development",
-          "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/next-generation-game-development",
-          "publishedAt": "2026-12-21T05:44:00.000Z",
+          "id": "4d01301b1d80e278",
+          "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+          "excerpt": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+          "publishedAt": "2026-12-22T17:10:18.000Z",
           "technologies": [
-            "Next.js",
-            "OpenAI"
+            "Software Engineering"
           ],
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.."
+            "In the month since we published our blog post on ARTEX , AI-enabled cyber attacks have surged.",
+            "By early December, we observed that multiple threat actors were using agentic offensive frameworks (AOFs) to accelerate their campaigns, with nation-states using them to compromise government targets.",
+            "Our REACT Incident Response Unit has seen a 3,000% increase in incident response calls since December 1.",
+            "The observations presented below are derived directly from our Cloudforce One Incident Response and Threat Intelligence teams, who tracked this activity across several distinct environments, industry sectors, and geographies.",
+            "This shift to AI-powered attacks has exposed where cyber defenses are thinnest."
+          ]
+        },
+        {
+          "id": "c0c57f6011b7b19b",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "excerpt": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+          "publishedAt": "2026-12-22T16:00:00.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Earlier this year, we built a Copilot-powered analytics agent to retrieve data and make it easy for teams to self-serve their own data and insights.",
+            "A curated context layer helped the agent, which we call Qubot, answer questions about GitHub’s data warehouse more accurately and three times faster in our experiments. We cover this in depth in our first post about Qubot .",
+            "But some of the most useful context lived outside the catalog. It was in the queries Hubbers wrote every day and in Qubot’s own session logs, where the same errors and retries kept showing up.",
+            "Searching months of history for every question would add too much time and cost. So we built two automated learning loops that run between requests.",
+            "This is our first step toward a self-improving agent. Here’s how we built both loops, how we decide which lessons to carry forward, and how much better Qubot got at answering the hard questions."
           ]
         }
       ]
@@ -58,6 +70,26 @@
     {
       "name": "Cloud",
       "articles": [
+        {
+          "id": "e758e34902196725",
+          "title": "How we built UDP flood protection for Cloudflare Realtime",
+          "excerpt": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+          "publishedAt": "2026-12-22T18:28:16.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": [
+            "Cloudflare Realtime is a toolkit that lets developers build highly performant, worldwide real-time products.",
+            "This post is related to two of the underlying services: The first is stun.cloudflare.com , which is open to anyone on the Internet, and tells you the source IP address and port observed by the STUN server.",
+            "If another peer can’t reach it, we provide a second service, turn.cloudflare.com , that relays data from one peer to the other.",
+            "TURN is also reachable worldwide , but requires authentication.",
+            "Both services are the most performant on the market , but they need to be resilient, not just fast. To protect them, we built a network filter that drops traffic from very high-rate sources without adding any latency to other users relying on these services. Building a protection suitable for real-time products is challenging, since it must not introduce any latency for users."
+          ]
+        },
         {
           "id": "e1ac2f73eb91cd74",
           "title": "Introducing global rate limiting",
@@ -76,46 +108,6 @@
             "DDoS protection natively supports coordination between data centers, but customer-defined Web Application Firewall rate limiting rules define the maximum request rate at a data center level.",
             "While the rest of Cloudflare’s model matches Region: Earth, rate limiting rules are local to each data center.",
             "When rate limiting is applied to IPs, this is not an issue because IPs tend to hit the same data center."
-          ]
-        },
-        {
-          "id": "5b5a97fd8aed472f",
-          "title": "A year in milliseconds: 2026 Radar Year in Review",
-          "excerpt": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
-          "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
-          "publishedAt": "2026-12-16T14:01:07.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "Cloud",
-          "scanMinutes": 1,
-          "details": [
-            "A lot can happen in a year, particularly when measured in milliseconds.",
-            "At Internet scale, change is constant and fast, which is why every December, Cloudflare Radar takes a moment to step back and ask what changed.",
-            "In 2026, the Internet was shaped by a World Cup, wars, a wave of elections, a total solar eclipse, and a fast-growing population of bots and AI agents.",
-            "It became a bit more secure, a lot more automated, and, in some of the most remote places on Earth, newly connected from the sky.",
-            "The full 2026 Cloudflare Radar Year in Review has the interactive charts, the country-level breakdowns, and the methodology behind each number. In this blog post, we cover our key findings."
-          ]
-        },
-        {
-          "id": "5f9ed9728d5f8b83",
-          "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
-          "excerpt": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
-          "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
-          "publishedAt": "2026-12-16T14:00:00.000Z",
-          "technologies": [
-            "OpenAI"
-          ],
-          "category": "Cloud",
-          "scanMinutes": 1,
-          "details": [
-            "Static API tokens are a liability: if one leaks, it stays valid until you notice and revoke it.",
-            "OpenID Connect (OIDC) workload identity narrows that window by replacing static keys with short-lived tokens. But OIDC still leaves two secrets in your application's hands - the OIDC token your platform signs, and the short-lived credential the external service returns. If either token leaks, an attacker may be able to use it before it expires.",
-            "This is the same boundary problem that teams building AI agents and sandboxes are grappling with right now.",
-            "To keep secrets out of untrusted code, the industry has converged on credential-injecting egress proxies - keeping API keys outside the sandbox and injecting them only on outbound requests to allowlisted hosts.",
-            "That keeps keys out of the sandbox, but most egress proxies still hold long-lived static keys (or raw OIDC tokens) in memory."
           ]
         }
       ]
@@ -189,6 +181,26 @@
       "name": "Security",
       "articles": [
         {
+          "id": "17a66de05088b5f7",
+          "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+          "excerpt": "A seccomp profile restricts which system calls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images. With the alpha SecurityProfileOCI feature gate enabled, you set the type of the seccompProfile to OCI and point oci.ref…",
+          "source": "Kubernetes Blog",
+          "url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+          "publishedAt": "2026-12-22T18:30:00.000Z",
+          "technologies": [
+            "Kubernetes"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "A seccomp profile restricts which system calls a container can make.",
+            "Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images.",
+            "With the alpha SecurityProfileOCI feature gate enabled, you set the type of the seccompProfile to OCI and point oci.ref at a profile that you published to a registry.",
+            "The container runtime merges the pulled profile with a base profile on the node, so a profile from a registry can make a workload stricter, but never looser.",
+            "The feature needs support in the container runtime. CRI-O supports it starting with v1.38, and containerd support is in progress (see container runtime support )."
+          ]
+        },
+        {
           "id": "7bcfd617ed679f32",
           "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
           "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
@@ -200,7 +212,13 @@
           ],
           "category": "Security",
           "scanMinutes": 1,
-          "details": []
+          "details": [
+            "Final URL: https://openai.com/index/introducing-gpt-6-2-cyber/ We are introducing GPT‑6.2 Cyber, **our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches**.",
+            "We’re also expanding access to three of our most capable general-purpose models with fewer refusals for cybersecurity tasks like finding, validating, and patching zero-day vulnerabilities. **For Daybreak Red customers:** We’re making GPT‑6.2 Cyber available to select customers, including through Amazon Bedrock.",
+            "We’re also giving all Daybreak Red customers access to GPT‑6.3 Astra with fewer refusals.",
+            "GPT‑6.3 Astra is our strongest general-purpose model for tasks such as patching zero-day vulnerabilities, but it retains restrictions on certain offensive security tasks. **For Daybreak Blue customers:**We’re inviting a larger set of individuals and companies to test **GPT‑6 Astra** and **GPT‑6.1 Sol** with fewer refusals as we prepare to expand access to our latest cyber-critical models.",
+            "GPT‑6.2 Cyber and GPT‑6.3 Astra substantially outperform past models on cybersecurity evaluations."
+          ]
         }
       ]
     },
@@ -226,20 +244,6 @@
             "In an article on RIPE Labs , Job Snijders and Tim Bruijnzeels explained what happened and showed how changes to the protocol, or actions taken by operators to improve the resiliency of RPKI validation, such as deploying diverse validator implementations, could help mitigate similar incidents in the future.",
             "Although we tend to think of RPKI in terms of routing security , the incident highlighted just how important it has become to the stability of Internet routing too. In this article, we look at what happened in Border Gateway Protocol (BGP) during the incident."
           ]
-        },
-        {
-          "id": "88243b2551bd3a7b",
-          "title": "How we built Intelligent UI in ChatGPT",
-          "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/how-we-built-intelligent-ui",
-          "publishedAt": "2026-12-18T08:00:00.000Z",
-          "technologies": [
-            "OpenAI"
-          ],
-          "category": "Languages",
-          "scanMinutes": 1,
-          "details": []
         }
       ]
     },
@@ -287,23 +291,23 @@
           ]
         },
         {
-          "id": "335585030f1da7f4",
-          "title": "Adding custom CodeQL queries to Code Scanning",
-          "excerpt": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
-          "source": "GitHub Blog",
-          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-          "publishedAt": "2026-12-18T16:00:00.000Z",
+          "id": "bcb138e2775990be",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "publishedAt": "2026-12-22T12:00:00.000Z",
           "technologies": [
-            "GitHub"
+            "OpenAI"
           ],
           "category": "Developer Tools",
           "scanMinutes": 1,
           "details": [
-            "CodeQL is a static code analysis tool that finds vulnerabilities in code and is built into GitHub’s Code Scanning . In most cases, the default setting is sufficient, but for others, for example, when you would like to catch bug classes specific to your codebase, it could be beneficial to set up custom CodeQL queries.",
-            "CodeQL finds vulnerabilities by taking the source code of a project, parsing that code into a database of facts about your source code-a CodeQL database-and then running specialized CodeQL queries which spot vulnerable patterns in the code. Maintainers of open source repositories on GitHub can enable Code Scanning with CodeQL for free to detect vulnerabilities in their projects.",
-            "Code Scanning launches a GitHub Actions workflow which runs CodeQL analyses for various vulnerability types and then uploads their results to the Code Scanning tab of your repository.",
-            "You can configure Code Scanning with CodeQL in one of the three ways:",
-            "Default setup , which automatically chooses the languages to analyze, query suite to run, and events that trigger scans."
+            "Final URL: https://openai.com/index/openai-safety-cases-update/ Since the Hugging Face incident, we have started requiring safety cases for novel research workloads.",
+            "Safety cases help us build confidence that our alignment, monitoring and security safeguards can manage the risks of introducing new capabilities during training and deployment.",
+            "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run.",
+            "Control Room, a central system to track model workloads across our research infrastructure, automatically enforces this requirement.",
+            "We’re not the first to propose safety cases as a core mechanism for confidence building in high-risk workloads."
           ]
         }
       ]

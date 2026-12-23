@@ -1,0 +1,360 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T01:24:52.741Z",
+  "sourceHealth": {
+    "healthy": 8,
+    "attempted": 8
+  },
+  "sections": [
+    {
+      "name": "AI",
+      "articles": [
+        {
+          "id": "e12c09c1f45ab133",
+          "title": "Introducing Autonomous WAF: The attack is in the pattern",
+          "excerpt": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/autonomous-waf/",
+          "publishedAt": "2026-12-22T20:50:57.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Web Application Firewalls (WAFs) are very good at answering one question: does this request look like an attack? A SQL injection payload, a path traversal, or an exploit for a known vulnerability each carries a signature that a WAF can recognize in a single request and block before it reaches the origin. Cloudflare Managed Rules answer that question for every request that is processed by our WAF.",
+            "Over the last few weeks, we have seen more attacks from agentic offensive frameworks such as ARTEX .",
+            "They chain off-the-shelf scanners, mine a site's JavaScript for API routes, and rotate tools and IP addresses as they go.",
+            "Most of their requests match no signature and look harmless on their own.",
+            "The attack is in the pattern: one client requests /backup.zip , /db.sql , and /.env , tries a few passwords on the login page, then calls /api/admin/users ."
+          ]
+        },
+        {
+          "id": "4d01301b1d80e278",
+          "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+          "excerpt": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+          "publishedAt": "2026-12-22T17:10:18.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "In the month since we published our blog post on ARTEX , AI-enabled cyber attacks have surged.",
+            "By early December, we observed that multiple threat actors were using agentic offensive frameworks (AOFs) to accelerate their campaigns, with nation-states using them to compromise government targets.",
+            "Our REACT Incident Response Unit has seen a 3,000% increase in incident response calls since December 1.",
+            "The observations presented below are derived directly from our Cloudforce One Incident Response and Threat Intelligence teams, who tracked this activity across several distinct environments, industry sectors, and geographies.",
+            "This shift to AI-powered attacks has exposed where cyber defenses are thinnest."
+          ]
+        },
+        {
+          "id": "c0c57f6011b7b19b",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "excerpt": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+          "publishedAt": "2026-12-22T16:00:00.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Earlier this year, we built a Copilot-powered analytics agent to retrieve data and make it easy for teams to self-serve their own data and insights.",
+            "A curated context layer helped the agent, which we call Qubot, answer questions about GitHub’s data warehouse more accurately and three times faster in our experiments. We cover this in depth in our first post about Qubot .",
+            "But some of the most useful context lived outside the catalog. It was in the queries Hubbers wrote every day and in Qubot’s own session logs, where the same errors and retries kept showing up.",
+            "Searching months of history for every question would add too much time and cost. So we built two automated learning loops that run between requests.",
+            "This is our first step toward a self-improving agent. Here’s how we built both loops, how we decide which lessons to carry forward, and how much better Qubot got at answering the hard questions."
+          ]
+        },
+        {
+          "id": "485b3725f878d0a2",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "publishedAt": "2026-12-22T19:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/index/chatgpt-financial-services-updates/ Earlier this month, we released GPT‑6.3 Astra⁠, which brings significant improvements in financial reasoning and judgment.",
+            "As part of developing the model, we also trained it to use financial search tools more effectively, helping it find and synthesize information across complex financial documents.",
+            "Today, we’re building on those advances with an update to ChatGPT for Financial Services.",
+            "Company Screeners and more precise financial search help investors find companies that meet their investment criteria and understand what’s driving their performance.",
+            "We’re also adding consensus estimates from LSEG and private company data from Grata Intelligence."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cloud",
+      "articles": [
+        {
+          "id": "e758e34902196725",
+          "title": "How we built UDP flood protection for Cloudflare Realtime",
+          "excerpt": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+          "publishedAt": "2026-12-22T18:28:16.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": [
+            "Cloudflare Realtime is a toolkit that lets developers build highly performant, worldwide real-time products.",
+            "This post is related to two of the underlying services: The first is stun.cloudflare.com , which is open to anyone on the Internet, and tells you the source IP address and port observed by the STUN server.",
+            "If another peer can’t reach it, we provide a second service, turn.cloudflare.com , that relays data from one peer to the other.",
+            "TURN is also reachable worldwide , but requires authentication.",
+            "Both services are the most performant on the market , but they need to be resilient, not just fast. To protect them, we built a network filter that drops traffic from very high-rate sources without adding any latency to other users relying on these services. Building a protection suitable for real-time products is challenging, since it must not introduce any latency for users."
+          ]
+        },
+        {
+          "id": "e1ac2f73eb91cd74",
+          "title": "Introducing global rate limiting",
+          "excerpt": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/global-rate-limiting/",
+          "publishedAt": "2026-12-21T14:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": [
+            "Rate limiting is a core security primitive, preventing overuse of resources by any one actor and encouraging fairer usage.",
+            "Over more than 16 years, Cloudflare has built one of the largest proxy anycast networks in the world with more than 340 data centers serving more than 500 Tbps. The size of our network allows us to serve 95% of the Internet-connected population with less than 50 ms latency. This capacity also allows us to absorb huge DDoS attacks without customers noticing.",
+            "DDoS protection natively supports coordination between data centers, but customer-defined Web Application Firewall rate limiting rules define the maximum request rate at a data center level.",
+            "While the rest of Cloudflare’s model matches Region: Earth, rate limiting rules are local to each data center.",
+            "When rate limiting is applied to IPs, this is not an issue because IPs tend to hit the same data center."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "articles": [
+        {
+          "id": "e669418c5b4349cc",
+          "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+          "excerpt": "Kubernetes has always been rather strict when it comes to backwards compatibility. You can read about it in the version skew policy or in the deprecation policy . On the one hand, this strong guarantee ensures that our users can always rely on kubectl's behavior to be consistent across versions. At the same…",
+          "source": "Kubernetes Blog",
+          "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+          "publishedAt": "2026-12-21T18:30:00.000Z",
+          "technologies": [
+            "Kubernetes"
+          ],
+          "category": "DevOps",
+          "scanMinutes": 1,
+          "details": [
+            "You can read about it in the version skew policy or in the deprecation policy .",
+            "On the one hand, this strong guarantee ensures that our users can always rely on kubectl's behavior to be consistent across versions.",
+            "At the same time, this puts a lot of pressure on the kubectl maintainers to ensure that this statement remains true.",
+            "Unfortunately, sometimes this means not being able to introduce breaking changes, even when they would protect users from unintentional deletions. kuberc solves this by letting each user opt into safer behavior, without breaking anyone else's scripts.",
+            "That's why, on behalf of Kubernetes SIG CLI, I'm excited to announce that kubectl user preferences ( kuberc ) are graduating to stable in the 1.38 release."
+          ]
+        },
+        {
+          "id": "472841447b1ceea1",
+          "title": "How to Sandbox Claude Code: Run It Unattended, Safely",
+          "excerpt": "A Claude Code sandbox lets you turn off permission prompts and step away. Learn what it has to contain and how to set one up in four commands.",
+          "source": "Docker Blog",
+          "url": "https://www.docker.com/blog/how-to-sandbox-claude-code/",
+          "publishedAt": "2026-12-21T21:04:02.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "DevOps",
+          "scanMinutes": 1,
+          "details": [
+            "You get the most from Claude Code when you’re able to just hand it a task and walk away. To do that safely, you need a sandbox for Claude Code that contains the whole session: every shell command, file write, and call. A microVM does that. With its own kernel, there’s deeper isolation between the agent session and your laptop. Docker Sandboxes gives you one optimized for agent isolation in a couple of commands.",
+            "Claude Code works by acting on your machine. It reads and edits files, runs shell commands, installs packages, and calls tools. But often, before it does anything risky, it stops and asks you to approve.",
+            "Those permission prompts keep you in control but they also keep you tethered at your desk. A refactor or a dependency upgrade can take dozens of steps, and each prompt pauses the work until you answer. That’s why Claude Code has a flag that turns the prompts off: --dangerously-skip-permissions. With it, Claude Code can work through a task while you do something else.",
+            "The flag doesn’t remove the risk but moves it. With no prompts, nothing checks an action before it runs, so the environment around Claude Code has to contain whatever happens. Anthropic’s own docs recommend exactly that: run those sessions inside a container, a VM, or a sandbox.",
+            "We’ll cover what a Claude Code sandbox has to contain, how the common options compare, and how to set one up in a few minutes."
+          ]
+        },
+        {
+          "id": "d4cf6d9f914c009c",
+          "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+          "excerpt": "With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap , secret , downwardAPI and projected volumes were promoted to beta. This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate. The problem Many popular software requires strict file ownerships,…",
+          "source": "Kubernetes Blog",
+          "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
+          "publishedAt": "2026-12-18T18:30:00.000Z",
+          "technologies": [
+            "Kubernetes"
+          ],
+          "category": "DevOps",
+          "scanMinutes": 1,
+          "details": [
+            "This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate.",
+            "Many popular software requires strict file ownerships, such as MongoDB replica set key files and SSHD host keys . The existing implementation creates files owned by root and therefore not satisfying such ownership requirements. A known workaround involves running initContainers as root to perform chown .",
+            "However, this workaround is not feasible in clusters that enforce Pods to meet the restricted Pod Security Standard. Requiring that Pods meet the restricted standard means that all of their containers, even init containers and sidecars, must run as non-root and drop all capabilities, therefore rendering the workaround impossible.",
+            "Even in less hardened clusters, this init containers workaround still adds unnecessary friction and maintenance overhead.",
+            "When defaultUser is specified at the volume level, it sets the owner UID for all its data files at creation time. At the item level, the user field controls owner UID of an individual file and takes precedence over defaultUser ."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Security",
+      "articles": [
+        {
+          "id": "17a66de05088b5f7",
+          "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+          "excerpt": "A seccomp profile restricts which system calls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images. With the alpha SecurityProfileOCI feature gate enabled, you set the type of the seccompProfile to OCI and point oci.ref…",
+          "source": "Kubernetes Blog",
+          "url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+          "publishedAt": "2026-12-22T18:30:00.000Z",
+          "technologies": [
+            "Kubernetes"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "A seccomp profile restricts which system calls a container can make.",
+            "Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images.",
+            "With the alpha SecurityProfileOCI feature gate enabled, you set the type of the seccompProfile to OCI and point oci.ref at a profile that you published to a registry.",
+            "The container runtime merges the pulled profile with a base profile on the node, so a profile from a registry can make a workload stricter, but never looser.",
+            "The feature needs support in the container runtime. CRI-O supports it starting with v1.38, and containerd support is in progress (see container runtime support )."
+          ]
+        },
+        {
+          "id": "7bcfd617ed679f32",
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "publishedAt": "2026-12-21T00:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/index/introducing-gpt-6-2-cyber/ We are introducing GPT‑6.2 Cyber, **our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches**.",
+            "We’re also expanding access to three of our most capable general-purpose models with fewer refusals for cybersecurity tasks like finding, validating, and patching zero-day vulnerabilities. **For Daybreak Red customers:** We’re making GPT‑6.2 Cyber available to select customers, including through Amazon Bedrock.",
+            "We’re also giving all Daybreak Red customers access to GPT‑6.3 Astra with fewer refusals.",
+            "GPT‑6.3 Astra is our strongest general-purpose model for tasks such as patching zero-day vulnerabilities, but it retains restrictions on certain offensive security tasks. **For Daybreak Blue customers:**We’re inviting a larger set of individuals and companies to test **GPT‑6 Astra** and **GPT‑6.1 Sol** with fewer refusals as we prepare to expand access to our latest cyber-critical models.",
+            "GPT‑6.2 Cyber and GPT‑6.3 Astra substantially outperform past models on cybersecurity evaluations."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Languages",
+      "articles": [
+        {
+          "id": "60f468f820b84ff8",
+          "title": "Observing BGP during an RPKI outage",
+          "excerpt": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+          "publishedAt": "2026-12-18T16:45:08.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Languages",
+          "scanMinutes": 1,
+          "details": [
+            "This article, co-authored by Cloudflare Senior Principal Network Engineer Bryton Herdes and Ties de Kock of RIPE NCC, was originally published on the website of RIPE Labs, a publication and experimentation platform created by the RIPE NCC (Réseaux IP Européens Network Coordination Centre).",
+            "On November 18, 2026, something went wrong with the renewal of the RIPE Network Coordination Centre (NCC)’s Resource Public Key Infrastructure (RPKI) trust anchor (TA) certificate.",
+            "RIPE NCC is the Regional Internet Registry (RIR) for Europe, the Middle East, and parts of Central Asia.",
+            "In an article on RIPE Labs , Job Snijders and Tim Bruijnzeels explained what happened and showed how changes to the protocol, or actions taken by operators to improve the resiliency of RPKI validation, such as deploying diverse validator implementations, could help mitigate similar incidents in the future.",
+            "Although we tend to think of RPKI in terms of routing security , the incident highlighted just how important it has become to the stability of Internet routing too. In this article, we look at what happened in Border Gateway Protocol (BGP) during the incident."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Developer Tools",
+      "articles": [
+        {
+          "id": "48857fa8de9b8c02",
+          "title": "Highlights from Git 2.98",
+          "excerpt": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+          "publishedAt": "2026-12-21T17:30:16.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "The open source Git project just released Git 2.98 . The release includes 707 non-merge commits and credits 161 contributors. We last caught up with you when Git 2.56 was released . If that looks like a lot of releases to catch up on, don't worry: after the 2.56.1 maintenance release , the next feature release is 2.98. The project skipped the intervening version numbers on purpose.",
+            "Jumping from 2.56.1 to 2.98.0 is intended to be a signal that Git 3.0 is approaching.",
+            "The major version number bump to 3.0 will include a number of significant changes that may require action or awareness from users.",
+            "At a minimum, some are breaking changes for third-party tools based on Git, such as making SHA-256 the default for object IDs in new repositories, making reftable the default for storing branches and tags and other references in newly created repositories, and requiring Rust to build Git from source.",
+            "Today's release of v2.98.0 is a regular feature release."
+          ]
+        },
+        {
+          "id": "7b4968b29b556a7c",
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "excerpt": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+          "publishedAt": "2026-12-21T16:00:00.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "You change one sentence in a snippet that other documentation pages reuse. Your pull request shows one changed file. Which documentation pages do you review to see the snippet in context?",
+            "Laura Coursen ( @lecoursen ), a technical writer at GitHub, built a Copilot skill to find and open the pages she needs to check. Laura still does the review.",
+            "I like the line Laura drew. She handed off the setup and kept the judgment. Try asking yourself: What do I want Copilot to get ready for me?",
+            "An agent skill is a folder with a SKILL.md file that tells Copilot when and how to do a task. You can share that folder with a teammate, review changes in a pull request and improve the instructions together.",
+            "First, teach Copilot to tell articles from shared snippets by looking at their file paths. You don’t need the GitHub Docs repository or any of the example files. Copilot will classify the names you give it."
+          ]
+        },
+        {
+          "id": "bcb138e2775990be",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "publishedAt": "2026-12-22T12:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "Final URL: https://openai.com/index/openai-safety-cases-update/ Since the Hugging Face incident, we have started requiring safety cases for novel research workloads.",
+            "Safety cases help us build confidence that our alignment, monitoring and security safeguards can manage the risks of introducing new capabilities during training and deployment.",
+            "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run.",
+            "Control Room, a central system to track model workloads across our research infrastructure, automatically enforces this requirement.",
+            "We’re not the first to propose safety cases as a core mechanism for confidence building in high-risk workloads."
+          ]
+        },
+        {
+          "id": "335585030f1da7f4",
+          "title": "Adding custom CodeQL queries to Code Scanning",
+          "excerpt": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+          "publishedAt": "2026-12-18T16:00:00.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "CodeQL is a static code analysis tool that finds vulnerabilities in code and is built into GitHub’s Code Scanning . In most cases, the default setting is sufficient, but for others, for example, when you would like to catch bug classes specific to your codebase, it could be beneficial to set up custom CodeQL queries.",
+            "CodeQL finds vulnerabilities by taking the source code of a project, parsing that code into a database of facts about your source code-a CodeQL database-and then running specialized CodeQL queries which spot vulnerable patterns in the code. Maintainers of open source repositories on GitHub can enable Code Scanning with CodeQL for free to detect vulnerabilities in their projects.",
+            "Code Scanning launches a GitHub Actions workflow which runs CodeQL analyses for various vulnerability types and then uploads their results to the Code Scanning tab of your repository.",
+            "You can configure Code Scanning with CodeQL in one of the three ways:",
+            "Default setup , which automatically chooses the languages to analyze, query suite to run, and events that trigger scans."
+          ]
+        }
+      ]
+    }
+  ]
+}
