@@ -1,10 +1,30 @@
 {
   "week": "2026-W52",
-  "generatedAt": "2026-12-23T02:29:23.080Z",
+  "generatedAt": "2026-12-24T01:29:59.048Z",
   "sections": [
     {
       "name": "AI",
       "articles": [
+        {
+          "id": "4c94ebec3870de97",
+          "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+          "excerpt": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+          "publishedAt": "2026-12-23T20:11:04.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Cloudflare Workers AI hosts serverless endpoints for frontier open-weight large language models (LLMs), including GLM 5.3, Inkling 2 Small, Gemma 4 26B, and DeepSeek-V4.1-Flash-1214, among others.",
+            "We previously discussed how we efficiently serve frontier LLMs using prefill-decode (PD) disaggregation , which allows us to independently scale compute-bound prefill and memory-bound decode based on real-time traffic patterns.",
+            "The full inference pipeline, however, has additional stages beyond prefill and decode: before prefill can begin, the input must be converted into tokens.",
+            "This typically happens on the CPU and can contribute significantly to time to first token (TTFT), particularly when large requests compete for tokenization resources.",
+            "Furthermore, as frontier models increasingly support multimodal inputs natively, such as Inkling 2 Small, Gemma 4, DeepSeek-V4.1-Flash-1214, and GLM 5.4, serving them at scale introduces additional challenges."
+          ]
+        },
         {
           "id": "e12c09c1f45ab133",
           "title": "Introducing Autonomous WAF: The attack is in the pattern",
@@ -43,26 +63,6 @@
             "Our REACT Incident Response Unit has seen a 3,000% increase in incident response calls since December 1.",
             "The observations presented below are derived directly from our Cloudforce One Incident Response and Threat Intelligence teams, who tracked this activity across several distinct environments, industry sectors, and geographies.",
             "This shift to AI-powered attacks has exposed where cyber defenses are thinnest."
-          ]
-        },
-        {
-          "id": "c0c57f6011b7b19b",
-          "title": "What if your data analytics agent can learn in between requests?",
-          "excerpt": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
-          "source": "GitHub Blog",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-          "publishedAt": "2026-12-22T16:00:00.000Z",
-          "technologies": [
-            "GitHub"
-          ],
-          "category": "AI",
-          "scanMinutes": 1,
-          "details": [
-            "Earlier this year, we built a Copilot-powered analytics agent to retrieve data and make it easy for teams to self-serve their own data and insights.",
-            "A curated context layer helped the agent, which we call Qubot, answer questions about GitHub’s data warehouse more accurately and three times faster in our experiments. We cover this in depth in our first post about Qubot .",
-            "But some of the most useful context lived outside the catalog. It was in the queries Hubbers wrote every day and in Qubot’s own session logs, where the same errors and retries kept showing up.",
-            "Searching months of history for every question would add too much time and cost. So we built two automated learning loops that run between requests.",
-            "This is our first step toward a self-improving agent. Here’s how we built both loops, how we decide which lessons to carry forward, and how much better Qubot got at answering the hard questions."
           ]
         }
       ]
@@ -116,6 +116,27 @@
       "name": "DevOps",
       "articles": [
         {
+          "id": "01cf51a8012da2f8",
+          "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+          "excerpt": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available since Kubernetes 1.14, filling a gap that cluster operators and application developers have felt as workloads have grown more…",
+          "source": "Kubernetes Blog",
+          "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+          "publishedAt": "2026-12-23T18:30:00.000Z",
+          "technologies": [
+            "Kubernetes",
+            "Node.js"
+          ],
+          "category": "DevOps",
+          "scanMinutes": 1,
+          "details": [
+            "Kubernetes nodes have a finite number of process IDs to share among all Pods and system daemons. Since Kubernetes 1.14, cluster administrators can set a per-pod PID budget through the kubelet's podPidsLimit configuration, capping how many PIDs any single Pod can consume on a node. This protects the node from runaway processes and fork bombs.",
+            "The node-level cap works well as a safety ceiling, but it has a limitation: it applies equally to every Pod on the node. Modern clusters often host a mix of workloads with very different PID requirements:",
+            "Restricted workloads such as AI agent sandboxes or single-purpose microservices that run untrusted code and should be tightly contained.",
+            "Infrastructure Pods such as monitoring agents, log collectors, and service mesh proxies that legitimately need more headroom.",
+            "Raising the node's podPidsLimit to accommodate infrastructure Pods also relaxes the limit for untrusted workloads. Lowering it to contain untrusted Pods may starve legitimate infrastructure Pods. Without per-pod granularity, the administrator must choose between safety and functionality."
+          ]
+        },
+        {
           "id": "e669418c5b4349cc",
           "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
           "excerpt": "Kubernetes has always been rather strict when it comes to backwards compatibility. You can read about it in the version skew policy or in the deprecation policy . On the one hand, this strong guarantee ensures that our users can always rely on kubectl's behavior to be consistent across versions. At the same…",
@@ -153,26 +174,6 @@
             "Those permission prompts keep you in control but they also keep you tethered at your desk. A refactor or a dependency upgrade can take dozens of steps, and each prompt pauses the work until you answer. That’s why Claude Code has a flag that turns the prompts off: --dangerously-skip-permissions. With it, Claude Code can work through a task while you do something else.",
             "The flag doesn’t remove the risk but moves it. With no prompts, nothing checks an action before it runs, so the environment around Claude Code has to contain whatever happens. Anthropic’s own docs recommend exactly that: run those sessions inside a container, a VM, or a sandbox.",
             "We’ll cover what a Claude Code sandbox has to contain, how the common options compare, and how to set one up in a few minutes."
-          ]
-        },
-        {
-          "id": "d4cf6d9f914c009c",
-          "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
-          "excerpt": "With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap , secret , downwardAPI and projected volumes were promoted to beta. This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate. The problem Many popular software requires strict file ownerships,…",
-          "source": "Kubernetes Blog",
-          "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
-          "publishedAt": "2026-12-18T18:30:00.000Z",
-          "technologies": [
-            "Kubernetes"
-          ],
-          "category": "DevOps",
-          "scanMinutes": 1,
-          "details": [
-            "This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate.",
-            "Many popular software requires strict file ownerships, such as MongoDB replica set key files and SSHD host keys . The existing implementation creates files owned by root and therefore not satisfying such ownership requirements. A known workaround involves running initContainers as root to perform chown .",
-            "However, this workaround is not feasible in clusters that enforce Pods to meet the restricted Pod Security Standard. Requiring that Pods meet the restricted standard means that all of their containers, even init containers and sidecars, must run as non-root and drop all capabilities, therefore rendering the workaround impossible.",
-            "Even in less hardened clusters, this init containers workaround still adds unnecessary friction and maintenance overhead.",
-            "When defaultUser is specified at the volume level, it sets the owner UID for all its data files at creation time. At the item level, the user field controls owner UID of an individual file and takes precedence over defaultUser ."
           ]
         }
       ]
