@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T01:29:59.048Z",
+  "generatedAt": "2026-12-24T02:42:54.054Z",
   "sourceHealth": {
     "healthy": 8,
     "attempted": 8
@@ -223,26 +223,6 @@
             "With the alpha SecurityProfileOCI feature gate enabled, you set the type of the seccompProfile to OCI and point oci.ref at a profile that you published to a registry.",
             "The container runtime merges the pulled profile with a base profile on the node, so a profile from a registry can make a workload stricter, but never looser.",
             "The feature needs support in the container runtime. CRI-O supports it starting with v1.38, and containerd support is in progress (see container runtime support )."
-          ]
-        },
-        {
-          "id": "7bcfd617ed679f32",
-          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-          "publishedAt": "2026-12-21T00:00:00.000Z",
-          "technologies": [
-            "OpenAI"
-          ],
-          "category": "Security",
-          "scanMinutes": 1,
-          "details": [
-            "Final URL: https://openai.com/index/introducing-gpt-6-2-cyber/ We are introducing GPT‑6.2 Cyber, **our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches**.",
-            "We’re also expanding access to three of our most capable general-purpose models with fewer refusals for cybersecurity tasks like finding, validating, and patching zero-day vulnerabilities. **For Daybreak Red customers:** We’re making GPT‑6.2 Cyber available to select customers, including through Amazon Bedrock.",
-            "We’re also giving all Daybreak Red customers access to GPT‑6.3 Astra with fewer refusals.",
-            "GPT‑6.3 Astra is our strongest general-purpose model for tasks such as patching zero-day vulnerabilities, but it retains restrictions on certain offensive security tasks. **For Daybreak Blue customers:**We’re inviting a larger set of individuals and companies to test **GPT‑6 Astra** and **GPT‑6.1 Sol** with fewer refusals as we prepare to expand access to our latest cyber-critical models.",
-            "GPT‑6.2 Cyber and GPT‑6.3 Astra substantially outperform past models on cybersecurity evaluations."
           ]
         }
       ]
