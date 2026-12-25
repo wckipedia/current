@@ -1,6 +1,6 @@
 {
   "week": "2026-W52",
-  "generatedAt": "2026-12-24T02:42:54.054Z",
+  "generatedAt": "2026-12-25T01:21:05.880Z",
   "sections": [
     {
       "name": "AI",
@@ -206,6 +206,26 @@
     {
       "name": "Languages",
       "articles": [
+        {
+          "id": "de596fa1db4f9b58",
+          "title": "Announcing Rust 1.101.0",
+          "excerpt": "The Rust team is happy to announce a new version of Rust, 1.101.0. Rust is a programming language empowering everyone to build reliable and efficient software. If you have a previous version of Rust installed via rustup , you can get 1.101.0 with: $ rustup update stable If you don't have it already, you can…",
+          "source": "Rust Blog",
+          "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+          "publishedAt": "2026-12-24T00:00:00.000Z",
+          "technologies": [
+            "Rust"
+          ],
+          "category": "Languages",
+          "scanMinutes": 1,
+          "details": [
+            "If you have a previous version of Rust installed via rustup , you can get 1.101.0 with:",
+            "If you don't have it already, you can get rustup from the appropriate page on our website, and check out the detailed release notes for 1.101.0 .",
+            "If you'd like to help us out by testing future releases, you might consider updating locally to use the beta channel ( rustup default beta ) or the nightly channel ( rustup default nightly ). Please report any bugs you might come across!",
+            "Rust 1.101 adds the build.profile setting to choose the default profile for most build commands, and install.profile for cargo install .",
+            "We are exploring ways to make the dev profile faster to build, such as generating less debuginfo by default. If you rely on a debugger, you can set build.profile to \"debug\" in .cargo/config.toml to keep full debugger support as we evolve the dev profile in future releases."
+          ]
+        },
         {
           "id": "60f468f820b84ff8",
           "title": "Observing BGP during an RPKI outage",
