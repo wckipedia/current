@@ -1,6 +1,6 @@
 {
   "week": "2026-W52",
-  "generatedAt": "2026-12-26T01:11:43.770Z",
+  "generatedAt": "2026-12-26T02:23:08.120Z",
   "sections": [
     {
       "name": "AI",
@@ -304,11 +304,8 @@
           "category": "Developer Tools",
           "scanMinutes": 1,
           "details": [
-            "Final URL: https://openai.com/index/openai-safety-cases-update Warning: Target URL returned error 403: Forbidden Incompatible browser extension or network configuration Your browser extensions or network settings have blocked the security verification process required by openai.com.",
-            "To resolve this, try the following steps: Temporarily disable browser extensions: 1.",
-            "Locate your browser extensions and temporarily disable them.",
-            "Once browser extensions are disabled, refresh this page.",
-            "Verify if your internet or firewall settings have blocked your device from reaching “challenges.cloudflare.com”."
+            "OpenAI uses safety cases to decide when to start or pause a training run.",
+            "We explain how teams assess alignment, containment, and monitoring.."
           ]
         }
       ]
