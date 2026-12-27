@@ -1,6 +1,6 @@
 {
   "week": "2026-W52",
-  "generatedAt": "2026-12-26T02:23:08.120Z",
+  "generatedAt": "2026-12-27T00:49:01.771Z",
   "sections": [
     {
       "name": "AI",
@@ -224,26 +224,6 @@
             "If you'd like to help us out by testing future releases, you might consider updating locally to use the beta channel ( rustup default beta ) or the nightly channel ( rustup default nightly ). Please report any bugs you might come across!",
             "Rust 1.101 adds the build.profile setting to choose the default profile for most build commands, and install.profile for cargo install .",
             "We are exploring ways to make the dev profile faster to build, such as generating less debuginfo by default. If you rely on a debugger, you can set build.profile to \"debug\" in .cargo/config.toml to keep full debugger support as we evolve the dev profile in future releases."
-          ]
-        },
-        {
-          "id": "60f468f820b84ff8",
-          "title": "Observing BGP during an RPKI outage",
-          "excerpt": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
-          "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
-          "publishedAt": "2026-12-18T16:45:08.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "Languages",
-          "scanMinutes": 1,
-          "details": [
-            "This article, co-authored by Cloudflare Senior Principal Network Engineer Bryton Herdes and Ties de Kock of RIPE NCC, was originally published on the website of RIPE Labs, a publication and experimentation platform created by the RIPE NCC (Réseaux IP Européens Network Coordination Centre).",
-            "On November 18, 2026, something went wrong with the renewal of the RIPE Network Coordination Centre (NCC)’s Resource Public Key Infrastructure (RPKI) trust anchor (TA) certificate.",
-            "RIPE NCC is the Regional Internet Registry (RIR) for Europe, the Middle East, and parts of Central Asia.",
-            "In an article on RIPE Labs , Job Snijders and Tim Bruijnzeels explained what happened and showed how changes to the protocol, or actions taken by operators to improve the resiliency of RPKI validation, such as deploying diverse validator implementations, could help mitigate similar incidents in the future.",
-            "Although we tend to think of RPKI in terms of routing security , the incident highlighted just how important it has become to the stability of Internet routing too. In this article, we look at what happened in Border Gateway Protocol (BGP) during the incident."
           ]
         }
       ]
