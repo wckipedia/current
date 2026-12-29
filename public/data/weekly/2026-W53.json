@@ -1,6 +1,6 @@
 {
   "week": "2026-W53",
-  "generatedAt": "2026-12-28T02:12:35.692Z",
+  "generatedAt": "2026-12-29T03:43:41.320Z",
   "sections": [
     {
       "name": "AI",
@@ -109,6 +109,26 @@
             "While the rest of Cloudflare’s model matches Region: Earth, rate limiting rules are local to each data center.",
             "When rate limiting is applied to IPs, this is not an issue because IPs tend to hit the same data center."
           ]
+        },
+        {
+          "id": "5b5a97fd8aed472f",
+          "title": "A year in milliseconds: 2026 Radar Year in Review",
+          "excerpt": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+          "publishedAt": "2026-12-16T14:01:07.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": [
+            "A lot can happen in a year, particularly when measured in milliseconds.",
+            "At Internet scale, change is constant and fast, which is why every December, Cloudflare Radar takes a moment to step back and ask what changed.",
+            "In 2026, the Internet was shaped by a World Cup, wars, a wave of elections, a total solar eclipse, and a fast-growing population of bots and AI agents.",
+            "It became a bit more secure, a lot more automated, and, in some of the most remote places on Earth, newly connected from the sky.",
+            "The full 2026 Cloudflare Radar Year in Review has the interactive charts, the country-level breakdowns, and the methodology behind each number. In this blog post, we cover our key findings."
+          ]
         }
       ]
     },
@@ -135,26 +155,6 @@
             "Infrastructure Pods such as monitoring agents, log collectors, and service mesh proxies that legitimately need more headroom.",
             "Raising the node's podPidsLimit to accommodate infrastructure Pods also relaxes the limit for untrusted workloads. Lowering it to contain untrusted Pods may starve legitimate infrastructure Pods. Without per-pod granularity, the administrator must choose between safety and functionality."
           ]
-        },
-        {
-          "id": "e669418c5b4349cc",
-          "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
-          "excerpt": "Kubernetes has always been rather strict when it comes to backwards compatibility. You can read about it in the version skew policy or in the deprecation policy . On the one hand, this strong guarantee ensures that our users can always rely on kubectl's behavior to be consistent across versions. At the same…",
-          "source": "Kubernetes Blog",
-          "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
-          "publishedAt": "2026-12-21T18:30:00.000Z",
-          "technologies": [
-            "Kubernetes"
-          ],
-          "category": "DevOps",
-          "scanMinutes": 1,
-          "details": [
-            "You can read about it in the version skew policy or in the deprecation policy .",
-            "On the one hand, this strong guarantee ensures that our users can always rely on kubectl's behavior to be consistent across versions.",
-            "At the same time, this puts a lot of pressure on the kubectl maintainers to ensure that this statement remains true.",
-            "Unfortunately, sometimes this means not being able to introduce breaking changes, even when they would protect users from unintentional deletions. kuberc solves this by letting each user opt into safer behavior, without breaking anyone else's scripts.",
-            "That's why, on behalf of Kubernetes SIG CLI, I'm excited to announce that kubectl user preferences ( kuberc ) are graduating to stable in the 1.38 release."
-          ]
         }
       ]
     },
@@ -179,6 +179,26 @@
             "With the alpha SecurityProfileOCI feature gate enabled, you set the type of the seccompProfile to OCI and point oci.ref at a profile that you published to a registry.",
             "The container runtime merges the pulled profile with a base profile on the node, so a profile from a registry can make a workload stricter, but never looser.",
             "The feature needs support in the container runtime. CRI-O supports it starting with v1.38, and containerd support is in progress (see container runtime support )."
+          ]
+        },
+        {
+          "id": "649e6c03e59ceef7",
+          "title": "AI threats in the wild: The current state of prompt injections on the web",
+          "excerpt": "Posted by Thomas Brunner, Yu-Han Liu, Moni Pande At Google, our Threat Intelligence teams are dedicated to staying ahead of real-world adversarial activity, proactively monitoring emerging threats before they can impact users. Right now, Indirect Prompt Injection (IPI) is a top priority for the security…",
+          "source": "Google Security Blog",
+          "url": "http://security.googleblog.com/2026/04/ai-threats-in-wild-current-state-of.html",
+          "publishedAt": "2026-04-23T21:38:00.001Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "At Google, our Threat Intelligence teams are dedicated to staying ahead of real-world adversarial activity, proactively monitoring emerging threats before they can impact users.",
+            "Right now, Indirect Prompt Injection (IPI) is a top priority for the security community, anticipating it as a primary attack vector for adversaries to target and compromise AI agents.",
+            "But while the danger of IPI is widely discussed, are threat actors actually exploiting this vector today - and if so, how?",
+            "To answer these questions and to uncover real-world abuse, we initiated a broad sweep of the public web to monitor for known indirect prompt injection patterns. This is what we found.",
+            "Unlike a direct injection where a user \"jailbreaks\" a chatbot, IPI occurs when an AI system processes content-like a website, email, or document-that contains malicious instructions. When the AI reads this poisoned content, it may silently follow the attacker's commands instead of the user's original intent."
           ]
         }
       ]
@@ -205,12 +225,52 @@
             "Rust 1.101 adds the build.profile setting to choose the default profile for most build commands, and install.profile for cargo install .",
             "We are exploring ways to make the dev profile faster to build, such as generating less debuginfo by default. If you rely on a debugger, you can set build.profile to \"debug\" in .cargo/config.toml to keep full debugger support as we evolve the dev profile in future releases."
           ]
+        },
+        {
+          "id": "60f468f820b84ff8",
+          "title": "Observing BGP during an RPKI outage",
+          "excerpt": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+          "publishedAt": "2026-12-18T16:45:08.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Languages",
+          "scanMinutes": 1,
+          "details": [
+            "This article, co-authored by Cloudflare Senior Principal Network Engineer Bryton Herdes and Ties de Kock of RIPE NCC, was originally published on the website of RIPE Labs, a publication and experimentation platform created by the RIPE NCC (Réseaux IP Européens Network Coordination Centre).",
+            "On November 18, 2026, something went wrong with the renewal of the RIPE Network Coordination Centre (NCC)’s Resource Public Key Infrastructure (RPKI) trust anchor (TA) certificate.",
+            "RIPE NCC is the Regional Internet Registry (RIR) for Europe, the Middle East, and parts of Central Asia.",
+            "In an article on RIPE Labs , Job Snijders and Tim Bruijnzeels explained what happened and showed how changes to the protocol, or actions taken by operators to improve the resiliency of RPKI validation, such as deploying diverse validator implementations, could help mitigate similar incidents in the future.",
+            "Although we tend to think of RPKI in terms of routing security , the incident highlighted just how important it has become to the stability of Internet routing too. In this article, we look at what happened in Border Gateway Protocol (BGP) during the incident."
+          ]
         }
       ]
     },
     {
       "name": "Developer Tools",
       "articles": [
+        {
+          "id": "4ce32e5154aa2fd7",
+          "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+          "excerpt": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub…",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+          "publishedAt": "2026-12-28T16:00:00.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "GitHub's infrastructure has evolved significantly over the years.",
+            "What began in a small number of bare-metal data centers has expanded into Azure as the platform has grown and its infrastructure needs have become more complex.",
+            "As our footprint expanded, maintaining a reliable and scalable DNS infrastructure became increasingly important.",
+            "Our existing DNS architecture, built around multiple independently operated components, introduced operational complexity and dependencies that made failures harder to diagnose and changes more difficult to manage.",
+            "To address these challenges, the Edge Foundation team set out to simplify GitHub's internal DNS architecture."
+          ]
+        },
         {
           "id": "48857fa8de9b8c02",
           "title": "Highlights from Git 2.98",
@@ -249,26 +309,6 @@
             "I like the line Laura drew. She handed off the setup and kept the judgment. Try asking yourself: What do I want Copilot to get ready for me?",
             "An agent skill is a folder with a SKILL.md file that tells Copilot when and how to do a task. You can share that folder with a teammate, review changes in a pull request and improve the instructions together.",
             "First, teach Copilot to tell articles from shared snippets by looking at their file paths. You don’t need the GitHub Docs repository or any of the example files. Copilot will classify the names you give it."
-          ]
-        },
-        {
-          "id": "bcb138e2775990be",
-          "title": "An update on OpenAI’s approach to safety cases",
-          "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "publishedAt": "2026-12-22T12:00:00.000Z",
-          "technologies": [
-            "OpenAI"
-          ],
-          "category": "Developer Tools",
-          "scanMinutes": 1,
-          "details": [
-            "Final URL: https://openai.com/index/openai-safety-cases-update/ Since the Hugging Face incident, we have started requiring safety cases for novel research workloads.",
-            "Safety cases help us build confidence that our alignment, monitoring and security safeguards can manage the risks of introducing new capabilities during training and deployment.",
-            "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run.",
-            "Control Room, a central system to track model workloads across our research infrastructure, automatically enforces this requirement.",
-            "We’re not the first to propose safety cases as a core mechanism for confidence building in high-risk workloads."
           ]
         }
       ]
