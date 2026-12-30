@@ -1,6 +1,6 @@
 {
   "week": "2026-W53",
-  "generatedAt": "2026-12-29T04:14:48.668Z",
+  "generatedAt": "2026-12-30T01:53:32.208Z",
   "sections": [
     {
       "name": "AI",
@@ -136,6 +136,26 @@
       "name": "DevOps",
       "articles": [
         {
+          "id": "8f95ec3f833552e8",
+          "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+          "excerpt": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd . Closing this gap exposed a very different bottleneck. With enough disk performance headroom, etcd is…",
+          "source": "Kubernetes Blog",
+          "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+          "publishedAt": "2026-12-29T18:30:00.000Z",
+          "technologies": [
+            "Kubernetes"
+          ],
+          "category": "DevOps",
+          "scanMinutes": 1,
+          "details": [
+            "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame.",
+            "This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd .",
+            "With enough disk performance headroom, etcd is able to sustain very large clusters, while kube-apiserver hits a hard Go garbage collection wall.",
+            "Updating an object in Kubernetes requires decoding, converting, merging, and encoding the whole object, allocating up to 150× more bytes than the original object size.",
+            "As a result, even a small update to Pod status can require kube-apiserver to allocate megabytes of data."
+          ]
+        },
+        {
           "id": "01cf51a8012da2f8",
           "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
           "excerpt": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available since Kubernetes 1.14, filling a gap that cluster operators and application developers have felt as workloads have grown more…",
@@ -162,23 +182,23 @@
       "name": "Security",
       "articles": [
         {
-          "id": "17a66de05088b5f7",
-          "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
-          "excerpt": "A seccomp profile restricts which system calls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images. With the alpha SecurityProfileOCI feature gate enabled, you set the type of the seccompProfile to OCI and point oci.ref…",
-          "source": "Kubernetes Blog",
-          "url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
-          "publishedAt": "2026-12-22T18:30:00.000Z",
+          "id": "b0c49d2403a8341e",
+          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "excerpt": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+          "publishedAt": "2026-12-29T16:00:00.000Z",
           "technologies": [
-            "Kubernetes"
+            "GitHub"
           ],
           "category": "Security",
           "scanMinutes": 1,
           "details": [
-            "A seccomp profile restricts which system calls a container can make.",
-            "Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images.",
-            "With the alpha SecurityProfileOCI feature gate enabled, you set the type of the seccompProfile to OCI and point oci.ref at a profile that you published to a registry.",
-            "The container runtime merges the pulled profile with a base profile on the node, so a profile from a registry can make a workload stricter, but never looser.",
-            "The feature needs support in the container runtime. CRI-O supports it starting with v1.38, and containerd support is in progress (see container runtime support )."
+            "In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system. When Niels Provos heard about it, he did what any curious engineer would do: he downloaded the Git repo and started reading through old commit messages. There, from November 1998, was his own commit adding TCP selective and forward acknowledgements.",
+            "A key vulnerability that they found with this great new Mythos model was something that I was responsible for. That is just crazy.",
+            "He hadn’t thought about that code in decades, and it’s easy to assume that old code is safe. The bug sat undiscovered for 27 years, but that didn't make it harmless. “If anybody knows about it, they can bring any of these machines down with just a packet,” he told me.",
+            "Niels has spent his career in the arms race between the people breaking in and the people defending. He co-created bcrypt, helped build Google Safe Browsing, and later led security at Stripe. He also produces cybersecurity EDM and forges swords. I sat down with Niels in his home to talk about all of it.",
+            "Niels didn’t start out in computer science. “I thought physics was cool,” he said. Physics alone seemed a little boring, so he added mathematics, and he ended up volunteering as the sysadmin for the physics network. Computer science won out because of how quickly you could see results. “Very low bar to entry, very, very quick and easy gratification,” he said."
           ]
         },
         {
@@ -199,6 +219,26 @@
             "But while the danger of IPI is widely discussed, are threat actors actually exploiting this vector today - and if so, how?",
             "To answer these questions and to uncover real-world abuse, we initiated a broad sweep of the public web to monitor for known indirect prompt injection patterns. This is what we found.",
             "Unlike a direct injection where a user \"jailbreaks\" a chatbot, IPI occurs when an AI system processes content-like a website, email, or document-that contains malicious instructions. When the AI reads this poisoned content, it may silently follow the attacker's commands instead of the user's original intent."
+          ]
+        },
+        {
+          "id": "9683f22792d1e139",
+          "title": "Bringing Rust to the Pixel Baseband",
+          "excerpt": "Posted by Jiacheng Lu, Software Engineer, Google Pixel Team Google is continuously advancing the security of Pixel devices. We have been focusing on hardening the cellular baseband modem against exploitation. Recognizing the risks associated within the complex modem firmware, Pixel 9 shipped with mitigations…",
+          "source": "Google Security Blog",
+          "url": "http://security.googleblog.com/2026/04/bringing-rust-to-pixel-baseband.html",
+          "publishedAt": "2026-04-10T15:12:00.001Z",
+          "technologies": [
+            "Rust"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "Google is continuously advancing the security of Pixel devices.",
+            "We have been focusing on hardening the cellular baseband modem against exploitation.",
+            "Recognizing the risks associated within the complex modem firmware, Pixel 9 shipped with mitigations against a range of memory-safety vulnerabilities.",
+            "For Pixel 10, Google is advancing its proactive security measures further.",
+            "Following our previous discussion on \"Deploying Rust in Existing Firmware Codebases\" , this post shares a concrete application: integrating a memory-safe Rust DNS(Domain Name System) parser into the modem firmware."
           ]
         }
       ]

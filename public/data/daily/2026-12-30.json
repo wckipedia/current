@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T01:53:32.208Z",
+  "sourceHealth": {
+    "healthy": 8,
+    "attempted": 8
+  },
+  "sections": [
+    {
+      "name": "AI",
+      "articles": [
+        {
+          "id": "4c94ebec3870de97",
+          "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+          "excerpt": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+          "publishedAt": "2026-12-23T20:11:04.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Cloudflare Workers AI hosts serverless endpoints for frontier open-weight large language models (LLMs), including GLM 5.3, Inkling 2 Small, Gemma 4 26B, and DeepSeek-V4.1-Flash-1214, among others.",
+            "We previously discussed how we efficiently serve frontier LLMs using prefill-decode (PD) disaggregation , which allows us to independently scale compute-bound prefill and memory-bound decode based on real-time traffic patterns.",
+            "The full inference pipeline, however, has additional stages beyond prefill and decode: before prefill can begin, the input must be converted into tokens.",
+            "This typically happens on the CPU and can contribute significantly to time to first token (TTFT), particularly when large requests compete for tokenization resources.",
+            "Furthermore, as frontier models increasingly support multimodal inputs natively, such as Inkling 2 Small, Gemma 4, DeepSeek-V4.1-Flash-1214, and GLM 5.4, serving them at scale introduces additional challenges."
+          ]
+        },
+        {
+          "id": "e12c09c1f45ab133",
+          "title": "Introducing Autonomous WAF: The attack is in the pattern",
+          "excerpt": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/autonomous-waf/",
+          "publishedAt": "2026-12-22T20:50:57.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Web Application Firewalls (WAFs) are very good at answering one question: does this request look like an attack? A SQL injection payload, a path traversal, or an exploit for a known vulnerability each carries a signature that a WAF can recognize in a single request and block before it reaches the origin. Cloudflare Managed Rules answer that question for every request that is processed by our WAF.",
+            "Over the last few weeks, we have seen more attacks from agentic offensive frameworks such as ARTEX .",
+            "They chain off-the-shelf scanners, mine a site's JavaScript for API routes, and rotate tools and IP addresses as they go.",
+            "Most of their requests match no signature and look harmless on their own.",
+            "The attack is in the pattern: one client requests /backup.zip , /db.sql , and /.env , tries a few passwords on the login page, then calls /api/admin/users ."
+          ]
+        },
+        {
+          "id": "4d01301b1d80e278",
+          "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+          "excerpt": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+          "publishedAt": "2026-12-22T17:10:18.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "In the month since we published our blog post on ARTEX , AI-enabled cyber attacks have surged.",
+            "By early December, we observed that multiple threat actors were using agentic offensive frameworks (AOFs) to accelerate their campaigns, with nation-states using them to compromise government targets.",
+            "Our REACT Incident Response Unit has seen a 3,000% increase in incident response calls since December 1.",
+            "The observations presented below are derived directly from our Cloudforce One Incident Response and Threat Intelligence teams, who tracked this activity across several distinct environments, industry sectors, and geographies.",
+            "This shift to AI-powered attacks has exposed where cyber defenses are thinnest."
+          ]
+        },
+        {
+          "id": "c0c57f6011b7b19b",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "excerpt": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+          "publishedAt": "2026-12-22T16:00:00.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "Earlier this year, we built a Copilot-powered analytics agent to retrieve data and make it easy for teams to self-serve their own data and insights.",
+            "A curated context layer helped the agent, which we call Qubot, answer questions about GitHub’s data warehouse more accurately and three times faster in our experiments. We cover this in depth in our first post about Qubot .",
+            "But some of the most useful context lived outside the catalog. It was in the queries Hubbers wrote every day and in Qubot’s own session logs, where the same errors and retries kept showing up.",
+            "Searching months of history for every question would add too much time and cost. So we built two automated learning loops that run between requests.",
+            "This is our first step toward a self-improving agent. Here’s how we built both loops, how we decide which lessons to carry forward, and how much better Qubot got at answering the hard questions."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cloud",
+      "articles": [
+        {
+          "id": "e758e34902196725",
+          "title": "How we built UDP flood protection for Cloudflare Realtime",
+          "excerpt": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+          "publishedAt": "2026-12-22T18:28:16.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": [
+            "Cloudflare Realtime is a toolkit that lets developers build highly performant, worldwide real-time products.",
+            "This post is related to two of the underlying services: The first is stun.cloudflare.com , which is open to anyone on the Internet, and tells you the source IP address and port observed by the STUN server.",
+            "If another peer can’t reach it, we provide a second service, turn.cloudflare.com , that relays data from one peer to the other.",
+            "TURN is also reachable worldwide , but requires authentication.",
+            "Both services are the most performant on the market , but they need to be resilient, not just fast. To protect them, we built a network filter that drops traffic from very high-rate sources without adding any latency to other users relying on these services. Building a protection suitable for real-time products is challenging, since it must not introduce any latency for users."
+          ]
+        },
+        {
+          "id": "e1ac2f73eb91cd74",
+          "title": "Introducing global rate limiting",
+          "excerpt": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/global-rate-limiting/",
+          "publishedAt": "2026-12-21T14:00:00.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": [
+            "Rate limiting is a core security primitive, preventing overuse of resources by any one actor and encouraging fairer usage.",
+            "Over more than 16 years, Cloudflare has built one of the largest proxy anycast networks in the world with more than 340 data centers serving more than 500 Tbps. The size of our network allows us to serve 95% of the Internet-connected population with less than 50 ms latency. This capacity also allows us to absorb huge DDoS attacks without customers noticing.",
+            "DDoS protection natively supports coordination between data centers, but customer-defined Web Application Firewall rate limiting rules define the maximum request rate at a data center level.",
+            "While the rest of Cloudflare’s model matches Region: Earth, rate limiting rules are local to each data center.",
+            "When rate limiting is applied to IPs, this is not an issue because IPs tend to hit the same data center."
+          ]
+        },
+        {
+          "id": "5b5a97fd8aed472f",
+          "title": "A year in milliseconds: 2026 Radar Year in Review",
+          "excerpt": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+          "publishedAt": "2026-12-16T14:01:07.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": [
+            "A lot can happen in a year, particularly when measured in milliseconds.",
+            "At Internet scale, change is constant and fast, which is why every December, Cloudflare Radar takes a moment to step back and ask what changed.",
+            "In 2026, the Internet was shaped by a World Cup, wars, a wave of elections, a total solar eclipse, and a fast-growing population of bots and AI agents.",
+            "It became a bit more secure, a lot more automated, and, in some of the most remote places on Earth, newly connected from the sky.",
+            "The full 2026 Cloudflare Radar Year in Review has the interactive charts, the country-level breakdowns, and the methodology behind each number. In this blog post, we cover our key findings."
+          ]
+        },
+        {
+          "id": "5f9ed9728d5f8b83",
+          "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+          "excerpt": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+          "publishedAt": "2026-12-16T14:00:00.000Z",
+          "technologies": [
+            "OpenAI"
+          ],
+          "category": "Cloud",
+          "scanMinutes": 1,
+          "details": [
+            "Static API tokens are a liability: if one leaks, it stays valid until you notice and revoke it.",
+            "OpenID Connect (OIDC) workload identity narrows that window by replacing static keys with short-lived tokens. But OIDC still leaves two secrets in your application's hands - the OIDC token your platform signs, and the short-lived credential the external service returns. If either token leaks, an attacker may be able to use it before it expires.",
+            "This is the same boundary problem that teams building AI agents and sandboxes are grappling with right now.",
+            "To keep secrets out of untrusted code, the industry has converged on credential-injecting egress proxies - keeping API keys outside the sandbox and injecting them only on outbound requests to allowlisted hosts.",
+            "That keeps keys out of the sandbox, but most egress proxies still hold long-lived static keys (or raw OIDC tokens) in memory."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "articles": [
+        {
+          "id": "8f95ec3f833552e8",
+          "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+          "excerpt": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd . Closing this gap exposed a very different bottleneck. With enough disk performance headroom, etcd is…",
+          "source": "Kubernetes Blog",
+          "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+          "publishedAt": "2026-12-29T18:30:00.000Z",
+          "technologies": [
+            "Kubernetes"
+          ],
+          "category": "DevOps",
+          "scanMinutes": 1,
+          "details": [
+            "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame.",
+            "This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd .",
+            "With enough disk performance headroom, etcd is able to sustain very large clusters, while kube-apiserver hits a hard Go garbage collection wall.",
+            "Updating an object in Kubernetes requires decoding, converting, merging, and encoding the whole object, allocating up to 150× more bytes than the original object size.",
+            "As a result, even a small update to Pod status can require kube-apiserver to allocate megabytes of data."
+          ]
+        },
+        {
+          "id": "01cf51a8012da2f8",
+          "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+          "excerpt": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available since Kubernetes 1.14, filling a gap that cluster operators and application developers have felt as workloads have grown more…",
+          "source": "Kubernetes Blog",
+          "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+          "publishedAt": "2026-12-23T18:30:00.000Z",
+          "technologies": [
+            "Kubernetes",
+            "Node.js"
+          ],
+          "category": "DevOps",
+          "scanMinutes": 1,
+          "details": [
+            "Kubernetes nodes have a finite number of process IDs to share among all Pods and system daemons. Since Kubernetes 1.14, cluster administrators can set a per-pod PID budget through the kubelet's podPidsLimit configuration, capping how many PIDs any single Pod can consume on a node. This protects the node from runaway processes and fork bombs.",
+            "The node-level cap works well as a safety ceiling, but it has a limitation: it applies equally to every Pod on the node. Modern clusters often host a mix of workloads with very different PID requirements:",
+            "Restricted workloads such as AI agent sandboxes or single-purpose microservices that run untrusted code and should be tightly contained.",
+            "Infrastructure Pods such as monitoring agents, log collectors, and service mesh proxies that legitimately need more headroom.",
+            "Raising the node's podPidsLimit to accommodate infrastructure Pods also relaxes the limit for untrusted workloads. Lowering it to contain untrusted Pods may starve legitimate infrastructure Pods. Without per-pod granularity, the administrator must choose between safety and functionality."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Security",
+      "articles": [
+        {
+          "id": "b0c49d2403a8341e",
+          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "excerpt": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+          "publishedAt": "2026-12-29T16:00:00.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system. When Niels Provos heard about it, he did what any curious engineer would do: he downloaded the Git repo and started reading through old commit messages. There, from November 1998, was his own commit adding TCP selective and forward acknowledgements.",
+            "A key vulnerability that they found with this great new Mythos model was something that I was responsible for. That is just crazy.",
+            "He hadn’t thought about that code in decades, and it’s easy to assume that old code is safe. The bug sat undiscovered for 27 years, but that didn't make it harmless. “If anybody knows about it, they can bring any of these machines down with just a packet,” he told me.",
+            "Niels has spent his career in the arms race between the people breaking in and the people defending. He co-created bcrypt, helped build Google Safe Browsing, and later led security at Stripe. He also produces cybersecurity EDM and forges swords. I sat down with Niels in his home to talk about all of it.",
+            "Niels didn’t start out in computer science. “I thought physics was cool,” he said. Physics alone seemed a little boring, so he added mathematics, and he ended up volunteering as the sysadmin for the physics network. Computer science won out because of how quickly you could see results. “Very low bar to entry, very, very quick and easy gratification,” he said."
+          ]
+        },
+        {
+          "id": "649e6c03e59ceef7",
+          "title": "AI threats in the wild: The current state of prompt injections on the web",
+          "excerpt": "Posted by Thomas Brunner, Yu-Han Liu, Moni Pande At Google, our Threat Intelligence teams are dedicated to staying ahead of real-world adversarial activity, proactively monitoring emerging threats before they can impact users. Right now, Indirect Prompt Injection (IPI) is a top priority for the security…",
+          "source": "Google Security Blog",
+          "url": "http://security.googleblog.com/2026/04/ai-threats-in-wild-current-state-of.html",
+          "publishedAt": "2026-04-23T21:38:00.001Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "At Google, our Threat Intelligence teams are dedicated to staying ahead of real-world adversarial activity, proactively monitoring emerging threats before they can impact users.",
+            "Right now, Indirect Prompt Injection (IPI) is a top priority for the security community, anticipating it as a primary attack vector for adversaries to target and compromise AI agents.",
+            "But while the danger of IPI is widely discussed, are threat actors actually exploiting this vector today - and if so, how?",
+            "To answer these questions and to uncover real-world abuse, we initiated a broad sweep of the public web to monitor for known indirect prompt injection patterns. This is what we found.",
+            "Unlike a direct injection where a user \"jailbreaks\" a chatbot, IPI occurs when an AI system processes content-like a website, email, or document-that contains malicious instructions. When the AI reads this poisoned content, it may silently follow the attacker's commands instead of the user's original intent."
+          ]
+        },
+        {
+          "id": "9683f22792d1e139",
+          "title": "Bringing Rust to the Pixel Baseband",
+          "excerpt": "Posted by Jiacheng Lu, Software Engineer, Google Pixel Team Google is continuously advancing the security of Pixel devices. We have been focusing on hardening the cellular baseband modem against exploitation. Recognizing the risks associated within the complex modem firmware, Pixel 9 shipped with mitigations…",
+          "source": "Google Security Blog",
+          "url": "http://security.googleblog.com/2026/04/bringing-rust-to-pixel-baseband.html",
+          "publishedAt": "2026-04-10T15:12:00.001Z",
+          "technologies": [
+            "Rust"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "Google is continuously advancing the security of Pixel devices.",
+            "We have been focusing on hardening the cellular baseband modem against exploitation.",
+            "Recognizing the risks associated within the complex modem firmware, Pixel 9 shipped with mitigations against a range of memory-safety vulnerabilities.",
+            "For Pixel 10, Google is advancing its proactive security measures further.",
+            "Following our previous discussion on \"Deploying Rust in Existing Firmware Codebases\" , this post shares a concrete application: integrating a memory-safe Rust DNS(Domain Name System) parser into the modem firmware."
+          ]
+        },
+        {
+          "id": "bb41d9be585f489b",
+          "title": "Protecting Cookies with Device Bound Session Credentials",
+          "excerpt": "Posted by Ben Ackerman, Chrome team, Daniel Rubery, Chrome team and Guillaume Ehinger, Google Account Security team Following our April 2024 announcement , Device Bound Session Credentials (DBSC) is now entering public availability for Windows users on Chrome 146, and expanding to macOS in an upcoming Chrome…",
+          "source": "Google Security Blog",
+          "url": "http://security.googleblog.com/2026/04/protecting-cookies-with-device-bound.html",
+          "publishedAt": "2026-04-09T17:07:00.001Z",
+          "technologies": [
+            "Chrome"
+          ],
+          "category": "Security",
+          "scanMinutes": 1,
+          "details": [
+            "Following our April 2024 announcement , Device Bound Session Credentials (DBSC) is now entering public availability for Windows users on Chrome 146, and expanding to macOS in an upcoming Chrome release. This project represents a significant step forward in our ongoing efforts to combat session theft, which remains a prevalent threat in the modern security landscape.",
+            "Session theft typically occurs when a user inadvertently downloads malware onto their device.",
+            "Infostealer malware families, such as LummaC2, have become increasingly sophisticated at harvesting these credentials.",
+            "Historically, mitigating session theft relied on detecting the stolen credentials after the fact using a complex set of abuse heuristics - a reactive approach that persistent attackers could often circumvent.",
+            "DBSC protects against session theft by cryptographically binding authentication sessions to a specific device."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Languages",
+      "articles": [
+        {
+          "id": "de596fa1db4f9b58",
+          "title": "Announcing Rust 1.101.0",
+          "excerpt": "The Rust team is happy to announce a new version of Rust, 1.101.0. Rust is a programming language empowering everyone to build reliable and efficient software. If you have a previous version of Rust installed via rustup , you can get 1.101.0 with: $ rustup update stable If you don't have it already, you can…",
+          "source": "Rust Blog",
+          "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+          "publishedAt": "2026-12-24T00:00:00.000Z",
+          "technologies": [
+            "Rust"
+          ],
+          "category": "Languages",
+          "scanMinutes": 1,
+          "details": [
+            "If you have a previous version of Rust installed via rustup , you can get 1.101.0 with:",
+            "If you don't have it already, you can get rustup from the appropriate page on our website, and check out the detailed release notes for 1.101.0 .",
+            "If you'd like to help us out by testing future releases, you might consider updating locally to use the beta channel ( rustup default beta ) or the nightly channel ( rustup default nightly ). Please report any bugs you might come across!",
+            "Rust 1.101 adds the build.profile setting to choose the default profile for most build commands, and install.profile for cargo install .",
+            "We are exploring ways to make the dev profile faster to build, such as generating less debuginfo by default. If you rely on a debugger, you can set build.profile to \"debug\" in .cargo/config.toml to keep full debugger support as we evolve the dev profile in future releases."
+          ]
+        },
+        {
+          "id": "60f468f820b84ff8",
+          "title": "Observing BGP during an RPKI outage",
+          "excerpt": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+          "source": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+          "publishedAt": "2026-12-18T16:45:08.000Z",
+          "technologies": [
+            "Software Engineering"
+          ],
+          "category": "Languages",
+          "scanMinutes": 1,
+          "details": [
+            "This article, co-authored by Cloudflare Senior Principal Network Engineer Bryton Herdes and Ties de Kock of RIPE NCC, was originally published on the website of RIPE Labs, a publication and experimentation platform created by the RIPE NCC (Réseaux IP Européens Network Coordination Centre).",
+            "On November 18, 2026, something went wrong with the renewal of the RIPE Network Coordination Centre (NCC)’s Resource Public Key Infrastructure (RPKI) trust anchor (TA) certificate.",
+            "RIPE NCC is the Regional Internet Registry (RIR) for Europe, the Middle East, and parts of Central Asia.",
+            "In an article on RIPE Labs , Job Snijders and Tim Bruijnzeels explained what happened and showed how changes to the protocol, or actions taken by operators to improve the resiliency of RPKI validation, such as deploying diverse validator implementations, could help mitigate similar incidents in the future.",
+            "Although we tend to think of RPKI in terms of routing security , the incident highlighted just how important it has become to the stability of Internet routing too. In this article, we look at what happened in Border Gateway Protocol (BGP) during the incident."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Developer Tools",
+      "articles": [
+        {
+          "id": "4ce32e5154aa2fd7",
+          "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+          "excerpt": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub…",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+          "publishedAt": "2026-12-28T16:00:00.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "GitHub's infrastructure has evolved significantly over the years.",
+            "What began in a small number of bare-metal data centers has expanded into Azure as the platform has grown and its infrastructure needs have become more complex.",
+            "As our footprint expanded, maintaining a reliable and scalable DNS infrastructure became increasingly important.",
+            "Our existing DNS architecture, built around multiple independently operated components, introduced operational complexity and dependencies that made failures harder to diagnose and changes more difficult to manage.",
+            "To address these challenges, the Edge Foundation team set out to simplify GitHub's internal DNS architecture."
+          ]
+        },
+        {
+          "id": "48857fa8de9b8c02",
+          "title": "Highlights from Git 2.98",
+          "excerpt": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+          "publishedAt": "2026-12-21T17:30:16.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "The open source Git project just released Git 2.98 . The release includes 707 non-merge commits and credits 161 contributors. We last caught up with you when Git 2.56 was released . If that looks like a lot of releases to catch up on, don't worry: after the 2.56.1 maintenance release , the next feature release is 2.98. The project skipped the intervening version numbers on purpose.",
+            "Jumping from 2.56.1 to 2.98.0 is intended to be a signal that Git 3.0 is approaching.",
+            "The major version number bump to 3.0 will include a number of significant changes that may require action or awareness from users.",
+            "At a minimum, some are breaking changes for third-party tools based on Git, such as making SHA-256 the default for object IDs in new repositories, making reftable the default for storing branches and tags and other references in newly created repositories, and requiring Rust to build Git from source.",
+            "Today's release of v2.98.0 is a regular feature release."
+          ]
+        },
+        {
+          "id": "7b4968b29b556a7c",
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "excerpt": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+          "publishedAt": "2026-12-21T16:00:00.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "You change one sentence in a snippet that other documentation pages reuse. Your pull request shows one changed file. Which documentation pages do you review to see the snippet in context?",
+            "Laura Coursen ( @lecoursen ), a technical writer at GitHub, built a Copilot skill to find and open the pages she needs to check. Laura still does the review.",
+            "I like the line Laura drew. She handed off the setup and kept the judgment. Try asking yourself: What do I want Copilot to get ready for me?",
+            "An agent skill is a folder with a SKILL.md file that tells Copilot when and how to do a task. You can share that folder with a teammate, review changes in a pull request and improve the instructions together.",
+            "First, teach Copilot to tell articles from shared snippets by looking at their file paths. You don’t need the GitHub Docs repository or any of the example files. Copilot will classify the names you give it."
+          ]
+        },
+        {
+          "id": "335585030f1da7f4",
+          "title": "Adding custom CodeQL queries to Code Scanning",
+          "excerpt": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+          "publishedAt": "2026-12-18T16:00:00.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "Developer Tools",
+          "scanMinutes": 1,
+          "details": [
+            "CodeQL is a static code analysis tool that finds vulnerabilities in code and is built into GitHub’s Code Scanning . In most cases, the default setting is sufficient, but for others, for example, when you would like to catch bug classes specific to your codebase, it could be beneficial to set up custom CodeQL queries.",
+            "CodeQL finds vulnerabilities by taking the source code of a project, parsing that code into a database of facts about your source code-a CodeQL database-and then running specialized CodeQL queries which spot vulnerable patterns in the code. Maintainers of open source repositories on GitHub can enable Code Scanning with CodeQL for free to detect vulnerabilities in their projects.",
+            "Code Scanning launches a GitHub Actions workflow which runs CodeQL analyses for various vulnerability types and then uploads their results to the Code Scanning tab of your repository.",
+            "You can configure Code Scanning with CodeQL in one of the three ways:",
+            "Default setup , which automatically chooses the languages to analyze, query suite to run, and events that trigger scans."
+          ]
+        }
+      ]
+    }
+  ]
+}
