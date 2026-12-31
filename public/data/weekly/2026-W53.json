@@ -1,10 +1,30 @@
 {
   "week": "2026-W53",
-  "generatedAt": "2026-12-30T02:45:42.365Z",
+  "generatedAt": "2026-12-31T01:43:35.210Z",
   "sections": [
     {
       "name": "AI",
       "articles": [
+        {
+          "id": "15d0de84236a8e3f",
+          "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "excerpt": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+          "publishedAt": "2026-12-30T16:00:00.000Z",
+          "technologies": [
+            "GitHub"
+          ],
+          "category": "AI",
+          "scanMinutes": 1,
+          "details": [
+            "When you give several coding agents work in the same repository, you may hear yourself ask some familiar questions: How do I keep changes separate? Who checks the work? And what happens when everyone tries to push at once?",
+            "As the content manager of the GitHub Blog, I have a front-row seat to what's happening at GitHub and what you all are most interested in exploring. I saw these questions run through some of our most-read stories of 2026.",
+            "You read about how agents remember what they learn and when it helps to get a second opinion. You also explored Git and Git architecture. Lots of readers returned to the basics.",
+            "Grab a hot beverage and a warm blanket, then let's dig into the stories that stood out this year.",
+            "If you're building a tool of your own, the GitHub Copilot SDK lets you give it an agent that can plan a task, call tools, and edit files. If the work already happens in a GitHub repository, GitHub Agentic Workflows takes a different approach: run a coding agent in GitHub Actions to help with recurring jobs like sorting incoming issues or keeping documentation up to date."
+          ]
+        },
         {
           "id": "4c94ebec3870de97",
           "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
@@ -26,43 +46,23 @@
           ]
         },
         {
-          "id": "e12c09c1f45ab133",
-          "title": "Introducing Autonomous WAF: The attack is in the pattern",
-          "excerpt": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
-          "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/autonomous-waf/",
-          "publishedAt": "2026-12-22T20:50:57.000Z",
+          "id": "c0c57f6011b7b19b",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "excerpt": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+          "publishedAt": "2026-12-22T16:00:00.000Z",
           "technologies": [
-            "Software Engineering"
+            "GitHub"
           ],
           "category": "AI",
           "scanMinutes": 1,
           "details": [
-            "Web Application Firewalls (WAFs) are very good at answering one question: does this request look like an attack? A SQL injection payload, a path traversal, or an exploit for a known vulnerability each carries a signature that a WAF can recognize in a single request and block before it reaches the origin. Cloudflare Managed Rules answer that question for every request that is processed by our WAF.",
-            "Over the last few weeks, we have seen more attacks from agentic offensive frameworks such as ARTEX .",
-            "They chain off-the-shelf scanners, mine a site's JavaScript for API routes, and rotate tools and IP addresses as they go.",
-            "Most of their requests match no signature and look harmless on their own.",
-            "The attack is in the pattern: one client requests /backup.zip , /db.sql , and /.env , tries a few passwords on the login page, then calls /api/admin/users ."
-          ]
-        },
-        {
-          "id": "4d01301b1d80e278",
-          "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
-          "excerpt": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
-          "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
-          "publishedAt": "2026-12-22T17:10:18.000Z",
-          "technologies": [
-            "Software Engineering"
-          ],
-          "category": "AI",
-          "scanMinutes": 1,
-          "details": [
-            "In the month since we published our blog post on ARTEX , AI-enabled cyber attacks have surged.",
-            "By early December, we observed that multiple threat actors were using agentic offensive frameworks (AOFs) to accelerate their campaigns, with nation-states using them to compromise government targets.",
-            "Our REACT Incident Response Unit has seen a 3,000% increase in incident response calls since December 1.",
-            "The observations presented below are derived directly from our Cloudforce One Incident Response and Threat Intelligence teams, who tracked this activity across several distinct environments, industry sectors, and geographies.",
-            "This shift to AI-powered attacks has exposed where cyber defenses are thinnest."
+            "Earlier this year, we built a Copilot-powered analytics agent to retrieve data and make it easy for teams to self-serve their own data and insights.",
+            "A curated context layer helped the agent, which we call Qubot, answer questions about GitHub’s data warehouse more accurately and three times faster in our experiments. We cover this in depth in our first post about Qubot .",
+            "But some of the most useful context lived outside the catalog. It was in the queries Hubbers wrote every day and in Qubot’s own session logs, where the same errors and retries kept showing up.",
+            "Searching months of history for every question would add too much time and cost. So we built two automated learning loops that run between requests.",
+            "This is our first step toward a self-improving agent. Here’s how we built both loops, how we decide which lessons to carry forward, and how much better Qubot got at answering the hard questions."
           ]
         }
       ]
@@ -156,24 +156,23 @@
           ]
         },
         {
-          "id": "01cf51a8012da2f8",
-          "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
-          "excerpt": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available since Kubernetes 1.14, filling a gap that cluster operators and application developers have felt as workloads have grown more…",
-          "source": "Kubernetes Blog",
-          "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
-          "publishedAt": "2026-12-23T18:30:00.000Z",
+          "id": "c6d8039d3e377be9",
+          "title": "6 Best Tools to Pair with Claude Code",
+          "excerpt": "Six tools that make Claude Code safer and more effective, with install commands: Docker Sandboxes, Context7, LSP plugins, Playwright MCP, gh, and ccusage.",
+          "source": "Docker Blog",
+          "url": "https://www.docker.com/blog/best-tools-claude-code/",
+          "publishedAt": "2026-12-30T16:00:00.000Z",
           "technologies": [
-            "Kubernetes",
-            "Node.js"
+            "Docker"
           ],
           "category": "DevOps",
           "scanMinutes": 1,
           "details": [
-            "Kubernetes nodes have a finite number of process IDs to share among all Pods and system daemons. Since Kubernetes 1.14, cluster administrators can set a per-pod PID budget through the kubelet's podPidsLimit configuration, capping how many PIDs any single Pod can consume on a node. This protects the node from runaway processes and fork bombs.",
-            "The node-level cap works well as a safety ceiling, but it has a limitation: it applies equally to every Pod on the node. Modern clusters often host a mix of workloads with very different PID requirements:",
-            "Restricted workloads such as AI agent sandboxes or single-purpose microservices that run untrusted code and should be tightly contained.",
-            "Infrastructure Pods such as monitoring agents, log collectors, and service mesh proxies that legitimately need more headroom.",
-            "Raising the node's podPidsLimit to accommodate infrastructure Pods also relaxes the limit for untrusted workloads. Lowering it to contain untrusted Pods may starve legitimate infrastructure Pods. Without per-pod granularity, the administrator must choose between safety and functionality."
+            "The best tools to pair with Claude Code are Docker Sandboxes for isolation, Context7 for current library docs, the official language server plugins for type errors on every edit, Playwright MCP for browser checks, the GitHub CLI for pull requests, and ccusage for cost tracking. Each one fixes a specific gap in how Claude Code works on its own, and each takes a command or two to add.",
+            "I’m a Docker Captain, so one of these is a Docker product, and it’s first on the list for a reason. Claude Code gets much more useful once you stop approving every command, and that only makes sense when the agent can’t reach the rest of your machine. The other tools improve the work Claude does. The sandbox is what lets you leave it alone to do it.",
+            "My setup for this post: a MacBook with Apple silicon on macOS 15.7, sbx 0.53.0, and Claude Code 2.1.325 inside the sandbox, working on a small Python repo with one failing test. The demo repo is public, and so is the pull request Claude opened from inside the sandbox .",
+            "Docker Sandboxes runs Claude Code in a microVM with its own kernel, filesystem, network policy, and Docker daemon, so permission prompts can stay off.",
+            "Context7 fixes calls to APIs that changed after Claude’s training, and the language server plugins catch type errors left behind after an edit."
           ]
         }
       ]
@@ -246,26 +245,6 @@
     {
       "name": "Languages",
       "articles": [
-        {
-          "id": "de596fa1db4f9b58",
-          "title": "Announcing Rust 1.101.0",
-          "excerpt": "The Rust team is happy to announce a new version of Rust, 1.101.0. Rust is a programming language empowering everyone to build reliable and efficient software. If you have a previous version of Rust installed via rustup , you can get 1.101.0 with: $ rustup update stable If you don't have it already, you can…",
-          "source": "Rust Blog",
-          "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-          "publishedAt": "2026-12-24T00:00:00.000Z",
-          "technologies": [
-            "Rust"
-          ],
-          "category": "Languages",
-          "scanMinutes": 1,
-          "details": [
-            "If you have a previous version of Rust installed via rustup , you can get 1.101.0 with:",
-            "If you don't have it already, you can get rustup from the appropriate page on our website, and check out the detailed release notes for 1.101.0 .",
-            "If you'd like to help us out by testing future releases, you might consider updating locally to use the beta channel ( rustup default beta ) or the nightly channel ( rustup default nightly ). Please report any bugs you might come across!",
-            "Rust 1.101 adds the build.profile setting to choose the default profile for most build commands, and install.profile for cargo install .",
-            "We are exploring ways to make the dev profile faster to build, such as generating less debuginfo by default. If you rely on a debugger, you can set build.profile to \"debug\" in .cargo/config.toml to keep full debugger support as we evolve the dev profile in future releases."
-          ]
-        },
         {
           "id": "60f468f820b84ff8",
           "title": "Observing BGP during an RPKI outage",
